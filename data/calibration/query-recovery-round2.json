@@ -1,0 +1,214 @@
+[
+  {
+    "query_id": "PUBMED-PG",
+    "database": "pubmed",
+    "executed_at": "2026-12-02T16:27:11.434811+00:00",
+    "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+    "params": {
+      "db": "pubmed",
+      "term": "((photogranul*[tiab] OR \"photo granul*\"[tiab] OR photo-granul*[tiab] OR \"oxygenic photogranul*\"[tiab])) AND (31905847[uid] OR 28697582[uid] OR 24806936[uid] OR 24428801[uid] OR 30623807[uid] OR 29263358[uid] OR 25055677[uid] OR 30036752[uid] OR 26339304[uid] OR 34789844[uid] OR 27103628[uid] OR 36997724[uid] OR 32990745[uid] OR 11831218[uid] OR 34898377[uid] OR 28057558[uid] OR 31790233[uid] OR 11722913[uid] OR 39900561[uid] OR 24478768[uid])",
+      "retmode": "json",
+      "retmax": 100
+    },
+    "reported_count": 6,
+    "warnings": {},
+    "translation": "(\"photogranul*\"[Title/Abstract] OR \"photo granul*\"[Title/Abstract] OR \"photo granul*\"[Title/Abstract] OR \"oxygenic photogranul*\"[Title/Abstract]) AND (31905847[UID] OR 28697582[UID] OR 24806936[UID] OR 24428801[UID] OR 30623807[UID] OR 29263358[UID] OR 25055677[UID] OR 30036752[UID] OR 26339304[UID] OR 34789844[UID] OR 27103628[UID] OR 36997724[UID] OR 32990745[UID] OR 11831218[UID] OR 34898377[UID] OR 28057558[UID] OR 31790233[UID] OR 11722913[UID] OR 39900561[UID] OR 24478768[UID])",
+    "recovered": [
+      "CAL-001",
+      "CAL-002",
+      "CAL-003",
+      "CAL-004",
+      "CAL-006",
+      "CAL-016"
+    ],
+    "status": "complete"
+  },
+  {
+    "query_id": "EUROPEPMC-PG",
+    "database": "europe_pmc",
+    "executed_at": "2026-12-02T16:27:12.452518+00:00",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "params": {
+      "query": "(TITLE_ABS:((photogranul* OR \"photo granul*\" OR photo-granul* OR \"oxygenic photogranul*\"))) AND SRC:MED AND EXT_ID:(31905847 OR 28697582 OR 24806936 OR 24428801 OR 30623807 OR 29263358 OR 25055677 OR 30036752 OR 26339304 OR 34789844 OR 27103628 OR 36997724 OR 32990745 OR 11831218 OR 34898377 OR 28057558 OR 31790233 OR 11722913 OR 39900561 OR 24478768)",
+      "format": "json",
+      "pageSize": 100
+    },
+    "reported_count": 5,
+    "recovered": [
+      "CAL-001",
+      "CAL-002",
+      "CAL-003",
+      "CAL-004",
+      "CAL-006"
+    ],
+    "status": "complete"
+  },
+  {
+    "query_id": "PUBMED-PA",
+    "database": "pubmed",
+    "executed_at": "2026-12-02T16:27:26.339451+00:00",
+    "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+    "params": {
+      "db": "pubmed",
+      "term": "((\"pink berr*\"[tiab] OR \"algal bacterial granul*\"[tiab] OR \"algal-bacterial granul*\"[tiab] OR \"algal bacteri* aggregat*\"[tiab] OR \"microalgal bacteri* aggregat*\"[tiab] OR \"microalgal-bacterial aggregat*\"[tiab] OR \"microalgae bacterial granul*\"[tiab] OR \"microalgae-bacteria aggregat*\"[tiab] OR \"microalgae bacteria aggregat*\"[tiab] OR \"algae-bacteria aggregat*\"[tiab] OR cryoconit*[tiab] OR \"phototroph* aggregat*\"[tiab] OR \"phototroph* granul*\"[tiab] OR \"cyanobacter* aggregat*\"[tiab] OR \"cyanobacter* granul*\"[tiab] OR \"phototroph* consorti*\"[tiab] OR \"phototroph* berr*\"[tiab]) AND (formati*[tiab] OR aggregat*[tiab] OR granulati*[tiab] OR develop*[tiab] OR structur*[tiab] OR cohesi*[tiab] OR disintegrat*[tiab] OR detach*[tiab] OR breakag*[tiab] OR stratif*[tiab] OR \"re-growth\"[tiab] OR fragment*[tiab] OR breakup[tiab] OR break-up[tiab] OR disrupt*[tiab] OR dispers*[tiab] OR regrow*[tiab] OR regenerat*[tiab] OR reassembl*[tiab] OR persist*[tiab] OR recover*[tiab] OR function*[tiab] OR activit*[tiab] OR respirat*[tiab] OR photosynth*[tiab])) AND (31905847[uid] OR 28697582[uid] OR 24806936[uid] OR 24428801[uid] OR 30623807[uid] OR 29263358[uid] OR 25055677[uid] OR 30036752[uid] OR 26339304[uid] OR 34789844[uid] OR 27103628[uid] OR 36997724[uid] OR 32990745[uid] OR 11831218[uid] OR 34898377[uid] OR 28057558[uid] OR 31790233[uid] OR 11722913[uid] OR 39900561[uid] OR 24478768[uid])",
+      "retmode": "json",
+      "retmax": 100
+    },
+    "reported_count": 5,
+    "warnings": {
+      "phrasesignored": [],
+      "quotedphrasesnotfound": [
+        "\"cyanobacter* granul*\"[tiab]",
+        "\"phototroph* berr*\"[tiab]"
+      ],
+      "outputmessages": []
+    },
+    "translation": "(\"pink berr*\"[Title/Abstract] OR \"algal bacterial granul*\"[Title/Abstract] OR \"algal bacterial granul*\"[Title/Abstract] OR \"algal bacteri* aggregat*\"[Title/Abstract] OR \"microalgal bacteri* aggregat*\"[Title/Abstract] OR \"microalgal bacterial aggregat*\"[Title/Abstract] OR \"microalgae bacterial granul*\"[Title/Abstract] OR \"microalgae bacteria aggregat*\"[Title/Abstract] OR \"microalgae bacteria aggregat*\"[Title/Abstract] OR \"algae bacteria aggregat*\"[Title/Abstract] OR \"cryoconit*\"[Title/Abstract] OR \"phototroph* aggregat*\"[Title/Abstract] OR \"phototroph* granul*\"[Title/Abstract] OR \"cyanobacter* aggregat*\"[Title/Abstract] OR \"phototroph* consorti*\"[Title/Abstract]) AND (\"formati*\"[Title/Abstract] OR \"aggregat*\"[Title/Abstract] OR \"granulati*\"[Title/Abstract] OR \"develop*\"[Title/Abstract] OR \"structur*\"[Title/Abstract] OR \"cohesi*\"[Title/Abstract] OR \"disintegrat*\"[Title/Abstract] OR \"detach*\"[Title/Abstract] OR \"breakag*\"[Title/Abstract] OR \"stratif*\"[Title/Abstract] OR \"re-growth\"[Title/Abstract] OR \"fragment*\"[Title/Abstract] OR \"breakup\"[Title/Abstract] OR \"break-up\"[Title/Abstract] OR \"disrupt*\"[Title/Abstract] OR \"dispers*\"[Title/Abstract] OR \"regrow*\"[Title/Abstract] OR \"regenerat*\"[Title/Abstract] OR \"reassembl*\"[Title/Abstract] OR \"persist*\"[Title/Abstract] OR \"recover*\"[Title/Abstract] OR \"function*\"[Title/Abstract] OR \"activit*\"[Title/Abstract] OR \"respirat*\"[Title/Abstract] OR \"photosynth*\"[Title/Abstract]) AND (31905847[UID] OR 28697582[UID] OR 24806936[UID] OR 24428801[UID] OR 30623807[UID] OR 29263358[UID] OR 25055677[UID] OR 30036752[UID] OR 26339304[UID] OR 34789844[UID] OR 27103628[UID] OR 36997724[UID] OR 32990745[UID] OR 11831218[UID] OR 34898377[UID] OR 28057558[UID] OR 31790233[UID] OR 11722913[UID] OR 39900561[UID] OR 24478768[UID])",
+    "recovered": [
+      "CAL-005",
+      "CAL-006",
+      "CAL-007",
+      "CAL-008",
+      "CAL-016"
+    ],
+    "status": "complete"
+  },
+  {
+    "query_id": "EUROPEPMC-PA",
+    "database": "europe_pmc",
+    "executed_at": "2026-12-02T16:27:27.297268+00:00",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "params": {
+      "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND SRC:MED AND EXT_ID:(31905847 OR 28697582 OR 24806936 OR 24428801 OR 30623807 OR 29263358 OR 25055677 OR 30036752 OR 26339304 OR 34789844 OR 27103628 OR 36997724 OR 32990745 OR 11831218 OR 34898377 OR 28057558 OR 31790233 OR 11722913 OR 39900561 OR 24478768)",
+      "format": "json",
+      "pageSize": 100
+    },
+    "reported_count": 9,
+    "recovered": [
+      "CAL-001",
+      "CAL-002",
+      "CAL-003",
+      "CAL-004",
+      "CAL-005",
+      "CAL-006",
+      "CAL-007",
+      "CAL-008",
+      "CAL-016"
+    ],
+    "status": "complete"
+  },
+  {
+    "query_id": "PUBMED-BM",
+    "database": "pubmed",
+    "executed_at": "2026-12-02T16:27:40.725140+00:00",
+    "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+    "params": {
+      "db": "pubmed",
+      "term": "((biofilm*[tiab] OR \"bio film*\"[tiab] OR bio-film*[tiab] OR \"microbial mat*\"[tiab] OR \"bacteri* mat*\"[tiab] OR \"cyanobacter* mat*\"[tiab] OR \"microbial streamer*\"[tiab] OR \"biofilm streamer*\"[tiab] OR \"phototroph* biofilm*\"[tiab] OR \"filamentous microbial structur*\"[tiab]) AND (formati*[tiab] OR aggregat*[tiab] OR granulati*[tiab] OR develop*[tiab] OR structur*[tiab] OR cohesi*[tiab] OR disintegrat*[tiab] OR detach*[tiab] OR breakag*[tiab] OR stratif*[tiab] OR \"re-growth\"[tiab] OR fragment*[tiab] OR breakup[tiab] OR break-up[tiab] OR disrupt*[tiab] OR dispers*[tiab] OR regrow*[tiab] OR regenerat*[tiab] OR reassembl*[tiab] OR persist*[tiab] OR recover*[tiab] OR function*[tiab] OR activit*[tiab] OR respirat*[tiab] OR photosynth*[tiab])) AND (31905847[uid] OR 28697582[uid] OR 24806936[uid] OR 24428801[uid] OR 30623807[uid] OR 29263358[uid] OR 25055677[uid] OR 30036752[uid] OR 26339304[uid] OR 34789844[uid] OR 27103628[uid] OR 36997724[uid] OR 32990745[uid] OR 11831218[uid] OR 34898377[uid] OR 28057558[uid] OR 31790233[uid] OR 11722913[uid] OR 39900561[uid] OR 24478768[uid])",
+      "retmode": "json",
+      "retmax": 100
+    },
+    "reported_count": 8,
+    "warnings": {
+      "phrasesignored": [],
+      "quotedphrasesnotfound": [
+        "\"filamentous microbial structur*\"[tiab]"
+      ],
+      "outputmessages": []
+    },
+    "translation": "(\"biofilm*\"[Title/Abstract] OR \"bio film*\"[Title/Abstract] OR \"bio film*\"[Title/Abstract] OR \"microbial mat*\"[Title/Abstract] OR \"bacteri* mat*\"[Title/Abstract] OR \"cyanobacter* mat*\"[Title/Abstract] OR \"microbial streamer*\"[Title/Abstract] OR \"biofilm streamer*\"[Title/Abstract] OR \"phototroph* biofilm*\"[Title/Abstract]) AND (\"formati*\"[Title/Abstract] OR \"aggregat*\"[Title/Abstract] OR \"granulati*\"[Title/Abstract] OR \"develop*\"[Title/Abstract] OR \"structur*\"[Title/Abstract] OR \"cohesi*\"[Title/Abstract] OR \"disintegrat*\"[Title/Abstract] OR \"detach*\"[Title/Abstract] OR \"breakag*\"[Title/Abstract] OR \"stratif*\"[Title/Abstract] OR \"re-growth\"[Title/Abstract] OR \"fragment*\"[Title/Abstract] OR \"breakup\"[Title/Abstract] OR \"break-up\"[Title/Abstract] OR \"disrupt*\"[Title/Abstract] OR \"dispers*\"[Title/Abstract] OR \"regrow*\"[Title/Abstract] OR \"regenerat*\"[Title/Abstract] OR \"reassembl*\"[Title/Abstract] OR \"persist*\"[Title/Abstract] OR \"recover*\"[Title/Abstract] OR \"function*\"[Title/Abstract] OR \"activit*\"[Title/Abstract] OR \"respirat*\"[Title/Abstract] OR \"photosynth*\"[Title/Abstract]) AND (31905847[UID] OR 28697582[UID] OR 24806936[UID] OR 24428801[UID] OR 30623807[UID] OR 29263358[UID] OR 25055677[UID] OR 30036752[UID] OR 26339304[UID] OR 34789844[UID] OR 27103628[UID] OR 36997724[UID] OR 32990745[UID] OR 11831218[UID] OR 34898377[UID] OR 28057558[UID] OR 31790233[UID] OR 11722913[UID] OR 39900561[UID] OR 24478768[UID])",
+    "recovered": [
+      "CAL-001",
+      "CAL-003",
+      "CAL-009",
+      "CAL-010",
+      "CAL-011",
+      "CAL-012",
+      "CAL-014",
+      "CAL-017"
+    ],
+    "status": "complete"
+  },
+  {
+    "query_id": "EUROPEPMC-BM",
+    "database": "europe_pmc",
+    "executed_at": "2026-12-02T16:27:42.302235+00:00",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "params": {
+      "query": "(TITLE_ABS:((biofilm* OR \"bio film\" OR \"bio films\" OR ((microbial OR bacter* OR cyanobacter* OR phototroph*) AND mat*) OR streamer* OR (filamentous AND microbial AND structur*)) AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND SRC:MED AND EXT_ID:(31905847 OR 28697582 OR 24806936 OR 24428801 OR 30623807 OR 29263358 OR 25055677 OR 30036752 OR 26339304 OR 34789844 OR 27103628 OR 36997724 OR 32990745 OR 11831218 OR 34898377 OR 28057558 OR 31790233 OR 11722913 OR 39900561 OR 24478768)",
+      "format": "json",
+      "pageSize": 100
+    },
+    "reported_count": 12,
+    "recovered": [
+      "CAL-001",
+      "CAL-003",
+      "CAL-005",
+      "CAL-009",
+      "CAL-010",
+      "CAL-011",
+      "CAL-012",
+      "CAL-014",
+      "CAL-016",
+      "CAL-017",
+      "CAL-018",
+      "CAL-020"
+    ],
+    "status": "complete"
+  },
+  {
+    "query_id": "PUBMED-OT",
+    "database": "pubmed",
+    "executed_at": "2026-12-02T16:27:55.826790+00:00",
+    "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+    "params": {
+      "db": "pubmed",
+      "term": "((\"microbial aggregat*\"[tiab] OR \"bacteri* aggregat*\"[tiab] OR floc*[tiab] OR \"aerobic granul*\"[tiab] OR \"anaerobic granul*\"[tiab] OR \"fungal pellet*\"[tiab] OR \"fungal aggregat*\"[tiab] OR \"microbial colon*\"[tiab] OR \"bacteri* colon*\"[tiab] OR \"microbial consorti*\"[tiab]) AND (formati*[tiab] OR aggregat*[tiab] OR granulati*[tiab] OR develop*[tiab] OR structur*[tiab] OR cohesi*[tiab] OR disintegrat*[tiab] OR detach*[tiab] OR breakag*[tiab] OR stratif*[tiab] OR \"re-growth\"[tiab] OR fragment*[tiab] OR breakup[tiab] OR break-up[tiab] OR disrupt*[tiab] OR dispers*[tiab] OR regrow*[tiab] OR regenerat*[tiab] OR reassembl*[tiab] OR persist*[tiab] OR recover*[tiab] OR function*[tiab] OR activit*[tiab] OR respirat*[tiab] OR photosynth*[tiab])) AND (31905847[uid] OR 28697582[uid] OR 24806936[uid] OR 24428801[uid] OR 30623807[uid] OR 29263358[uid] OR 25055677[uid] OR 30036752[uid] OR 26339304[uid] OR 34789844[uid] OR 27103628[uid] OR 36997724[uid] OR 32990745[uid] OR 11831218[uid] OR 34898377[uid] OR 28057558[uid] OR 31790233[uid] OR 11722913[uid] OR 39900561[uid] OR 24478768[uid])",
+      "retmode": "json",
+      "retmax": 100
+    },
+    "reported_count": 10,
+    "warnings": {},
+    "translation": "(\"microbial aggregat*\"[Title/Abstract] OR \"bacteri* aggregat*\"[Title/Abstract] OR \"floc*\"[Title/Abstract] OR \"aerobic granul*\"[Title/Abstract] OR \"anaerobic granul*\"[Title/Abstract] OR \"fungal pellet*\"[Title/Abstract] OR \"fungal aggregat*\"[Title/Abstract] OR \"microbial colon*\"[Title/Abstract] OR \"bacteri* colon*\"[Title/Abstract] OR \"microbial consorti*\"[Title/Abstract]) AND (\"formati*\"[Title/Abstract] OR \"aggregat*\"[Title/Abstract] OR \"granulati*\"[Title/Abstract] OR \"develop*\"[Title/Abstract] OR \"structur*\"[Title/Abstract] OR \"cohesi*\"[Title/Abstract] OR \"disintegrat*\"[Title/Abstract] OR \"detach*\"[Title/Abstract] OR \"breakag*\"[Title/Abstract] OR \"stratif*\"[Title/Abstract] OR \"re-growth\"[Title/Abstract] OR \"fragment*\"[Title/Abstract] OR \"breakup\"[Title/Abstract] OR \"break-up\"[Title/Abstract] OR \"disrupt*\"[Title/Abstract] OR \"dispers*\"[Title/Abstract] OR \"regrow*\"[Title/Abstract] OR \"regenerat*\"[Title/Abstract] OR \"reassembl*\"[Title/Abstract] OR \"persist*\"[Title/Abstract] OR \"recover*\"[Title/Abstract] OR \"function*\"[Title/Abstract] OR \"activit*\"[Title/Abstract] OR \"respirat*\"[Title/Abstract] OR \"photosynth*\"[Title/Abstract]) AND (31905847[UID] OR 28697582[UID] OR 24806936[UID] OR 24428801[UID] OR 30623807[UID] OR 29263358[UID] OR 25055677[UID] OR 30036752[UID] OR 26339304[UID] OR 34789844[UID] OR 27103628[UID] OR 36997724[UID] OR 32990745[UID] OR 11831218[UID] OR 34898377[UID] OR 28057558[UID] OR 31790233[UID] OR 11722913[UID] OR 39900561[UID] OR 24478768[UID])",
+    "recovered": [
+      "CAL-001",
+      "CAL-005",
+      "CAL-006",
+      "CAL-007",
+      "CAL-013",
+      "CAL-014",
+      "CAL-015",
+      "CAL-016",
+      "CAL-017",
+      "CAL-020"
+    ],
+    "status": "complete"
+  },
+  {
+    "query_id": "EUROPEPMC-OT",
+    "database": "europe_pmc",
+    "executed_at": "2026-12-02T16:27:57.011582+00:00",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "params": {
+      "query": "(TITLE_ABS:((((microbial OR bacter*) AND aggregat*) OR floc* OR ((aerobic OR anaerobic) AND granul*) OR (fungal AND (pellet* OR aggregat*)) OR ((microbial OR bacter*) AND (colon* OR consorti*))) AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND SRC:MED AND EXT_ID:(31905847 OR 28697582 OR 24806936 OR 24428801 OR 30623807 OR 29263358 OR 25055677 OR 30036752 OR 26339304 OR 34789844 OR 27103628 OR 36997724 OR 32990745 OR 11831218 OR 34898377 OR 28057558 OR 31790233 OR 11722913 OR 39900561 OR 24478768)",
+      "format": "json",
+      "pageSize": 100
+    },
+    "reported_count": 12,
+    "recovered": [
+      "CAL-001",
+      "CAL-002",
+      "CAL-005",
+      "CAL-006",
+      "CAL-007",
+      "CAL-009",
+      "CAL-013",
+      "CAL-014",
+      "CAL-015",
+      "CAL-016",
+      "CAL-017",
+      "CAL-020"
+    ],
+    "status": "complete"
+  }
+]

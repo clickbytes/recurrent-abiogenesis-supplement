@@ -1,0 +1,89 @@
+{
+  "assembled_utc": "2026-12-02T16:38:25+00:00",
+  "cutoff": "2026-12-02",
+  "n_edges": 843,
+  "seeds": {
+    "SRC-001": {
+      "counts": {
+        "backward / Europe PMC REST": 39,
+        "forward / Europe PMC REST": 71,
+        "backward / Crossref REST": 74,
+        "backward / PMC published bibliography": 74,
+        "forward / NCBI PubMed ELink": 21
+      },
+      "bibliography_compare_epmc": {
+        "matched-id": 39,
+        "no-id-or-title-match": 35
+      },
+      "bibliography_compare_crossref": {
+        "matched-id": 59,
+        "no-id-or-title-match": 15
+      },
+      "forward_pmid_overlap": {
+        "both": 21,
+        "only_epmc": 48,
+        "only_elink": 0
+      },
+      "dates_forward_by_edge": {
+        "dated-within-cutoff": 86,
+        "year-before-cutoff": 6
+      },
+      "date_unresolved_forward": []
+    },
+    "SRC-002": {
+      "counts": {
+        "backward / Europe PMC REST": 45,
+        "forward / Europe PMC REST": 31,
+        "backward / Crossref REST": 61,
+        "backward / PMC published bibliography": 61,
+        "forward / NCBI PubMed ELink": 7
+      },
+      "bibliography_compare_epmc": {
+        "matched-id": 45,
+        "no-id-or-title-match": 16
+      },
+      "bibliography_compare_crossref": {
+        "matched-id": 55,
+        "no-id-or-title-match": 6
+      },
+      "forward_pmid_overlap": {
+        "both": 7,
+        "only_epmc": 23,
+        "only_elink": 0
+      },
+      "dates_forward_by_edge": {
+        "dated-within-cutoff": 36,
+        "year-before-cutoff": 2
+      },
+      "date_unresolved_forward": []
+    },
+    "SRC-003": {
+      "counts": {
+        "backward / Europe PMC REST": 59,
+        "forward / Europe PMC REST": 72,
+        "backward / Crossref REST": 91,
+        "backward / PMC published bibliography": 91,
+        "forward / NCBI PubMed ELink": 46
+      },
+      "bibliography_compare_epmc": {
+        "matched-id": 59,
+        "no-id-or-title-match": 32
+      },
+      "bibliography_compare_crossref": {
+        "matched-id": 56,
+        "no-id-or-title-match": 33,
+        "matched-title-cue": 2
+      },
+      "forward_pmid_overlap": {
+        "both": 46,
+        "only_epmc": 12,
+        "only_elink": 0
+      },
+      "dates_forward_by_edge": {
+        "dated-within-cutoff": 101,
+        "year-before-cutoff": 17
+      },
+      "date_unresolved_forward": []
+    }
+  }
+}

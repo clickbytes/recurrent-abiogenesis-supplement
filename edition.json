@@ -1,7 +1,13 @@
 {
-  "edition": "v0.2",
+  "edition": "v0.3",
   "reading_order": [
     "manuscript/granule-history.md",
-    "manuscript/supplements/S1.md"
-  ]
+    "manuscript/supplements/S1.md",
+    "manuscript/supplements/S2.md"
+  ],
+  "standalone_supplements": {
+    "S1": "manuscript/supplements/S1.md",
+    "S2": "manuscript/supplements/S2.md"
+  },
+  "input_manifest": "data/inputs.json"
 }

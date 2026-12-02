@@ -2,3 +2,6 @@
 *.png binary
 *.pdf binary
 *.zip binary
+# Retrieval audit hashes refer to original bytes, including line endings.
+data/search/**/*.json -text
+data/search/**/*.jsonl -text

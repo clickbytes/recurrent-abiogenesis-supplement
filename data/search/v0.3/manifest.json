@@ -1,0 +1,1020 @@
+{
+  "schema_version": 1,
+  "protocol": "PROTO-001",
+  "stage": "v0.3",
+  "publication_cutoff": "2026-12-02",
+  "earliest_publication_date": "1800-01-01",
+  "calibration_status": "complete",
+  "status": "complete",
+  "queries": [
+    {
+      "query": {
+        "id": "PUBMED-PG",
+        "stage": "v0.3",
+        "database": "pubmed",
+        "term": "(photogranul*[tiab] OR \"photo granul*\"[tiab] OR photo-granul*[tiab] OR \"oxygenic photogranul*\"[tiab])"
+      },
+      "documentation": "https://www.ncbi.nlm.nih.gov/sites/books/NBK25499/",
+      "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+      "completed_at": "2026-12-02T16:30:35+00:00",
+      "errors": [],
+      "last_attempt": {
+        "params": {
+          "db": "pubmed",
+          "retmax": 64,
+          "retmode": "json",
+          "retstart": 0,
+          "sort": "pub_date",
+          "term": "((photogranul*[tiab] OR \"photo granul*\"[tiab] OR photo-granul*[tiab] OR \"oxygenic photogranul*\"[tiab])) AND (1800/01/01:2026/12/02[dp])"
+        },
+        "partition": "root"
+      },
+      "leaf_reported_count": 64,
+      "next_cursor": null,
+      "pages": 1,
+      "partitions": [
+        {
+          "count": 64,
+          "end": "2026-12-02",
+          "exclude_through": null,
+          "key": "root",
+          "offset": 64,
+          "pages": 1,
+          "probe": {
+            "querytranslation": "(\"photogranul*\"[Title/Abstract] OR \"photo granul*\"[Title/Abstract] OR \"photo granul*\"[Title/Abstract] OR \"oxygenic photogranul*\"[Title/Abstract]) AND 1800/01/01:2026/12/02[Date - Publication]",
+            "received_at": "2026-12-02T16:30:35+00:00",
+            "request": {
+              "db": "pubmed",
+              "retmax": 0,
+              "retmode": "json",
+              "retstart": 0,
+              "sort": "pub_date",
+              "term": "((photogranul*[tiab] OR \"photo granul*\"[tiab] OR photo-granul*[tiab] OR \"oxygenic photogranul*\"[tiab])) AND (1800/01/01:2026/12/02[dp])"
+            }
+          },
+          "root_start": "1800-01-01",
+          "start": "1800-01-01",
+          "status": "complete"
+        }
+      ],
+      "reported_count": 64,
+      "returned_count": 64,
+      "started_at": "2026-12-02T16:30:35+00:00",
+      "status": "complete",
+      "initial_request": {
+        "db": "pubmed",
+        "term": "((photogranul*[tiab] OR \"photo granul*\"[tiab] OR photo-granul*[tiab] OR \"oxygenic photogranul*\"[tiab])) AND (1800/01/01:2026/12/02[dp])",
+        "retmode": "json",
+        "sort": "pub_date",
+        "retstart": 0,
+        "retmax": 0
+      },
+      "page_log": [
+        {
+          "page": 1,
+          "request": {
+            "params": {
+              "db": "pubmed",
+              "retmax": 64,
+              "retmode": "json",
+              "retstart": 0,
+              "sort": "pub_date",
+              "term": "((photogranul*[tiab] OR \"photo granul*\"[tiab] OR photo-granul*[tiab] OR \"oxygenic photogranul*\"[tiab])) AND (1800/01/01:2026/12/02[dp])"
+            },
+            "partition": "root",
+            "querytranslation": "(\"photogranul*\"[Title/Abstract] OR \"photo granul*\"[Title/Abstract] OR \"photo granul*\"[Title/Abstract] OR \"oxygenic photogranul*\"[Title/Abstract]) AND 1800/01/01:2026/12/02[Date - Publication]",
+            "reported_count": 64
+          },
+          "received_at": "2026-12-02T16:30:35+00:00",
+          "returned_count": 64
+        }
+      ],
+      "unique_count": 64,
+      "duplicate_count": 0
+    },
+    {
+      "query": {
+        "id": "EUROPEPMC-PG",
+        "stage": "v0.3",
+        "database": "europe_pmc",
+        "term": "TITLE_ABS:((photogranul* OR \"photo granul*\" OR photo-granul* OR \"oxygenic photogranul*\"))"
+      },
+      "documentation": "https://europepmc.org/RestfulWebService",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "completed_at": "2026-12-02T16:30:47+00:00",
+      "errors": [],
+      "last_attempt": {
+        "params": {
+          "cursorMark": "*",
+          "format": "json",
+          "pageSize": 100,
+          "query": "(TITLE_ABS:((photogranul* OR \"photo granul*\" OR photo-granul* OR \"oxygenic photogranul*\"))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+          "resultType": "core",
+          "synonym": "false"
+        }
+      },
+      "next_cursor": null,
+      "pages": 1,
+      "partitions": null,
+      "reported_count": 55,
+      "returned_count": 55,
+      "started_at": "2026-12-02T16:30:35+00:00",
+      "status": "complete",
+      "initial_request": {
+        "query": "(TITLE_ABS:((photogranul* OR \"photo granul*\" OR photo-granul* OR \"oxygenic photogranul*\"))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+        "format": "json",
+        "resultType": "core",
+        "pageSize": 100,
+        "cursorMark": "*",
+        "synonym": "false"
+      },
+      "page_log": [
+        {
+          "page": 1,
+          "request": {
+            "next_cursor": null,
+            "params": {
+              "cursorMark": "*",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((photogranul* OR \"photo granul*\" OR photo-granul* OR \"oxygenic photogranul*\"))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": null,
+            "provider_request": {
+              "cursorMark": "*",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((photogranul* OR \"photo granul*\" OR photo-granul* OR \"oxygenic photogranul*\"))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 55
+          },
+          "received_at": "2026-12-02T16:30:47+00:00",
+          "returned_count": 55
+        }
+      ],
+      "unique_count": 55,
+      "duplicate_count": 0
+    },
+    {
+      "query": {
+        "id": "PUBMED-PA",
+        "stage": "v0.3",
+        "database": "pubmed",
+        "term": "(\"pink berr*\"[tiab] OR \"algal bacterial granul*\"[tiab] OR \"algal-bacterial granul*\"[tiab] OR \"algal bacteri* aggregat*\"[tiab] OR \"microalgal bacteri* aggregat*\"[tiab] OR \"microalgal-bacterial aggregat*\"[tiab] OR \"microalgae bacterial granul*\"[tiab] OR \"microalgae-bacteria aggregat*\"[tiab] OR \"microalgae bacteria aggregat*\"[tiab] OR \"algae-bacteria aggregat*\"[tiab] OR cryoconit*[tiab] OR \"phototroph* aggregat*\"[tiab] OR \"phototroph* granul*\"[tiab] OR \"cyanobacter* aggregat*\"[tiab] OR \"cyanobacter* granul*\"[tiab] OR \"phototroph* consorti*\"[tiab] OR \"phototroph* berr*\"[tiab]) AND (formati*[tiab] OR aggregat*[tiab] OR granulati*[tiab] OR develop*[tiab] OR structur*[tiab] OR cohesi*[tiab] OR disintegrat*[tiab] OR detach*[tiab] OR breakag*[tiab] OR stratif*[tiab] OR \"re-growth\"[tiab] OR fragment*[tiab] OR breakup[tiab] OR break-up[tiab] OR disrupt*[tiab] OR dispers*[tiab] OR regrow*[tiab] OR regenerat*[tiab] OR reassembl*[tiab] OR persist*[tiab] OR recover*[tiab] OR function*[tiab] OR activit*[tiab] OR respirat*[tiab] OR photosynth*[tiab])"
+      },
+      "documentation": "https://www.ncbi.nlm.nih.gov/sites/books/NBK25499/",
+      "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+      "completed_at": "2026-12-02T16:30:49+00:00",
+      "errors": [],
+      "last_attempt": {
+        "params": {
+          "db": "pubmed",
+          "retmax": 318,
+          "retmode": "json",
+          "retstart": 0,
+          "sort": "pub_date",
+          "term": "((\"pink berr*\"[tiab] OR \"algal bacterial granul*\"[tiab] OR \"algal-bacterial granul*\"[tiab] OR \"algal bacteri* aggregat*\"[tiab] OR \"microalgal bacteri* aggregat*\"[tiab] OR \"microalgal-bacterial aggregat*\"[tiab] OR \"microalgae bacterial granul*\"[tiab] OR \"microalgae-bacteria aggregat*\"[tiab] OR \"microalgae bacteria aggregat*\"[tiab] OR \"algae-bacteria aggregat*\"[tiab] OR cryoconit*[tiab] OR \"phototroph* aggregat*\"[tiab] OR \"phototroph* granul*\"[tiab] OR \"cyanobacter* aggregat*\"[tiab] OR \"cyanobacter* granul*\"[tiab] OR \"phototroph* consorti*\"[tiab] OR \"phototroph* berr*\"[tiab]) AND (formati*[tiab] OR aggregat*[tiab] OR granulati*[tiab] OR develop*[tiab] OR structur*[tiab] OR cohesi*[tiab] OR disintegrat*[tiab] OR detach*[tiab] OR breakag*[tiab] OR stratif*[tiab] OR \"re-growth\"[tiab] OR fragment*[tiab] OR breakup[tiab] OR break-up[tiab] OR disrupt*[tiab] OR dispers*[tiab] OR regrow*[tiab] OR regenerat*[tiab] OR reassembl*[tiab] OR persist*[tiab] OR recover*[tiab] OR function*[tiab] OR activit*[tiab] OR respirat*[tiab] OR photosynth*[tiab])) AND (1800/01/01:2026/12/02[dp])"
+        },
+        "partition": "root"
+      },
+      "leaf_reported_count": 318,
+      "next_cursor": null,
+      "pages": 1,
+      "partitions": [
+        {
+          "count": 318,
+          "end": "2026-12-02",
+          "exclude_through": null,
+          "key": "root",
+          "offset": 318,
+          "pages": 1,
+          "probe": {
+            "querytranslation": "(\"pink berr*\"[Title/Abstract] OR \"algal bacterial granul*\"[Title/Abstract] OR \"algal bacterial granul*\"[Title/Abstract] OR \"algal bacteri* aggregat*\"[Title/Abstract] OR \"microalgal bacteri* aggregat*\"[Title/Abstract] OR \"microalgal bacterial aggregat*\"[Title/Abstract] OR \"microalgae bacterial granul*\"[Title/Abstract] OR \"microalgae bacteria aggregat*\"[Title/Abstract] OR \"microalgae bacteria aggregat*\"[Title/Abstract] OR \"algae bacteria aggregat*\"[Title/Abstract] OR \"cryoconit*\"[Title/Abstract] OR \"phototroph* aggregat*\"[Title/Abstract] OR \"phototroph* granul*\"[Title/Abstract] OR \"cyanobacter* aggregat*\"[Title/Abstract] OR \"phototroph* consorti*\"[Title/Abstract]) AND (\"formati*\"[Title/Abstract] OR \"aggregat*\"[Title/Abstract] OR \"granulati*\"[Title/Abstract] OR \"develop*\"[Title/Abstract] OR \"structur*\"[Title/Abstract] OR \"cohesi*\"[Title/Abstract] OR \"disintegrat*\"[Title/Abstract] OR \"detach*\"[Title/Abstract] OR \"breakag*\"[Title/Abstract] OR \"stratif*\"[Title/Abstract] OR \"re-growth\"[Title/Abstract] OR \"fragment*\"[Title/Abstract] OR \"breakup\"[Title/Abstract] OR \"break-up\"[Title/Abstract] OR \"disrupt*\"[Title/Abstract] OR \"dispers*\"[Title/Abstract] OR \"regrow*\"[Title/Abstract] OR \"regenerat*\"[Title/Abstract] OR \"reassembl*\"[Title/Abstract] OR \"persist*\"[Title/Abstract] OR \"recover*\"[Title/Abstract] OR \"function*\"[Title/Abstract] OR \"activit*\"[Title/Abstract] OR \"respirat*\"[Title/Abstract] OR \"photosynth*\"[Title/Abstract]) AND 1800/01/01:2026/12/02[Date - Publication]",
+            "received_at": "2026-12-02T16:30:48+00:00",
+            "request": {
+              "db": "pubmed",
+              "retmax": 0,
+              "retmode": "json",
+              "retstart": 0,
+              "sort": "pub_date",
+              "term": "((\"pink berr*\"[tiab] OR \"algal bacterial granul*\"[tiab] OR \"algal-bacterial granul*\"[tiab] OR \"algal bacteri* aggregat*\"[tiab] OR \"microalgal bacteri* aggregat*\"[tiab] OR \"microalgal-bacterial aggregat*\"[tiab] OR \"microalgae bacterial granul*\"[tiab] OR \"microalgae-bacteria aggregat*\"[tiab] OR \"microalgae bacteria aggregat*\"[tiab] OR \"algae-bacteria aggregat*\"[tiab] OR cryoconit*[tiab] OR \"phototroph* aggregat*\"[tiab] OR \"phototroph* granul*\"[tiab] OR \"cyanobacter* aggregat*\"[tiab] OR \"cyanobacter* granul*\"[tiab] OR \"phototroph* consorti*\"[tiab] OR \"phototroph* berr*\"[tiab]) AND (formati*[tiab] OR aggregat*[tiab] OR granulati*[tiab] OR develop*[tiab] OR structur*[tiab] OR cohesi*[tiab] OR disintegrat*[tiab] OR detach*[tiab] OR breakag*[tiab] OR stratif*[tiab] OR \"re-growth\"[tiab] OR fragment*[tiab] OR breakup[tiab] OR break-up[tiab] OR disrupt*[tiab] OR dispers*[tiab] OR regrow*[tiab] OR regenerat*[tiab] OR reassembl*[tiab] OR persist*[tiab] OR recover*[tiab] OR function*[tiab] OR activit*[tiab] OR respirat*[tiab] OR photosynth*[tiab])) AND (1800/01/01:2026/12/02[dp])"
+            },
+            "warninglist": {
+              "outputmessages": [],
+              "phrasesignored": [],
+              "quotedphrasesnotfound": [
+                "\"cyanobacter* granul*\"[tiab]",
+                "\"phototroph* berr*\"[tiab]"
+              ]
+            }
+          },
+          "root_start": "1800-01-01",
+          "start": "1800-01-01",
+          "status": "complete"
+        }
+      ],
+      "reported_count": 318,
+      "returned_count": 318,
+      "started_at": "2026-12-02T16:30:47+00:00",
+      "status": "complete",
+      "initial_request": {
+        "db": "pubmed",
+        "term": "((\"pink berr*\"[tiab] OR \"algal bacterial granul*\"[tiab] OR \"algal-bacterial granul*\"[tiab] OR \"algal bacteri* aggregat*\"[tiab] OR \"microalgal bacteri* aggregat*\"[tiab] OR \"microalgal-bacterial aggregat*\"[tiab] OR \"microalgae bacterial granul*\"[tiab] OR \"microalgae-bacteria aggregat*\"[tiab] OR \"microalgae bacteria aggregat*\"[tiab] OR \"algae-bacteria aggregat*\"[tiab] OR cryoconit*[tiab] OR \"phototroph* aggregat*\"[tiab] OR \"phototroph* granul*\"[tiab] OR \"cyanobacter* aggregat*\"[tiab] OR \"cyanobacter* granul*\"[tiab] OR \"phototroph* consorti*\"[tiab] OR \"phototroph* berr*\"[tiab]) AND (formati*[tiab] OR aggregat*[tiab] OR granulati*[tiab] OR develop*[tiab] OR structur*[tiab] OR cohesi*[tiab] OR disintegrat*[tiab] OR detach*[tiab] OR breakag*[tiab] OR stratif*[tiab] OR \"re-growth\"[tiab] OR fragment*[tiab] OR breakup[tiab] OR break-up[tiab] OR disrupt*[tiab] OR dispers*[tiab] OR regrow*[tiab] OR regenerat*[tiab] OR reassembl*[tiab] OR persist*[tiab] OR recover*[tiab] OR function*[tiab] OR activit*[tiab] OR respirat*[tiab] OR photosynth*[tiab])) AND (1800/01/01:2026/12/02[dp])",
+        "retmode": "json",
+        "sort": "pub_date",
+        "retstart": 0,
+        "retmax": 0
+      },
+      "page_log": [
+        {
+          "page": 1,
+          "request": {
+            "params": {
+              "db": "pubmed",
+              "retmax": 318,
+              "retmode": "json",
+              "retstart": 0,
+              "sort": "pub_date",
+              "term": "((\"pink berr*\"[tiab] OR \"algal bacterial granul*\"[tiab] OR \"algal-bacterial granul*\"[tiab] OR \"algal bacteri* aggregat*\"[tiab] OR \"microalgal bacteri* aggregat*\"[tiab] OR \"microalgal-bacterial aggregat*\"[tiab] OR \"microalgae bacterial granul*\"[tiab] OR \"microalgae-bacteria aggregat*\"[tiab] OR \"microalgae bacteria aggregat*\"[tiab] OR \"algae-bacteria aggregat*\"[tiab] OR cryoconit*[tiab] OR \"phototroph* aggregat*\"[tiab] OR \"phototroph* granul*\"[tiab] OR \"cyanobacter* aggregat*\"[tiab] OR \"cyanobacter* granul*\"[tiab] OR \"phototroph* consorti*\"[tiab] OR \"phototroph* berr*\"[tiab]) AND (formati*[tiab] OR aggregat*[tiab] OR granulati*[tiab] OR develop*[tiab] OR structur*[tiab] OR cohesi*[tiab] OR disintegrat*[tiab] OR detach*[tiab] OR breakag*[tiab] OR stratif*[tiab] OR \"re-growth\"[tiab] OR fragment*[tiab] OR breakup[tiab] OR break-up[tiab] OR disrupt*[tiab] OR dispers*[tiab] OR regrow*[tiab] OR regenerat*[tiab] OR reassembl*[tiab] OR persist*[tiab] OR recover*[tiab] OR function*[tiab] OR activit*[tiab] OR respirat*[tiab] OR photosynth*[tiab])) AND (1800/01/01:2026/12/02[dp])"
+            },
+            "partition": "root",
+            "querytranslation": "(\"pink berr*\"[Title/Abstract] OR \"algal bacterial granul*\"[Title/Abstract] OR \"algal bacterial granul*\"[Title/Abstract] OR \"algal bacteri* aggregat*\"[Title/Abstract] OR \"microalgal bacteri* aggregat*\"[Title/Abstract] OR \"microalgal bacterial aggregat*\"[Title/Abstract] OR \"microalgae bacterial granul*\"[Title/Abstract] OR \"microalgae bacteria aggregat*\"[Title/Abstract] OR \"microalgae bacteria aggregat*\"[Title/Abstract] OR \"algae bacteria aggregat*\"[Title/Abstract] OR \"cryoconit*\"[Title/Abstract] OR \"phototroph* aggregat*\"[Title/Abstract] OR \"phototroph* granul*\"[Title/Abstract] OR \"cyanobacter* aggregat*\"[Title/Abstract] OR \"phototroph* consorti*\"[Title/Abstract]) AND (\"formati*\"[Title/Abstract] OR \"aggregat*\"[Title/Abstract] OR \"granulati*\"[Title/Abstract] OR \"develop*\"[Title/Abstract] OR \"structur*\"[Title/Abstract] OR \"cohesi*\"[Title/Abstract] OR \"disintegrat*\"[Title/Abstract] OR \"detach*\"[Title/Abstract] OR \"breakag*\"[Title/Abstract] OR \"stratif*\"[Title/Abstract] OR \"re-growth\"[Title/Abstract] OR \"fragment*\"[Title/Abstract] OR \"breakup\"[Title/Abstract] OR \"break-up\"[Title/Abstract] OR \"disrupt*\"[Title/Abstract] OR \"dispers*\"[Title/Abstract] OR \"regrow*\"[Title/Abstract] OR \"regenerat*\"[Title/Abstract] OR \"reassembl*\"[Title/Abstract] OR \"persist*\"[Title/Abstract] OR \"recover*\"[Title/Abstract] OR \"function*\"[Title/Abstract] OR \"activit*\"[Title/Abstract] OR \"respirat*\"[Title/Abstract] OR \"photosynth*\"[Title/Abstract]) AND 1800/01/01:2026/12/02[Date - Publication]",
+            "reported_count": 318,
+            "warninglist": {
+              "outputmessages": [],
+              "phrasesignored": [],
+              "quotedphrasesnotfound": [
+                "\"cyanobacter* granul*\"[tiab]",
+                "\"phototroph* berr*\"[tiab]"
+              ]
+            }
+          },
+          "received_at": "2026-12-02T16:30:49+00:00",
+          "returned_count": 318
+        }
+      ],
+      "unique_count": 318,
+      "duplicate_count": 0
+    },
+    {
+      "query": {
+        "id": "EUROPEPMC-PA",
+        "stage": "v0.3",
+        "database": "europe_pmc",
+        "term": "TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))"
+      },
+      "documentation": "https://europepmc.org/RestfulWebService",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "completed_at": "2026-12-02T16:41:39+00:00",
+      "errors": [],
+      "last_attempt": {
+        "params": {
+          "cursorMark": "AoIIPZs6tCc0NDY0ODAy",
+          "format": "json",
+          "pageSize": 100,
+          "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+          "resultType": "core",
+          "synonym": "false"
+        }
+      },
+      "next_cursor": null,
+      "pages": 24,
+      "partitions": null,
+      "reported_count": 2223,
+      "returned_count": 2223,
+      "started_at": "2026-12-02T16:30:49+00:00",
+      "status": "complete",
+      "initial_request": {
+        "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+        "format": "json",
+        "resultType": "core",
+        "pageSize": 100,
+        "cursorMark": "*",
+        "synonym": "false"
+      },
+      "page_log": [
+        {
+          "page": 1,
+          "request": {
+            "next_cursor": "AoIIQDJOACg1NTY3NzcxMA==",
+            "params": {
+              "cursorMark": "*",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIQDJOACg1NTY3NzcxMA==",
+            "provider_request": {
+              "cursorMark": "*",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:31:22+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 2,
+          "request": {
+            "next_cursor": "AoIIQA2tmig1Njk3MjQwNw==",
+            "params": {
+              "cursorMark": "AoIIQDJOACg1NTY3NzcxMA==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIQA2tmig1Njk3MjQwNw==",
+            "provider_request": {
+              "cursorMark": "AoIIQDJOACg1NTY3NzcxMA==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:31:36+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 3,
+          "request": {
+            "next_cursor": "AoIIP+y52ig1MzE0OTA2Nw==",
+            "params": {
+              "cursorMark": "AoIIQA2tmig1Njk3MjQwNw==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIP+y52ig1MzE0OTA2Nw==",
+            "provider_request": {
+              "cursorMark": "AoIIQA2tmig1Njk3MjQwNw==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:32:06+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 4,
+          "request": {
+            "next_cursor": "AoIIP86apSg0ODM4NjQ4Ng==",
+            "params": {
+              "cursorMark": "AoIIP+y52ig1MzE0OTA2Nw==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIP86apSg0ODM4NjQ4Ng==",
+            "provider_request": {
+              "cursorMark": "AoIIP+y52ig1MzE0OTA2Nw==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:32:18+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 5,
+          "request": {
+            "next_cursor": "AoIIP7PTHCg1MTQ4NzIxMg==",
+            "params": {
+              "cursorMark": "AoIIP86apSg0ODM4NjQ4Ng==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIP7PTHCg1MTQ4NzIxMg==",
+            "provider_request": {
+              "cursorMark": "AoIIP86apSg0ODM4NjQ4Ng==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:32:20+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 6,
+          "request": {
+            "next_cursor": "AoIIP5wkdCg1MTcyNjAyNw==",
+            "params": {
+              "cursorMark": "AoIIP7PTHCg1MTQ4NzIxMg==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIP5wkdCg1MTcyNjAyNw==",
+            "provider_request": {
+              "cursorMark": "AoIIP7PTHCg1MTQ4NzIxMg==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:32:31+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 7,
+          "request": {
+            "next_cursor": "AoIIP4e9+Cg0ODI1Njk1Mw==",
+            "params": {
+              "cursorMark": "AoIIP5wkdCg1MTcyNjAyNw==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIP4e9+Cg0ODI1Njk1Mw==",
+            "provider_request": {
+              "cursorMark": "AoIIP5wkdCg1MTcyNjAyNw==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:32:42+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 8,
+          "request": {
+            "next_cursor": "AoIIP28sEig0Mzg0NDAyMw==",
+            "params": {
+              "cursorMark": "AoIIP4e9+Cg0ODI1Njk1Mw==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIP28sEig0Mzg0NDAyMw==",
+            "provider_request": {
+              "cursorMark": "AoIIP4e9+Cg0ODI1Njk1Mw==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:33:00+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 9,
+          "request": {
+            "next_cursor": "AoIIP1sKvyg1MDU1NDEwNw==",
+            "params": {
+              "cursorMark": "AoIIP28sEig0Mzg0NDAyMw==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIP1sKvyg1MDU1NDEwNw==",
+            "provider_request": {
+              "cursorMark": "AoIIP28sEig0Mzg0NDAyMw==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:33:30+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 10,
+          "request": {
+            "next_cursor": "AoIIP0e7QCg0NjMwNTk2NQ==",
+            "params": {
+              "cursorMark": "AoIIP1sKvyg1MDU1NDEwNw==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIP0e7QCg0NjMwNTk2NQ==",
+            "provider_request": {
+              "cursorMark": "AoIIP1sKvyg1MDU1NDEwNw==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:33:43+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 11,
+          "request": {
+            "next_cursor": "AoIIPzAAGCgzODk1MDA4OA==",
+            "params": {
+              "cursorMark": "AoIIP0e7QCg0NjMwNTk2NQ==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIPzAAGCgzODk1MDA4OA==",
+            "provider_request": {
+              "cursorMark": "AoIIP0e7QCg0NjMwNTk2NQ==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:34:00+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 12,
+          "request": {
+            "next_cursor": "AoIIPx6Y9igzOTY2MjY4Mg==",
+            "params": {
+              "cursorMark": "AoIIPzAAGCgzODk1MDA4OA==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIPx6Y9igzOTY2MjY4Mg==",
+            "provider_request": {
+              "cursorMark": "AoIIPzAAGCgzODk1MDA4OA==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:34:05+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 13,
+          "request": {
+            "next_cursor": "AoIIPw22bSg0MDY5NzQ4NQ==",
+            "params": {
+              "cursorMark": "AoIIPx6Y9igzOTY2MjY4Mg==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIPw22bSg0MDY5NzQ4NQ==",
+            "provider_request": {
+              "cursorMark": "AoIIPx6Y9igzOTY2MjY4Mg==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:34:21+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 14,
+          "request": {
+            "next_cursor": "AoIIPwApgCgzMjk2MjU2Nw==",
+            "params": {
+              "cursorMark": "AoIIPw22bSg0MDY5NzQ4NQ==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIPwApgCgzMjk2MjU2Nw==",
+            "provider_request": {
+              "cursorMark": "AoIIPw22bSg0MDY5NzQ4NQ==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:35:10+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 15,
+          "request": {
+            "next_cursor": "AoIIPuIxcig0MDYyNDAyNg==",
+            "params": {
+              "cursorMark": "AoIIPwApgCgzMjk2MjU2Nw==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIPuIxcig0MDYyNDAyNg==",
+            "provider_request": {
+              "cursorMark": "AoIIPwApgCgzMjk2MjU2Nw==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:36:03+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 16,
+          "request": {
+            "next_cursor": "AoIIPsdnLCgzNDUwMTM5NA==",
+            "params": {
+              "cursorMark": "AoIIPuIxcig0MDYyNDAyNg==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIPsdnLCgzNDUwMTM5NA==",
+            "provider_request": {
+              "cursorMark": "AoIIPuIxcig0MDYyNDAyNg==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:36:38+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 17,
+          "request": {
+            "next_cursor": "AoIIPq8lBSgyODQyNTE5Ng==",
+            "params": {
+              "cursorMark": "AoIIPsdnLCgzNDUwMTM5NA==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIPq8lBSgyODQyNTE5Ng==",
+            "provider_request": {
+              "cursorMark": "AoIIPsdnLCgzNDUwMTM5NA==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:38:35+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 18,
+          "request": {
+            "next_cursor": "AoIIPpmsMCgzMzk0NjYzNQ==",
+            "params": {
+              "cursorMark": "AoIIPq8lBSgyODQyNTE5Ng==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIPpmsMCgzMzk0NjYzNQ==",
+            "provider_request": {
+              "cursorMark": "AoIIPq8lBSgyODQyNTE5Ng==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:39:57+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 19,
+          "request": {
+            "next_cursor": "AoIIPoSFbCgzNjg2MjM4Mw==",
+            "params": {
+              "cursorMark": "AoIIPpmsMCgzMzk0NjYzNQ==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIPoSFbCgzNjg2MjM4Mw==",
+            "provider_request": {
+              "cursorMark": "AoIIPpmsMCgzMzk0NjYzNQ==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:40:48+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 20,
+          "request": {
+            "next_cursor": "AoIIPl1zDSgxNjg3MDg0Mg==",
+            "params": {
+              "cursorMark": "AoIIPoSFbCgzNjg2MjM4Mw==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIPl1zDSgxNjg3MDg0Mg==",
+            "provider_request": {
+              "cursorMark": "AoIIPoSFbCgzNjg2MjM4Mw==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:40:58+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 21,
+          "request": {
+            "next_cursor": "AoIIPiO4/ygxNDY0ODE0Mw==",
+            "params": {
+              "cursorMark": "AoIIPl1zDSgxNjg3MDg0Mg==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIPiO4/ygxNDY0ODE0Mw==",
+            "provider_request": {
+              "cursorMark": "AoIIPl1zDSgxNjg3MDg0Mg==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:41:10+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 22,
+          "request": {
+            "next_cursor": "AoIIPcv9CiY5MzUwOTM=",
+            "params": {
+              "cursorMark": "AoIIPiO4/ygxNDY0ODE0Mw==",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIPcv9CiY5MzUwOTM=",
+            "provider_request": {
+              "cursorMark": "AoIIPiO4/ygxNDY0ODE0Mw==",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:41:17+00:00",
+          "returned_count": 100
+        },
+        {
+          "page": 23,
+          "request": {
+            "next_cursor": "AoIIPZs6tCc0NDY0ODAy",
+            "params": {
+              "cursorMark": "AoIIPcv9CiY5MzUwOTM=",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": "AoIIPZs6tCc0NDY0ODAy",
+            "provider_request": {
+              "cursorMark": "AoIIPcv9CiY5MzUwOTM=",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:41:32+00:00",
+          "returned_count": 23
+        },
+        {
+          "page": 24,
+          "request": {
+            "next_cursor": null,
+            "params": {
+              "cursorMark": "AoIIPZs6tCc0NDY0ODAy",
+              "format": "json",
+              "pageSize": 100,
+              "query": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "synonym": "false"
+            },
+            "provider_next_cursor": null,
+            "provider_request": {
+              "cursorMark": "AoIIPZs6tCc0NDY0ODAy",
+              "pageSize": 100,
+              "queryString": "(TITLE_ABS:((((alga* OR microalga*) AND bacter* AND (granul* OR aggregat*)) OR cryoconit* OR ((phototroph* OR cyanobacter*) AND (aggregat* OR granul* OR consorti* OR berr*)) OR \"pink berry\" OR \"pink berries\") AND (formati* OR aggregat* OR granulati* OR develop* OR structur* OR organis* OR organiz* OR cohesi* OR disintegrat* OR detach* OR breakag* OR stratif* OR fragment* OR breakup OR break-up OR disrupt* OR dispers* OR regrow* OR regenerat* OR reassembl* OR persist* OR recover* OR function* OR activit* OR respirat* OR photosynth*))) AND FIRST_PDATE:[1800-01-01 TO 2026-12-02]",
+              "resultType": "core",
+              "sort": "",
+              "synonym": false
+            },
+            "provider_version": "6.9",
+            "reported_count": 2223
+          },
+          "received_at": "2026-12-02T16:41:39+00:00",
+          "returned_count": 0
+        }
+      ],
+      "unique_count": 2223,
+      "duplicate_count": 0
+    }
+  ],
+  "files": {
+    "records.jsonl": {
+      "sha256": "da69bd1e09aa92e4a8834796b906d4056a152696d98e1f25049a7203a18f966f",
+      "rows": 2617
+    },
+    "metadata.jsonl": {
+      "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+      "rows": 2617
+    }
+  },
+  "exported_at": "2026-12-02T16:41:49+00:00",
+  "pubmed_metadata": {
+    "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi",
+    "events": [
+      {
+        "at": "2026-12-02T16:41:43+00:00",
+        "error": null,
+        "request": {
+          "db": "pubmed",
+          "id": "9446684,9560427,10985742,11077152,11907675,12448724,12768448,12839739,13130009,15862448,16260289,16269785,16328651,16346289,16477966,16555074,16944338,17055623,17072679,17082391,17407799,17829211,17922762,18344357,19015814,19057843,19180454,19450909,19778277,20532733,20664552,21695059,21779277,21966918,22168226,22422126,23124549,23266397,23571665,24267588,24283367,24285361,24346230,24428801,24433483,24463093,24946703,24946985,25154048,25566210,25575306,25752132,25852658,25855527,25944809,26104673,26191051,26407568,26572547,26687319,26691594,26759918,26872582,26936447,27082956,27095815,27113725,27128995,27261672,27306554,27372266,27422766,27485510,27822618,27897429,27943630,27993037,27999874,28233977,28334248,28600685,28649411,28663747,28694179,28697582,28721245,28779675,28881250,28928719,28933317,28987869,29056369,29198031,29213356,29228256,29239717,29263358,29413381,29414745,29458469",
+          "retmode": "xml"
+        },
+        "saved_count": 100
+      },
+      {
+        "at": "2026-12-02T16:41:45+00:00",
+        "error": null,
+        "request": {
+          "db": "pubmed",
+          "id": "29485392,29505719,29540720,29551210,29573241,29620504,29622615,29629854,29696336,29755429,29767710,29844378,30018384,30022608,30036752,30081281,30087659,30153020,30340167,30390540,30599356,30619224,30719551,30888722,31087565,31117527,31132102,31134036,31255824,31333595,31584307,31670206,31689942,31697309,31790233,32006806,32041075,32582104,32697190,32961457,32990745,33006374,33038621,33038652,33054165,33219409,33305497,33360616,33659439,33751971,34195589,34255495,34327792,34346142,34545673,34627905,34664398,34743817,34845291,34898377,34899626,34954174,35020747,35051449,35154026,35220065,35276148,35317857,35405212,35459792,35460843,35462016,35477103,35747370,35760913,35815122,35817111,35893640,36014072,36160236,36399810,36470452,36574543,36617440,36642923,36736568,36779371,36789451,36798152,36894609,36927063,36934501,36939373,36944303,36997724,37087006,37172746,37178844,37186046,37224721",
+          "retmode": "xml"
+        },
+        "saved_count": 100
+      },
+      {
+        "at": "2026-12-02T16:41:48+00:00",
+        "error": null,
+        "request": {
+          "db": "pubmed",
+          "id": "37257745,37269488,37273233,37300965,37316073,37317084,37341942,37343877,37374983,37401840,37404190,37453682,37536005,37572353,37595699,37621052,37653452,37659235,37739838,37813028,37839748,37848997,37886803,37886817,37894103,37937832,37966591,37979801,38029980,38087431,38149278,38158093,38175233,38218496,38242520,38561371,38640991,38670289,38685514,38750762,38751720,38760842,38762929,38801804,38814540,38830287,38875855,38880135,38908765,38976963,38982048,39024667,39074753,39078165,39122024,39153323,39209168,39247954,39273391,39299117,39378731,39447357,39454679,39471530,39492539,39524692,39562434,39581442,39608416,39672061,39672499,39716577,39755200,39764963,39900561,39910915,39953364,39954438,40043650,40084078,40089034,40096869,40130008,40156996,40245994,40250180,40259990,40368314,40450007,40456330,40541978,40570620,40577531,40706160,40753896,40763522,40780365,40822389,40835345,40858016",
+          "retmode": "xml"
+        },
+        "saved_count": 100
+      },
+      {
+        "at": "2026-12-02T16:41:49+00:00",
+        "error": null,
+        "request": {
+          "db": "pubmed",
+          "id": "40883308,40897092,40939656,40946608,40997461,41059690,41087392,41207013,41297300,41297304,41407048,41408587,41438701,41494560,41501153,41554441,41571110,41597681,41630784,41636536,41638332,41694331,41720234,41764316,41780389,41797140,41831799,41865545,41876072,41886841,41903249,41932521,41955982,41980423,41980642,42034293,42085791,42106153,42172833,42248073,42248261,42248379,42264406,42322968,42372984,42413593,42417725,42455936,42575477,42648381,42667720,42685249,42728232,42781108,42784928,42800530,42832331,42837011,42849396,42874192,42878705,42891879,42975490,43008445,43033482,43050948,43067417,43072499,43086951",
+          "retmode": "xml"
+        },
+        "saved_count": 69
+      }
+    ],
+    "available_count": 369,
+    "requested_input_count": 369,
+    "status": "complete"
+  },
+  "pubmed_europe_pmc_overlap": {
+    "basis": "exact normalized PMID among records retrieved so far",
+    "query_status": "complete",
+    "shared_distinct_pmid_count": 358,
+    "europe_pmc_records_with_shared_pmid_count": 358
+  },
+  "discovery_count": 2617
+}
