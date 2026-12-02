@@ -1,0 +1,7 @@
+# SRC-013 independent verification
+
+The coordinator verified reviewer A's extraction on 2026-12-02 by rendering page 32 of the archived version of record and inspecting Fig. 7e. The red fluorescence, transmitted-light and merged images show the same arrangement of adjacent cells. All six views depict one field. The figure caption identifies the group as a picocyanobacterial aggregate and gives a 2.5 µm scale bar. The outline in the merged view does not identify a physical matrix or measure cohesion. [Version of record](https://pmc-oa-opendata.s3.amazonaws.com/PMC10078663.1/PMC10078663.1.pdf)
+
+Methods §2.5 describes fixed samples and identifies earlier curated counts for nitrogen-fixing taxa in the larger size fraction. Fig. 7g analyses those counts. Fig. 7e provides a single structural example with no specimen identifier linking it to a count or dated series. The Fig. 7 caption gives 20–180 µm and §3.7 on page 33 gives 20–80 µm for the examples. Neither range measures the pictured cluster. The published record supplies no denominator for its prevalence or matched observation of breakup. [Article and data availability](https://pmc.ncbi.nlm.nih.gov/articles/PMC10078663/)
+
+Approve OBS-190 under STU-038 for v0.3 as a qualitative structural observation. Its six-question assessment correctly leaves temporal persistence, functional recovery and within-parent comparison unresolved. Preserve the preprint relationship and the unresolved image-level provenance of archived Tara imagery.

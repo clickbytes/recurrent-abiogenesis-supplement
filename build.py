@@ -199,7 +199,8 @@ def inputs():
                  if (ROOT / p).is_file())
     for folder in SOURCES:
         files.extend(p.relative_to(ROOT) for p in sorted((ROOT / folder).rglob("*"))
-                     if p.is_file() and "__pycache__" not in p.parts)
+                     if p.is_file() and "__pycache__" not in p.parts
+                     and not p.is_relative_to(ROOT / "data/derived"))
     return files
 
 

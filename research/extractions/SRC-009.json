@@ -4,7 +4,7 @@
     {
       "id": "SRC-009",
       "candidate": "CAN-036",
-      "status": "pending",
+      "status": "approved",
       "related_publications": [],
       "citation": "Foster, Sztejrenszus and Kuypers (2013). *Measuring carbon and N₂ fixation in field populations of colonial and free-living unicellular cyanobacteria using nanometer-scale secondary ion mass spectrometry*, *Journal of Phycology* 49(3), 502–516.",
       "canonical_url": "https://doi.org/10.1111/jpy.12057",
@@ -14,7 +14,7 @@
       "peer_review": "peer-reviewed regular article",
       "language": "English",
       "pmid": "27007039",
-            "access": "Full primary 15-page Max Planck publisher PDF (item_2484493_2, file 3251109) and Wiley text/metadata inspected 2026-12-02 17:41:16 UTC. Original main Figs. 1–4 and Tables 1–3 viewed. Wiley lists native Table S1 (DOCX), Figs. S1 and S2 (TIFF), but files unavailable on attempted links.",
+      "access": "Full primary 15-page Max Planck publisher PDF (item_2484493_2, file 3251109) and Wiley text/metadata inspected 2026-12-02 17:41:16 UTC. Original main Figs. 1–4 and Tables 1–3 viewed. Wiley lists native Table S1 (DOCX), Figs. S1 and S2 (TIFF), but files unavailable on attempted links.",
       "data_reuse": "PDF and Wiley HTML are publicly readable; Crossref VoR link points to Wiley terms, not an explicit permissive licence. Native figure reuse rights, raw NanoSIMS/ROI, count and EA-IRMS data availability not established. Do not redistribute article and graphical assets based on readability alone.",
       "extractor": "reviewer A",
       "s1": [
@@ -24,7 +24,15 @@
         "**Persistence.** Separate colonies remain observable through 18.3 h (Table 1). Figs. 2–4 and Table 2 show isotope assimilation over intervals ending at 3.8, 12.3 and 18.3 h. They do not measure continuously on the same colonies or establish retained function through loss of structure. Daytime cellular nitrogen labelling could include uptake of label fixed and released by other organisms (Discussion pp. 512–513).",
         "**Breakup.** No intentionally timed split, identified released fragment, or post-breakup function was tracked in the inspected design. Mixing, filtration and fixation are sample preparation and might alter apparent colonies, not observed breakup events (Methods pp. 503–504).",
         "**Proposed discrimination.** Record baseline geometry and function in identifiable wet colonies, then link material through a timed split and compare matched retained-architecture and rearranged portions with the same light and media history. Follow early and later functional measurements and separate incorporation of labelled dissolved nitrogen from direct fixation if using this endpoint. This is a proposed design addressing gaps in Figs. 1–4, not a result or prerequisite for study eligibility. [Q-001](Q-001.md)"
-      ]
+      ],
+      "verification": {
+        "reviewer": "reviewer C",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-009.md",
+        "evidence_locations": [
+          "Max Planck archived VoR, Methods and Results, Figures 1–4 and Tables 1–3. Native supplements unavailable."
+        ]
+      }
     }
   ],
   "studies": [
@@ -49,10 +57,11 @@
       "title": "Linear phenotype observed within the Station ALOHA incubation family",
       "system": "Connected linear group phenotype of Crocosphaera watsonii-like cells, provisionally v0.3.1. Same ALOHA field sample and incubation experiment as STU-030. Not a tracked fragment or independently assigned experimental cohort.",
       "stage": "v0.3.1",
-      "boundary_status": "Proposed observation stratum in the same experiment and bottles as STU-030. No statistical independence or separate field collection is implied.",
+      "boundary_status": "Nested linear phenotype within the STU-030 field collection and incubation; one campaign.",
       "related_studies": [
         "STU-030"
-      ]
+      ],
+      "parent_study": "STU-030"
     }
   ],
   "observations": [
@@ -60,7 +69,7 @@
       "id": "OBS-150",
       "study": "STU-030",
       "publication": "SRC-009",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
@@ -85,7 +94,7 @@
         "location": "Fig. 1a–b, p. 506; Methods p. 504, Microscopic identification"
       },
       "timing": {
-        "value": "Field during the study, before the deck incubation according to Results p. 505. Image times within the cruise and elapsed time between views are not reported.",
+        "value": "Field images at the time of the experiment. Results explicitly place Fig. 1a before incubation setup. The timestamp of Fig. 1b relative to setup is unresolved.",
         "location": "Fig. 1a–b caption and Results p. 505"
       },
       "comparator": {
@@ -113,7 +122,7 @@
       "id": "OBS-151",
       "study": "STU-030",
       "publication": "SRC-009",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
@@ -166,7 +175,7 @@
       "id": "OBS-152",
       "study": "STU-030",
       "publication": "SRC-009",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
@@ -219,7 +228,7 @@
       "id": "OBS-153",
       "study": "STU-030",
       "publication": "SRC-009",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
@@ -272,7 +281,7 @@
       "id": "OBS-154",
       "study": "STU-030",
       "publication": "SRC-009",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
@@ -325,7 +334,7 @@
       "id": "OBS-155",
       "study": "STU-030",
       "publication": "SRC-009",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
@@ -346,7 +355,7 @@
         "value": "not applicable"
       },
       "function": {
-        "value": "Measured ¹⁵N atom%, active counts and inferred N fixation in fmol N cell⁻¹ h⁻¹. Nondividing colonial means ± SE 0.26 ± 0.05 (49/56), 0.59 ± 0.08 (56/68), 0.66 ± 0.07 (93/93). Free means 0.14 ± 0.09 (4/8), 0.50 ± 0.12 (11/11), 0.76 ± 0.12 (13/13). Inactive cells excluded from mean by Table 2 note c. Cellular N estimated using C:N 8.6. Baseline rate not applicable.",
+        "value": "Measured ¹⁵N atom%, active counts and inferred N fixation in fmol N cell⁻¹ h⁻¹. Nondividing colonial means ± SE 0.26 ± 0.05 (49/56), 0.59 ± 0.08 (56/68), 0.66 ± 0.07 (93/93). Free means 0.14 ± 0.09 (4/8), 0.50 ± 0.12 (11/11), 0.76 ± 0.12 (13/13). Inactive cells excluded from mean by Table 2 note c. Cellular N estimated using C:N 8.6. Baseline rate not applicable. Table 2 gives 49/56 (88%) enriched nondividing colonial cells at 3.8 h. The abstract's 85% has an unspecified denominator.",
         "location": "Figs. 2e–f p. 508, 3c–d/g–h/k–l and 4b p. 509; Table 2 p. 507; Methods p. 505 eqs. 1–2,4"
       },
       "timing": {
@@ -378,7 +387,7 @@
       "id": "OBS-156",
       "study": "STU-030",
       "publication": "SRC-009",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
@@ -435,7 +444,7 @@
       "id": "OBS-157",
       "study": "STU-030",
       "publication": "SRC-009",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
@@ -488,7 +497,7 @@
       "id": "OBS-158",
       "study": "STU-030",
       "publication": "SRC-009",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
@@ -541,7 +550,7 @@
       "id": "OBS-159",
       "study": "STU-030",
       "publication": "SRC-009",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
@@ -598,7 +607,7 @@
       "id": "OBS-160",
       "study": "STU-030",
       "publication": "SRC-009",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
@@ -654,7 +663,7 @@
       "id": "OBS-161",
       "study": "STU-031",
       "publication": "SRC-009",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3.1",
       "system": {
         "value": "Connected linear group phenotype of Crocosphaera watsonii-like cells, provisionally v0.3.1. Same ALOHA field sample and incubation experiment as STU-030. Not a tracked fragment or independently assigned experimental cohort.",
@@ -707,7 +716,7 @@
       "id": "OBS-162",
       "study": "STU-031",
       "publication": "SRC-009",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3.1",
       "system": {
         "value": "Connected linear group phenotype of Crocosphaera watsonii-like cells, provisionally v0.3.1. Same ALOHA field sample and incubation experiment as STU-030. Not a tracked fragment or independently assigned experimental cohort.",
@@ -760,7 +769,7 @@
       "id": "OBS-163",
       "study": "STU-031",
       "publication": "SRC-009",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3.1",
       "system": {
         "value": "Connected linear group phenotype of Crocosphaera watsonii-like cells, provisionally v0.3.1. Same ALOHA field sample and incubation experiment as STU-030. Not a tracked fragment or independently assigned experimental cohort.",
@@ -887,7 +896,7 @@
         "value": "not applicable"
       },
       "function": {
-        "value": "Context-only whole-water N fixation, nmol N L⁻¹ h⁻¹. Table 1 prints 9.41e-3, 1.88e-2, 1.42e-2 at 3.8, 12.3, 18.3 h, n/a at baseline. Results p. 505 assigns the peak to overnight instead.",
+        "value": "Context-only whole-water N fixation, nmol N L⁻¹ h⁻¹. Table 1 prints 9.41e-3, 1.88e-2, 1.42e-2 at 3.8, 12.3, 18.3 h, n/a at baseline. Results p. 505 gives 9.42e-3 for the first endpoint and describes a peak in bottles incubated through darkness. The tabulated peak at 12.3 h follows 4.8 h of darkness; prose leaves the exact endpoint unspecified and the tabulated series declines after 12.3 h.",
         "location": "Table 1 p. 506; Results p. 505; Methods pp. 503–504"
       },
       "timing": {

@@ -235,7 +235,12 @@ def generate(root):
                "pending_observation_series": sum(r["status"] == "pending" for r in data["observations"]),
                "publication_cutoff": data["publication_cutoff"], "stages": data["stages"]}
     (target / "review-counts.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8", newline="\n")
-    tables = ["# Approved evidence tables", "", "Each row is one observation series. Only independently approved records appear.", ""]
+    tables = ["# Approved evidence tables", "",
+              f"The register contains {summary['publications']} publications. "
+              f"Independent reviewers have verified extractions for {summary['approved_publications']}. "
+              f"Of {summary['observations']} observation records, {len(rows)} are approved, "
+              f"{summary['contextual_records']} are contextual and {summary['pending_observation_series']} await verification.",
+              "", "Each row is one approved observation series.", ""]
     for title, columns in (("System and observation unit", ("system", "unit")),
                            ("Parent and breakup", ("parent_tracking", "breakup")),
                            ("Fragment identity", ("fragment_identity",)),

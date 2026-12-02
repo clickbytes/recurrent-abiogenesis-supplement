@@ -3,7 +3,7 @@
     {
       "id": "SRC-011",
       "candidate": "CAN-067",
-      "status": "pending",
+      "status": "approved",
       "related_publications": [],
       "citation": "Cai et al. (2022), *Effect of high ammonia on granular stability and phosphorus recovery of algal-bacterial granules in treatment of synthetic biogas slurry*. Heliyon 8(7), e09844. [DOI 10.1016/j.heliyon.2022.e09844](https://doi.org/10.1016/j.heliyon.2022.e09844)",
       "canonical_url": "https://doi.org/10.1016/j.heliyon.2022.e09844",
@@ -23,7 +23,15 @@
         "**Persistence.** Rs population morphology and low integrity coefficients are reported into d160 while Rc became smaller and fragmented after the d91 increase in reported NH₃–N (Figs. 1, 2a,c; §§3.1–3.4). These sampling visits and a single d90 oxygen-depth comparison do not document continuous shape or function of identified parents. Fig. S2 right section is labelled d170 in the supplement but referred to as d160 in the main narrative; retain both.",
         "**Breakup.** The dark Rc comparison (v0.3.2) reports smaller fragments during stage II with d90/d160 photographs, and the freezer start is described as loose/fragile. Neither has measured event timing or identifiable tracked parent–fragment pairs. Sectioning for the supplemental image documents organization, not regeneration after splitting (Fig. 1, §§3.1, 3.4, Fig. S2).",
         "**Proposed discrimination.** Across independently repeated vessels, label individual seed granules and profile oxygen and integrity before a timed split, then follow matched retained-shape and size-matched rearranged material in both illumination regimes. Include matched disturbance-free and recolonization-source controls and record lag, trajectory and fragment identity. This is proposed to separate survival of pre-existing activity from organization-dependent recovery and replacement, not shown in Figs. 1, 2c, 4 or S2. [Q-001](Q-001.md)"
-      ]
+      ],
+      "verification": {
+        "reviewer": "reviewer C",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-011.md",
+        "evidence_locations": [
+          "PMC9263998.1 VoR Methods and Results; Figs. 1–5 pp. 3–5; published mmc1.docx Figs. S1–S3, images and captions"
+        ]
+      }
     }
   ],
   "studies": [
@@ -51,7 +59,8 @@
       "additional_stages": [
         "v0.3.2"
       ],
-      "boundary_status": "One nested assay family from STU-034, not an independent campaign or paired within-particle light/dark test; one body per condition."
+      "boundary_status": "One nested assay family from STU-034, not an independent campaign or paired within-particle light/dark test; one body per condition.",
+      "parent_study": "STU-034"
     }
   ],
   "observations": [
@@ -59,7 +68,7 @@
       "id": "OBS-170",
       "study": "STU-034",
       "publication": "SRC-011",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
@@ -114,7 +123,7 @@
       "id": "OBS-171",
       "study": "STU-034",
       "publication": "SRC-011",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
@@ -168,7 +177,7 @@
       "id": "OBS-172",
       "study": "STU-034",
       "publication": "SRC-011",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
@@ -223,7 +232,7 @@
       "id": "OBS-173",
       "study": "STU-034",
       "publication": "SRC-011",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Cross-sectional photographs of Rs ABGS, v0.3.",
@@ -250,7 +259,7 @@
         "location": "Supplement Fig. S2; §3.4 p. 4"
       },
       "timing": {
-        "value": "Left d90. Right d170 in SI caption; §3.4 refers to d160 at the end of operation. Timing unresolved; do not reconcile silently.",
+        "value": "Left d90. Right d170 in SI caption; §3.4 refers to d160 at the end of operation. Timing unresolved; do not reconcile silently. Only the left section has a 0.1 mm scale bar.",
         "location": "Supplement Fig. S2; §3.4 p. 4"
       },
       "comparator": {
@@ -278,14 +287,14 @@
       "id": "OBS-174",
       "study": "STU-034",
       "publication": "SRC-011",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Rs granule-associated sludge; extracted pigment assay.",
         "location": "§§2.3, 3.4 pp. 2, 4"
       },
       "unit": {
-        "value": "One Rs vessel; original granules pooled or identity not stated, assay and technical replicate counts not reported.",
+        "value": "Sludge from one Rs vessel. Pooling, the number of source granules and technical replication are unreported.",
         "location": "§§2.3, 3.4 pp. 2, 4"
       },
       "parent_tracking": {
@@ -331,7 +340,7 @@
       "id": "OBS-175",
       "study": "STU-034",
       "publication": "SRC-011",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
@@ -384,7 +393,7 @@
       "id": "OBS-176",
       "study": "STU-034",
       "publication": "SRC-011",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
@@ -405,7 +414,7 @@
         "value": "not applicable"
       },
       "function": {
-        "value": "Extracted protein and polysaccharide contents (text mg/g-VSS, one sentence mg/g-VS) and their plotted ratio. Caption/right axis and text indicate PN/PS dimensionless; series legend appears PS/PN. d160 text gives Rc/Rs PN 61.2/121.1 and PS 76.9/63.3 mg/g-VSS. Conclusion PN 145.3 mg/g-VSS has no matching stated time basis.",
+        "value": "Extracted protein and polysaccharide contents (text mg/g-VSS, one sentence mg/g-VS) and their plotted ratio. Caption/right axis and text indicate PN/PS dimensionless; series legend appears PS/PN. d160 text gives Rc/Rs PN 61.2/121.1 and PS 76.9/63.3 mg/g-VSS. Conclusion PN 145.3 mg/g-VSS has no matching stated time basis. The d160 Rc and Rs component values yield PN/PS of 0.796 and 1.913, respectively, supporting the caption and axis interpretation.",
         "location": "Fig. 3 p. 4; §§2.3, 3.5, Conclusions"
       },
       "timing": {
@@ -437,7 +446,7 @@
       "id": "OBS-177",
       "study": "STU-034",
       "publication": "SRC-011",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
@@ -490,7 +499,7 @@
       "id": "OBS-178",
       "study": "STU-035",
       "publication": "SRC-011",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Three ~1.5 mm bodies, one Rc AGS (v0.3.2), one Rs from photo-period profiled lit, one Rs from dark-period profiled dark (v0.3).",
@@ -511,7 +520,7 @@
         "value": "not applicable"
       },
       "function": {
-        "value": "Direct dissolved O₂ concentration (mg/L) versus the plotted transect depth (µm), sampled every 30 µm using a 10 µm microsensor in O₂-saturated slurry. Text reports penetration 580 µm for AGS and 680 µm for ABGS dark. Fig. 4 light Rs centre remains above plotted baseline; dark Rs centre approaches it; detection limit not reported.",
+        "value": "Direct dissolved O₂ concentration (mg/L) versus the plotted transect depth (µm), sampled every 30 µm using a 10 µm microsensor in O₂-saturated slurry. Text reports penetration 580 µm for AGS and 680 µm for ABGS dark. Fig. 4 light Rs centre remains above plotted baseline; both dark centres approach it; detection limit not reported.",
         "location": "Fig. 4 p. 5; §§2.3, 3.6"
       },
       "timing": {
@@ -543,7 +552,7 @@
       "id": "OBS-179",
       "study": "STU-034",
       "publication": "SRC-011",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
@@ -596,7 +605,7 @@
       "id": "OBS-180",
       "study": "STU-034",
       "publication": "SRC-011",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
@@ -617,7 +626,7 @@
         "value": "not applicable"
       },
       "function": {
-        "value": "SMT operational fractions AP, NAIP and OP (mg/g-TSS). NAIP+OP and (NAIP+OP)/TP are derived sums/fractions, not independent bioavailability assays. Late text mean/snapshot states 44.4 vs 28.7 mg P/g-TSS (Rs/Rc); abstract places ~44 mg/g-SS at d160.",
+        "value": "SMT operational fractions AP, NAIP and OP (mg/g-TSS). NAIP+OP and (NAIP+OP)/TP are derived quantities. Stage-II narrative reports 44.4 and 28.7 mg P/g-TSS (Rs and Rc); exact dates and summary basis unreported. The abstract separately reports about 44 mg P/g-SS at d160 for Rs.",
         "location": "Fig. 5 stacked bars p. 5; §§2.3, 3.8 and Conclusions"
       },
       "timing": {
@@ -625,7 +634,7 @@
         "location": "Fig. 5 stacked bars p. 5; §§2.3, 3.8 and Conclusions"
       },
       "comparator": {
-        "value": "Rc vs Rs in §3.8 narrative; bar R1/R2 mapping inferred from displayed pairing and narrative, not explicit caption.",
+        "value": "Inferred R1 = Rc and R2 = Rs from the positions and heights of the bars relative to the keyed TP lines. The caption leaves this mapping undefined.",
         "location": "Fig. 5 stacked bars p. 5; §§2.3, 3.8 and Conclusions"
       },
       "data": {

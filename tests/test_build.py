@@ -15,6 +15,14 @@ import build
 
 
 class BuildTest(unittest.TestCase):
+    def test_local_generated_tables_are_not_build_inputs(self):
+        self.write("data/derived/evidence.csv", "generated")
+        self.write("data/search/records.json", "[]")
+        with patch.object(build, "ROOT", self.root):
+            paths = build.inputs()
+        self.assertIn(Path("data/search/records.json"), paths)
+        self.assertNotIn(Path("data/derived/evidence.csv"), paths)
+
     def setUp(self):
         work = tempfile.TemporaryDirectory()
         self.addCleanup(work.cleanup)
