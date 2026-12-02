@@ -11,12 +11,18 @@ Branch: `version/v0.3`, started from integrated main `a4668e3`. Repository prose
 | M3 retrieval | Retrieval agent | literature.py and its tests | Durable resume, bounded PubMed partitions, Europe PMC/Crossref and retry tests | Implemented; 20 adapter tests pass; no OpenAlex dependency |
 | M3 build | Build agent and coordinator | build.py, build tests, workflows | S1/S2, URLs, links, rollback and package regression checks | Implemented and locally tested; final-commit Windows/Linux CI still required |
 | M3 evidence register | Coordinator | review.py, records.md, S2, edition.json | Required fields, relationships, counts and generated approved tables | In progress |
-| M4 corpus | Coordinator and catalog agent | Candidate IDs allocated by coordinator | Complete calibrated searches and reconciliation for v0.3 | Four formal queries complete. Citation batches 001–004 are integrated. The register has 3,942 candidates. Paired abstract screening is integrated through CAN-1220. |
-| M5 evidence | Extractor plus independent verifier | Source/study/series IDs allocated by coordinator | Every included source and series verified | 19 publications, twelve fully approved. Of 177 series, 115 are approved, 37 pending and 25 contextual. The 30 study records include nested assays. |
+| M4 corpus | Coordinator and catalog agent | Candidate IDs allocated by coordinator | Complete calibrated searches and reconciliation for v0.3 | Four formal queries complete. Citation batches 001–004 are integrated. The register has 3,942 candidates. Paired abstract screening is integrated through CAN-1320. |
+| M5 evidence | Extractor plus independent verifier | Source/study/series IDs allocated by coordinator | Every included source and series verified | 23 publications, 15 fully approved, three partially approved and five pending. Across 36 study records, 132 observation series are approved, 32 pending and 48 contextual. |
 | M6 release | Coordinator and reviewers | Main text, manifests, final tables | Closed review, final-commit Windows/Linux previews and PDF/package QA | Pending M4/M5; Windows preview PDF build and initial 10-page visual inspection passed; GitHub identity check passed |
 | M7 broader families | Unassigned | v0.3.1 then v0.3.2 | Same cutoff, complete queues and classification | Queued |
 
 ## Resumption order
+
+The [title adjudication](identity-title-adjudication-001.md) covers all 110 frozen groups. Follow up unresolved version relationships there. [FT-008](screening/FT-008-adjudication.md) added SRC-020 through SRC-023. These four publications await extraction and independent figure or table inspection. [TA-026](screening/TA-026-adjudication.md) reached CAN-1320. Continue with the frozen TA-027 packet.
+
+The new [SRC-006](verification/verification-SRC-006.md), [SRC-007](verification/verification-SRC-007.md) and [SRC-012](verification/verification-SRC-012.md) assessments identify which series have direct support. Original figure access still limits SRC-008, SRC-010 and SRC-012. The [SRC-018](verification/verification-SRC-018.md) and [SRC-019](verification/verification-SRC-019.md) reviews distinguish granular morphology from reactor-level endpoints.
+
+## Earlier checkpoints
 
 [Citation batch 004](citation-traversal-batch-004.md) added 797 occurrences, mapped to 80 existing and 328 new candidates. Six occurrence dates remain unresolved. Two separate bibliography positions refer to the same PMID and retain separate provenance. The importer supports these positions without changing earlier edge hashes.
 

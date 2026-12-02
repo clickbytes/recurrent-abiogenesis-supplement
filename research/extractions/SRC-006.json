@@ -1,0 +1,600 @@
+{
+  "protocol": "PROTO-001",
+  "publications": [
+    {
+      "id": "SRC-006",
+      "candidate": "CAN-005",
+      "status": "approved",
+      "related_publications": [],
+      "citation": "He et al. (2018), *Natural sunlight induced rapid formation of water-born algal-bacterial granules in an aerobic bacterial granular photo-sequencing batch reactor*. Journal of Hazardous Materials 359, 222–230. [DOI 10.1016/j.jhazmat.2018.07.051](https://doi.org/10.1016/j.jhazmat.2018.07.051)",
+      "canonical_url": "https://doi.org/10.1016/j.jhazmat.2018.07.051",
+      "version": "published article, ScienceDirect Methods and Results excerpts plus VoR figure",
+      "first_public_publication_date_located": "2018-07-20",
+      "peer_review": "peer-reviewed article",
+      "language": "English",
+      "pmid": "30036752",
+      "access": "Publisher reactor and morphology excerpts, original Figs. 1–8 and the high-resolution Fig. 3 inset checked. Complete Methods and supplements remain unavailable.",
+      "data_reuse": "Published figure images accessible. Underlying numerical measurements, sample crosswalk and permission for figure redistribution were not established.",
+      "extractor": "reviewer B",
+      "s1": [
+        "**Start.** Existing compact, relatively regular, yellowish aerobic bacterial granules with a rod-dominated microscopic view, shown at day 1 in Fig. 1A–B/a–b and identified as seed in the morphology preview. They were not dispersed naïve sludge.",
+        "**Formation.** Fig. 1C–G and detail panels show altered gross colour and filamentous surface features by day 3 and a different darker, filament-rich appearance by day 7. The authors report algae first associating at the surface and later entering the granules (morphology and Conclusions excerpts). It is a change in already aggregated material. Two-day and four-day gaps do not establish continuous kinetics or tracks of specific particles.",
+        "**Cohesion.** Fig. 1 documents physical structure, and the preview proposes filament bridging and EPS as contributors. Mechanical isolation, applied force, shear perturbation and replicate structure cannot be assessed from the accessible portions. A change in visual filaments is not an isolated cohesion mechanism.",
+        "**Persistence.** The sampled population contains granules at day 7. Fig. 4 measures suspension-level oxygen uptake; individual-particle persistence is unresolved.",
+        "**Breakup.** No parent-to-fragment record is shown in Fig. 1 or the opened methods/results excerpts. Any further breakup details and follow-up are unavailable from the unseen full article. Imaging of a selected sample or transfer to a plate is not an observed split.",
+        "**Proposed discrimination.** Track individually identified seed granules through algal entry and any split using a timed frame sequence, then acquire matched pre-event and immediate/late functional measurements on retained versus rearranged portions with light controls. The need follows from Fig. 1's separate sampled photographs, not a result of the paper. [Q-001](Q-001.md)"
+      ],
+      "additional_extractor": "coordinator",
+      "verification": {
+        "reviewer": "reviewer C",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-006.md",
+        "evidence_locations": [
+          "Native publisher Figs. 1–8 and full-resolution Fig. 3 inset, published reactor description and Results excerpts"
+        ]
+      }
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-020",
+      "publications": [
+        "SRC-006"
+      ],
+      "title": "Transition from aerobic bacterial seeds to mixed algal–bacterial granules",
+      "system": "Natural sunlight photo-SBR, existing aerobic bacterial seeds and later phototrophic granules",
+      "stage": "v0.3",
+      "boundary_status": "reviewed campaign/material family; specimen independence not assumed; source access limitations retained",
+      "additional_stages": [
+        "v0.3.2"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-076",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "status": "contextual",
+      "stage": "v0.3.2",
+      "system": {
+        "value": "Natural sunlight photo-SBR, existing aerobic bacterial seeds and later phototrophic granules",
+        "location": "Fig. 1A–B/a–b; publisher Morphological appearances preview"
+      },
+      "unit": {
+        "value": "Selected starting seed granules; n unavailable.",
+        "location": "Fig. 1A–B/a–b; publisher Morphological appearances preview"
+      },
+      "parent_tracking": {
+        "value": "No individually tracked parent trajectory in this series.",
+        "location": "Fig. 1A–B/a–b; publisher Morphological appearances preview"
+      },
+      "breakup": {
+        "value": "No split shown in accessible figure/sections; rest of full article unavailable.",
+        "location": "Fig. 1A–B/a–b; publisher Morphological appearances preview"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Compact yellowish bounded aerobic granule morphology, plate and SEM views.",
+        "location": "Fig. 1A–B/a–b; publisher Morphological appearances preview"
+      },
+      "timing": {
+        "value": "Day 1 visual baseline.",
+        "location": "Fig. 1A–B/a–b; publisher Morphological appearances preview"
+      },
+      "comparator": {
+        "value": "Initial aerobic bacterial granules vs later sunlit samples, unpaired.",
+        "location": "Fig. 1A–B/a–b; publisher Morphological appearances preview"
+      },
+      "data": {
+        "value": "Actual Fig. 1 and publisher Methods/Results preview opened; full manuscript and original sample data unavailable.",
+        "location": "Fig. 1A–B/a–b; publisher Morphological appearances preview"
+      },
+      "time_series": {
+        "value": "Qualitative snapshots only; no fit-ready record.",
+        "location": "Fig. 1A–B/a–b; publisher Morphological appearances preview"
+      },
+      "within_parent": {
+        "value": "No qualifying retained/rearranged within-parent comparison.",
+        "location": "Fig. 1A–B/a–b; publisher Morphological appearances preview"
+      },
+      "interpretation_limit": {
+        "value": "Photo scale bars are not particle-size distributions. Opened excerpts do not establish loading, fracture or persistence of a named body.",
+        "location": "Fig. 1A–B/a–b; publisher Morphological appearances preview"
+      },
+      "verification_record": "research/verification-batch-002.md",
+      "correction_status": "Limited original figure/supplement verification; publication access remains partial. Not approved as comprehensive evidence.",
+      "scope_reason": "Pre-existing nonphototrophic seed is the baseline comparator."
+    },
+    {
+      "id": "OBS-077",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "Natural sunlight photo-SBR, existing aerobic bacterial seeds and later phototrophic granules",
+        "location": "Fig. 1C–G/c–g; publisher Morphological appearances and Conclusions preview"
+      },
+      "unit": {
+        "value": "Separate selected samples; reactor and granule counts unavailable.",
+        "location": "Fig. 1C–G/c–g; publisher Morphological appearances and Conclusions preview"
+      },
+      "parent_tracking": {
+        "value": "No individually tracked parent trajectory in this series.",
+        "location": "Fig. 1C–G/c–g; publisher Morphological appearances and Conclusions preview"
+      },
+      "breakup": {
+        "value": "No split shown in accessible figure/sections; rest of full article unavailable.",
+        "location": "Fig. 1C–G/c–g; publisher Morphological appearances and Conclusions preview"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Algal-associated granular appearance and changing filamentous organisation, macro and SEM views.",
+        "location": "Fig. 1C–G/c–g; publisher Morphological appearances and Conclusions preview"
+      },
+      "timing": {
+        "value": "Day 3 and 7; 2 and 4 d gaps across Fig. 1 whole sequence.",
+        "location": "Fig. 1C–G/c–g; publisher Morphological appearances and Conclusions preview"
+      },
+      "comparator": {
+        "value": "Initial aerobic bacterial granules vs later sunlit samples, unpaired.",
+        "location": "Fig. 1C–G/c–g; publisher Morphological appearances and Conclusions preview"
+      },
+      "data": {
+        "value": "Actual Fig. 1 and publisher Methods/Results preview opened; full manuscript and original sample data unavailable.",
+        "location": "Fig. 1C–G/c–g; publisher Morphological appearances and Conclusions preview"
+      },
+      "time_series": {
+        "value": "Qualitative snapshots only; no fit-ready record.",
+        "location": "Fig. 1C–G/c–g; publisher Morphological appearances and Conclusions preview"
+      },
+      "within_parent": {
+        "value": "No qualifying retained/rearranged within-parent comparison.",
+        "location": "Fig. 1C–G/c–g; publisher Morphological appearances and Conclusions preview"
+      },
+      "interpretation_limit": {
+        "value": "Photo scale bars are not particle-size distributions. Opened excerpts do not establish loading, fracture or persistence of a named body.",
+        "location": "Fig. 1C–G/c–g; publisher Morphological appearances and Conclusions preview"
+      },
+      "verification_record": "research/verification/verification-SRC-006.md",
+      "correction_status": "Limited original figure/supplement verification; publication access remains partial. Not approved as comprehensive evidence."
+    },
+    {
+      "id": "OBS-335",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Mixed liquor",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Suspended and volatile solids concentrations (mg/L) decline by day 7. The figure's ratio legend and right-hand axis invert the numerator and denominator.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Days 1, 3 and 7",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The plotted comparison is recoverable at the sampled population level. Sparse sampling limits temporal resolution.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "Bulk solids. Leave the conflicting ratio labels unresolved.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "scope_reason": "Bulk solids. Leave the conflicting ratio labels unresolved."
+    },
+    {
+      "id": "OBS-336",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Mixed sample, mg pigment/L",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Chlorophyll a, b and total chlorophyll concentrations differ across the three samples. Total chlorophyll is higher at day 7 than day 1.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Days 1, 3 and 7",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The plotted comparison is recoverable at the sampled population level. Sparse sampling limits temporal resolution.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "Pigment concentration per volume does not resolve oxygen production or a single granule.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "scope_reason": "Pigment concentration per volume does not resolve oxygen production or a single granule."
+    },
+    {
+      "id": "OBS-337",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Frequency distribution of sampled particle diameters (mm). The number of independent particles or reactors is unavailable.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Diameter histograms and fitted distributions shift toward smaller particles. Fitted means printed in the inset are 1.77, 1.39 and 1.27 mm.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Days 1, 3 and 7",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The plotted comparison is recoverable at the sampled population level. Sparse sampling limits temporal resolution.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "A shift in a distribution does not identify a split or match later particles to their parents.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "verification_record": "research/verification/verification-SRC-006.md"
+    },
+    {
+      "id": "OBS-338",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Settling volume index at five minutes (mL/g) for the granular suspension",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "The index is higher at days 3 and 7 than day 1.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Days 1, 3 and 7",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The plotted comparison is recoverable at the sampled population level. Sparse sampling limits temporal resolution.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "Settling volume describes a suspension. It does not measure force at breakup.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "verification_record": "research/verification/verification-SRC-006.md"
+    },
+    {
+      "id": "OBS-339",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Specific oxygen uptake per volatile suspended solids, mg O₂/(g MLVSS·h)",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Oxygen uptake increases across the sampled dates.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Days 1, 3 and 7",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The plotted comparison is recoverable at the sampled population level. Sparse sampling limits temporal resolution.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "The sampled biomass is the denominator. The displayed assay does not isolate a particular granule's respiration or photosynthesis.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "scope_reason": "The sampled biomass is the denominator. The displayed assay does not isolate a particular granule's respiration or photosynthesis."
+    },
+    {
+      "id": "OBS-340",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Extracted polymer fractions in mg/g MLVSS",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Reported polysaccharide content is higher on days 3 and 7 than at baseline. The plotted protein-to-polysaccharide ratio falls.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Days 1, 3 and 7",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The plotted comparison is recoverable at the sampled population level. Sparse sampling limits temporal resolution.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "Extraction describes the sampled biomass. The plotted ratio cannot measure adhesive force.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "scope_reason": "Extraction describes the sampled biomass. The plotted ratio cannot measure adhesive force."
+    },
+    {
+      "id": "OBS-341",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Three sample maps. Preparation and sampling dates need the primary caption or Methods.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Three fluorescence maps show spectral intensity versus excitation and emission wavelength (nm). The first panel uses a different colour scale.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Three panels. The image does not label their sampling days.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The displayed panels lack a verified date crosswalk.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "Panel brightness cannot quantify a change across different colour scales. Sample-specific attribution needs the full caption and Methods.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "scope_reason": "Panel brightness cannot quantify a change across different colour scales. Sample-specific attribution needs the full caption and Methods."
+    },
+    {
+      "id": "OBS-342",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Relative community abundance (%) in successive samples",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Bacterial profiles and the algal class composition are shown for days 3 and 7. The dominant algal class changes from Diatomea to Chlorophyceae.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Days 3 and 7",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The plotted comparison is recoverable at the sampled population level. Sparse sampling limits temporal resolution.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "Relative abundance has no absolute cell-count or individual-particle denominator.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "scope_reason": "Relative abundance has no absolute cell-count or individual-particle denominator."
+    }
+  ]
+}

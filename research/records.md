@@ -10,9 +10,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
   "publication_cutoff": "2026-12-02",
   "counts": {
     "candidates": 3942,
-    "publications": 19,
-    "studies": 30,
-    "observations": 177
+    "publications": 23,
+    "studies": 36,
+    "observations": 212
   },
   "stages": {
     "v0.3": {
@@ -5445,6 +5445,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:26988646",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1111/jpy.12224"
+            ],
+            "europe_pmc": [
+              "MED:26988646"
+            ],
+            "pmid": [
+              "26988646"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                19
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 691,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "The effects of different light-dark cycles on the metabolism of the diazotrophic, unicellular cyanobacteria Cyanothece sp. ATCC 51142, and Cyanothecesp. PCC 7822.",
+            "year": 2014,
+            "url": "https://europepmc.org/article/MED/26988646",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 19,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -5469,7 +5513,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND600821039"
+          "AGR:IND600821039",
+          "MED:26988646"
+        ],
+        "doi": [
+          "10.1111/jpy.12224"
+        ],
+        "pmid": [
+          "26988646"
         ]
       },
       "reason": "`system-out-of-scope` — glycogen/starch granules are intracellular storage. Metabolic responses across light regimes are not reported for a physical microbial aggregate.",
@@ -5480,12 +5531,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-001-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1111/jpy.12224",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-038",
-      "stage": "v0.3.1",
-      "status": "deferred",
+      "stage": "v0.3",
+      "status": "pending",
       "discovery": [
         {
           "method": "database search",
@@ -5524,6 +5577,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:26986529",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1111/jpy.12280"
+            ],
+            "europe_pmc": [
+              "MED:26986529"
+            ],
+            "pmid": [
+              "26986529"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                14
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 690,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Biofilm and capsule formation of the diatom Achnanthidium minutissimum are affected by a bacterium.",
+            "year": 2015,
+            "url": "https://europepmc.org/article/MED/26986529",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 14,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -5548,10 +5645,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND601258930"
+          "AGR:IND601258930",
+          "MED:26986529"
+        ],
+        "doi": [
+          "10.1111/jpy.12280"
+        ],
+        "pmid": [
+          "26986529"
         ]
       },
-      "reason": "Later-stage full-text queue; Bacteria and spent medium induce capsules and attached diatom biofilm formation. Axenic suspended cells provide a distinct boundary comparator.",
+      "reason": "Previously screened alias CAN-709 advanced to current-stage full text. Resolve both records' sampling-unit interpretations.",
       "decision_stage": "title/abstract",
       "screening_status": "full_text_needed",
       "adjudication": {
@@ -5559,7 +5663,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-001-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1111/jpy.12280",
+      "prior_routing": {
+        "stage": "v0.3.1",
+        "status": "deferred",
+        "reason": "Later-stage full-text queue; Bacteria and spent medium induce capsules and attached diatom biofilm formation. Axenic suspended cells provide a distinct boundary comparator.",
+        "adjudication": {
+          "reviewer": "coordinator",
+          "date": "2026-12-02",
+          "record": "research/screening/TA-001-adjudication.md",
+          "initial_agreement": true
+        }
+      },
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-039",
@@ -6447,8 +6564,8 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     },
     {
       "id": "CAN-048",
-      "stage": "v0.3.1",
-      "status": "deferred",
+      "stage": "v0.3",
+      "status": "pending",
       "discovery": [
         {
           "method": "database search",
@@ -6487,6 +6604,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:27439961",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1111/jpy.12450"
+            ],
+            "europe_pmc": [
+              "MED:27439961"
+            ],
+            "pmid": [
+              "27439961"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                18
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 720,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Chlorophyll f distribution and dynamics in cyanobacterial beachrock biofilms.",
+            "year": 2016,
+            "url": "https://europepmc.org/article/MED/27439961",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 18,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -6511,10 +6672,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND605713524"
+          "AGR:IND605713524",
+          "MED:27439961"
+        ],
+        "doi": [
+          "10.1111/jpy.12450"
+        ],
+        "pmid": [
+          "27439961"
         ]
       },
-      "reason": "Later-stage full-text queue; Rock cross-sections and pigment imaging resolve biofilm strata and sheathed cell groups embedded in the substrate. Attached parent organisation takes precedence unless independent free bodies are demonstrated.",
+      "reason": "Previously screened alias CAN-739 advanced to current-stage full text. Resolve both records' sampling-unit interpretations.",
       "decision_stage": "title/abstract",
       "screening_status": "full_text_needed",
       "adjudication": {
@@ -6522,7 +6690,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-001-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1111/jpy.12450",
+      "prior_routing": {
+        "stage": "v0.3.1",
+        "status": "deferred",
+        "reason": "Later-stage full-text queue; Rock cross-sections and pigment imaging resolve biofilm strata and sheathed cell groups embedded in the substrate. Attached parent organisation takes precedence unless independent free bodies are demonstrated.",
+        "adjudication": {
+          "reviewer": "coordinator",
+          "date": "2026-12-02",
+          "record": "research/screening/TA-001-adjudication.md",
+          "initial_agreement": true
+        }
+      },
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-049",
@@ -7185,7 +7366,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-054",
       "stage": "v0.3",
-      "status": "excluded",
+      "status": "pending",
       "discovery": [
         {
           "method": "database search",
@@ -7224,6 +7405,53 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:31984113",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1007/s12155-019-09966-9"
+            ],
+            "europe_pmc": [
+              "MED:31984113"
+            ],
+            "pmcid": [
+              "PMC6980354"
+            ],
+            "pmid": [
+              "31984113"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                11
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1023,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Nanoparticle-mediated Impact on Growth and Fatty Acid Methyl Ester Composition in the Cyanobacterium Fremyella diplosiphon.",
+            "year": 2019,
+            "url": "https://europepmc.org/article/MED/31984113",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 11,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -7248,18 +7476,41 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND606453001"
+          "AGR:IND606453001",
+          "MED:31984113"
+        ],
+        "doi": [
+          "10.1007/s12155-019-09966-9"
+        ],
+        "pmcid": [
+          "PMC6980354"
+        ],
+        "pmid": [
+          "31984113"
         ]
       },
-      "reason": "`system-out-of-scope` — the SEM evidence described identifies extracellular gold particle aggregation in cell-dense areas, not an observed microbial aggregate. Growth/pigment readouts concern the treated culture.",
+      "reason": "Previously screened alias CAN-1038 advanced to current-stage full text. Resolve both records' sampling-unit interpretations.",
       "decision_stage": "title/abstract",
-      "screening_status": "excluded",
+      "screening_status": "full_text_needed",
       "adjudication": {
         "reviewer": "coordinator",
         "date": "2026-12-02",
         "record": "research/screening/TA-001-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1007/s12155-019-09966-9",
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "excluded",
+        "reason": "`system-out-of-scope` — the SEM evidence described identifies extracellular gold particle aggregation in cell-dense areas, not an observed microbial aggregate. Growth/pigment readouts concern the treated culture.",
+        "adjudication": {
+          "reviewer": "coordinator",
+          "date": "2026-12-02",
+          "record": "research/screening/TA-001-adjudication.md",
+          "initial_agreement": true
+        }
+      },
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-055",
@@ -7647,6 +7898,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:32853414",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1111/jpy.13065"
+            ],
+            "europe_pmc": [
+              "MED:32853414"
+            ],
+            "pmid": [
+              "32853414"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                15
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1066,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "The occurrence of Affixifilum gen. nov. and Neolyngbya (Oscillatoriaceae) in South Florida (USA), with the description of A. floridanum sp. nov. and N. biscaynensis sp. nov.",
+            "year": 2021,
+            "url": "https://europepmc.org/article/MED/32853414",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 15,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -7671,7 +7966,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND607278236"
+          "AGR:IND607278236",
+          "MED:32853414"
+        ],
+        "doi": [
+          "10.1111/jpy.13065"
+        ],
+        "pmid": [
+          "32853414"
         ]
       },
       "reason": "Carry forward to check whether morphology resolves filament/mat assemblies or only isolated taxon descriptions.",
@@ -7682,7 +7984,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-001-adjudication.md",
         "initial_agreement": false
-      }
+      },
+      "doi": "10.1111/jpy.13065",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-060",
@@ -7726,6 +8030,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:33063345",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1002/jsfa.10886"
+            ],
+            "europe_pmc": [
+              "MED:33063345"
+            ],
+            "pmid": [
+              "33063345"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                15
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1087,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "A study on the effectiveness of a defined microbial consortium to enhance the microbiological safety of cattle manure.",
+            "year": 2021,
+            "url": "https://europepmc.org/article/MED/33063345",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 15,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -7750,7 +8098,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND607312182"
+          "AGR:IND607312182",
+          "MED:33063345"
+        ],
+        "doi": [
+          "10.1002/jsfa.10886"
+        ],
+        "pmid": [
+          "33063345"
         ]
       },
       "reason": "`system-out-of-scope` — microbial enumeration and effects of a mixed inoculum do not identify a structured physical microbial body.",
@@ -7761,7 +8116,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-001-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1002/jsfa.10886",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-061",
@@ -8049,6 +8406,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:33751623",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1111/ppl.13391"
+            ],
+            "europe_pmc": [
+              "MED:33751623"
+            ],
+            "pmid": [
+              "33751623"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                12
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1131,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Sustainable resource production for manufacturing bioactives from micro- and macroalgae: Examples from harvesting and cultivation in the Nordic region.",
+            "year": 2021,
+            "url": "https://europepmc.org/article/MED/33751623",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 12,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -8073,7 +8474,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND607506635"
+          "AGR:IND607506635",
+          "MED:33751623"
+        ],
+        "doi": [
+          "10.1111/ppl.13391"
+        ],
+        "pmid": [
+          "33751623"
         ]
       },
       "reason": "`ineligible-publication-type` — explicitly reviews algal production and processing activities, not a primary experiment or preprint.",
@@ -8084,7 +8492,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-001-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1111/ppl.13391",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-065",
@@ -8128,6 +8538,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:33709388",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1111/ppl.13394"
+            ],
+            "europe_pmc": [
+              "MED:33709388"
+            ],
+            "pmid": [
+              "33709388"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                10
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1130,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "NordAqua, a Nordic Center of Excellence to develop an algae-based photosynthetic production platform.",
+            "year": 2021,
+            "url": "https://europepmc.org/article/MED/33709388",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 10,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -8152,7 +8606,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND607506637"
+          "AGR:IND607506637",
+          "MED:33709388"
+        ],
+        "doi": [
+          "10.1111/ppl.13394"
+        ],
+        "pmid": [
+          "33709388"
         ]
       },
       "reason": "`ineligible-publication-type` — summarizes a research centre's activities and outcomes, with no identifiable original aggregate experiment; “consortium” is organisational.",
@@ -8163,7 +8624,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-001-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1111/ppl.13394",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-066",
@@ -8557,6 +9020,53 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:36247100",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1111/1365-2435.14101"
+            ],
+            "europe_pmc": [
+              "MED:36247100"
+            ],
+            "pmcid": [
+              "PMC9543674"
+            ],
+            "pmid": [
+              "36247100"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                12
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1312,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Nocturnal dissolved organic matter release by turf algae and its role in the microbialization of reefs.",
+            "year": 2022,
+            "url": "https://europepmc.org/article/MED/36247100",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 12,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -8581,7 +9091,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND607883499"
+          "AGR:IND607883499",
+          "MED:36247100"
+        ],
+        "doi": [
+          "10.1111/1365-2435.14101"
+        ],
+        "pmcid": [
+          "PMC9543674"
+        ],
+        "pmid": [
+          "36247100"
         ]
       },
       "reason": "Later-stage full-text queue; Oxygen and diurnal DOC release are measured at or from identified benthic turfs. Resolve microbial versus macroalgal attribution by subexperiment. Bacterioplankton-only exudate assays have no implied aggregate.",
@@ -8592,7 +9112,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-001-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1111/1365-2435.14101",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-069",
@@ -9195,6 +9717,80 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:37316073",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.foodres.2023.113004"
+            ],
+            "europe_pmc": [
+              "MED:37316073"
+            ],
+            "pmid": [
+              "37316073"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                14
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1418,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Species and temperature-dependent fermentative aptitudes of Mrakia genus for innovative brewing.",
+            "year": 2023,
+            "url": "https://europepmc.org/article/MED/37316073",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 14,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
+        },
+        {
+          "method": "database search",
+          "database": "pubmed",
+          "native_id": "37316073",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.foodres.2023.113004"
+            ],
+            "pmid": [
+              "37316073"
+            ]
+          },
+          "provenance": [
+            {
+              "partitions": [
+                "root"
+              ],
+              "query_id": "PUBMED-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 2451,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Species and temperature-dependent fermentative aptitudes of Mrakia genus for innovative brewing.",
+            "year": 2023,
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -9219,7 +9815,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND608031266"
+          "AGR:IND608031266",
+          "MED:37316073"
+        ],
+        "doi": [
+          "10.1016/j.foodres.2023.113004"
+        ],
+        "pmid": [
+          "37316073"
         ]
       },
       "possible_stages": [
@@ -9233,7 +9836,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1016/j.foodres.2023.113004",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-075",
@@ -9977,6 +10582,109 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:38640991",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.envres.2024.118963"
+            ],
+            "europe_pmc": [
+              "MED:38640991"
+            ],
+            "pmid": [
+              "38640991"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                9
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1526,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Microbial oases in the ice: A state-of-the-art review on cryoconite holes as diversity hotspots and their scientific connotations.",
+            "year": 2024,
+            "url": "https://europepmc.org/article/MED/38640991",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 9,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
+        },
+        {
+          "method": "database search",
+          "database": "pubmed",
+          "native_id": "38640991",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.envres.2024.118963"
+            ],
+            "pmid": [
+              "38640991"
+            ]
+          },
+          "provenance": [
+            {
+              "partitions": [
+                "root"
+              ],
+              "query_id": "PUBMED-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 2483,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Microbial oases in the ice: A state-of-the-art review on cryoconite holes as diversity hotspots and their scientific connotations.",
+            "year": 2024,
+            "abstract_available": true
+          }
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "629af42272a638c553a8e3c0e7a6fd972e2a49fdfc543e1bdb5e1699242e6d41",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.envres.2024.118963"
+            ],
+            "pmid": [
+              "38640991"
+            ],
+            "europe_pmc": [
+              "MED:38640991"
+            ]
+          },
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 767,
+          "seed": "SRC-008",
+          "direction": "forward",
+          "service": "Europe PMC REST",
+          "retrieved_utc": "2026-12-02T17:15:14+00:00",
+          "source": "MED",
+          "source_id": "38640991",
+          "local_raw": "SRC-008-citations-page-001.json",
+          "entry": 11,
+          "title": "Microbial oases in the ice: A state-of-the-art review on cryoconite holes as diversity hotspots and their scientific connotations.",
+          "year": 2024,
+          "date_state": "dated-within-cutoff"
         }
       ],
       "assessments": [
@@ -10001,7 +10709,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND608434958"
+          "AGR:IND608434958",
+          "MED:38640991"
+        ],
+        "doi": [
+          "10.1016/j.envres.2024.118963"
+        ],
+        "pmid": [
+          "38640991"
         ]
       },
       "possible_stages": [
@@ -10015,7 +10730,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1016/j.envres.2024.118963",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-081",
@@ -10104,7 +10821,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2223",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-082",
@@ -10230,6 +10954,53 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:38163167",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.heliyon.2023.e23239"
+            ],
+            "europe_pmc": [
+              "MED:38163167"
+            ],
+            "pmcid": [
+              "PMC10754882"
+            ],
+            "pmid": [
+              "38163167"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                7
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1493,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Freshwater algal biofilm assemblages are more effective than invertebrate assemblages at aggregating microplastics.",
+            "year": 2024,
+            "url": "https://europepmc.org/article/MED/38163167",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 7,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -10254,7 +11025,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND608564793"
+          "AGR:IND608564793",
+          "MED:38163167"
+        ],
+        "doi": [
+          "10.1016/j.heliyon.2023.e23239"
+        ],
+        "pmcid": [
+          "PMC10754882"
+        ],
+        "pmid": [
+          "38163167"
         ]
       },
       "possible_stages": [
@@ -10268,7 +11049,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1016/j.heliyon.2023.e23239",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-084",
@@ -10572,6 +11355,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:39532755",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1007/s11274-024-04191-9"
+            ],
+            "europe_pmc": [
+              "MED:39532755"
+            ],
+            "pmid": [
+              "39532755"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                6
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1613,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Cyanobacteria's power trio: auxin, siderophores, and nitrogen fixation to foster thriving agriculture.",
+            "year": 2024,
+            "url": "https://europepmc.org/article/MED/39532755",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 6,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -10596,7 +11423,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND608700225"
+          "AGR:IND608700225",
+          "MED:39532755"
+        ],
+        "doi": [
+          "10.1007/s11274-024-04191-9"
+        ],
+        "pmid": [
+          "39532755"
         ]
       },
       "possible_stages": [],
@@ -10608,7 +11442,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1007/s11274-024-04191-9",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-088",
@@ -10652,6 +11488,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:39667855",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.fm.2024.104683"
+            ],
+            "europe_pmc": [
+              "MED:39667855"
+            ],
+            "pmid": [
+              "39667855"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                8
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1622,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Co-culture fermentation of Debaryomyces hansenii and Bacillus atrophaeus alleviates quality deterioration of litchi fruit by ameliorating microbial community diversity and composition.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/39667855",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 8,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -10676,7 +11556,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND608717153"
+          "AGR:IND608717153",
+          "MED:39667855"
+        ],
+        "doi": [
+          "10.1016/j.fm.2024.104683"
+        ],
+        "pmid": [
+          "39667855"
         ]
       },
       "possible_stages": [],
@@ -10688,7 +11575,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1016/j.fm.2024.104683",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-089",
@@ -11003,6 +11892,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:40050458",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1007/s11274-025-04303-z"
+            ],
+            "europe_pmc": [
+              "MED:40050458"
+            ],
+            "pmid": [
+              "40050458"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                5
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1669,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Photosynthetic microorganisms as an alternative source of thrombolytic compounds: a systematic review.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/40050458",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 5,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -11027,7 +11960,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND608915054"
+          "AGR:IND608915054",
+          "MED:40050458"
+        ],
+        "doi": [
+          "10.1007/s11274-025-04303-z"
+        ],
+        "pmid": [
+          "40050458"
         ]
       },
       "possible_stages": [],
@@ -11039,7 +11979,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1007/s11274-025-04303-z",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-092",
@@ -11265,6 +12207,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:40037098",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.watres.2025.123394"
+            ],
+            "europe_pmc": [
+              "MED:40037098"
+            ],
+            "pmid": [
+              "40037098"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                5
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1666,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Eco-corona formation on aminated nanoplastics interacted with extracellular polymeric substances from bloom-forming cyanobacteria: Insightful mechanisms with DFT study.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/40037098",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 5,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -11289,7 +12275,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND609062772"
+          "AGR:IND609062772",
+          "MED:40037098"
+        ],
+        "doi": [
+          "10.1016/j.watres.2025.123394"
+        ],
+        "pmid": [
+          "40037098"
         ]
       },
       "possible_stages": [],
@@ -11301,7 +12294,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1016/j.watres.2025.123394",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-094",
@@ -11687,6 +12682,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:40700918",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.marenvres.2025.107377"
+            ],
+            "europe_pmc": [
+              "MED:40700918"
+            ],
+            "pmid": [
+              "40700918"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                4
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1722,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Environmental factors influence on phytoplankton community distribution in the eastern Indian Ocean.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/40700918",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 4,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -11711,7 +12750,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND609235800"
+          "AGR:IND609235800",
+          "MED:40700918"
+        ],
+        "doi": [
+          "10.1016/j.marenvres.2025.107377"
+        ],
+        "pmid": [
+          "40700918"
         ]
       },
       "possible_stages": [],
@@ -11723,7 +12769,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1016/j.marenvres.2025.107377",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-098",
@@ -11990,7 +13038,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-100",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "included",
       "discovery": [
         {
           "method": "database search",
@@ -12029,9 +13077,96 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:40414518",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.biortech.2025.132717"
+            ],
+            "europe_pmc": [
+              "MED:40414518"
+            ],
+            "pmid": [
+              "40414518"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                5
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1699,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Understanding diurnal variability in organic matter processing by microalgal-bacterial granular sludge in lake water remediation.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/40414518",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 5,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "include",
+          "date": "2026-12-02",
+          "stage": "full text",
+          "record": "research/screening/FT-008-A.md"
+        },
+        {
+          "reviewer": "reviewer C",
+          "decision": "include",
+          "date": "2026-12-02",
+          "stage": "full text",
+          "record": "research/screening/FT-008-C.md"
+        }
+      ],
+      "identifiers": {
+        "europe_pmc": [
+          "AGR:IND609258020",
+          "MED:40414518"
+        ],
+        "doi": [
+          "10.1016/j.biortech.2025.132717"
+        ],
+        "pmid": [
+          "40414518"
+        ]
+      },
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Supplementary Figs. S2 and S4 resolve sampled granules.",
+      "decision_stage": "full text",
+      "screening_status": "included",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/FT-008-adjudication.md",
+        "initial_agreement": true
+      },
+      "doi": "10.1016/j.biortech.2025.132717",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "publication": "SRC-020",
+      "assessment_history": [
         {
           "reviewer": "reviewer A",
           "decision": "advance",
@@ -12050,29 +13185,12 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "reason": "Granule-level activity versus whole-system treatment response — Day/night removal and community changes are described in a granular system. Verify that an endpoint was measured on identified granules rather than only mixed reactor water and bulk microbiota.",
           "record": "research/screening/TA-002-C.md"
         }
-      ],
-      "identifiers": {
-        "europe_pmc": [
-          "AGR:IND609258020"
-        ]
-      },
-      "possible_stages": [
-        "v0.3"
-      ],
-      "reason": "Full text required; Day/night nutrient and organic matter processing is measured in a named aggregate treatment, with distinct removal and release outcomes. Confirm full-text sample units and avoid treating the system time contrast as same-granule functional persistence.",
-      "decision_stage": "title/abstract",
-      "screening_status": "full_text_needed",
-      "adjudication": {
-        "reviewer": "coordinator",
-        "date": "2026-12-02",
-        "record": "research/screening/TA-002-adjudication.md",
-        "initial_agreement": false
-      }
+      ]
     },
     {
       "id": "CAN-101",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "included",
       "discovery": [
         {
           "method": "database search",
@@ -12111,9 +13229,126 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:40456330",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.biortech.2025.132754"
+            ],
+            "europe_pmc": [
+              "MED:40456330"
+            ],
+            "pmid": [
+              "40456330"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                5
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1702,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Response of extracellular polymeric substances in algal-bacterial granular sludge under salinity stress: Secretion behavior, structural properties, and protective roles.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/40456330",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 5,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
+        },
+        {
+          "method": "database search",
+          "database": "pubmed",
+          "native_id": "40456330",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.biortech.2025.132754"
+            ],
+            "pmid": [
+              "40456330"
+            ]
+          },
+          "provenance": [
+            {
+              "partitions": [
+                "root"
+              ],
+              "query_id": "PUBMED-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 2536,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Response of extracellular polymeric substances in algal-bacterial granular sludge under salinity stress: Secretion behavior, structural properties, and protective roles.",
+            "year": 2025,
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "include",
+          "date": "2026-12-02",
+          "stage": "full text",
+          "record": "research/screening/FT-008-A.md"
+        },
+        {
+          "reviewer": "reviewer C",
+          "decision": "include",
+          "date": "2026-12-02",
+          "stage": "full text",
+          "record": "research/screening/FT-008-C.md"
+        }
+      ],
+      "identifiers": {
+        "europe_pmc": [
+          "AGR:IND609258041",
+          "MED:40456330"
+        ],
+        "doi": [
+          "10.1016/j.biortech.2025.132754"
+        ],
+        "pmid": [
+          "40456330"
+        ]
+      },
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Fig. 1c and Fig. 5 resolve size and mechanical responses.",
+      "decision_stage": "full text",
+      "screening_status": "included",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/FT-008-adjudication.md",
+        "initial_agreement": true
+      },
+      "doi": "10.1016/j.biortech.2025.132754",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "publication": "SRC-021",
+      "assessment_history": [
         {
           "reviewer": "reviewer A",
           "decision": "advance",
@@ -12132,24 +13367,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "reason": "EPS properties and stability under salinity in identified granules — The study extracts matrix fractions from an algal–bacterial granular sludge system and measures adhesion/rheology indicators. Check for direct granule-scale cohesion or morphology results and separate such data from EPS-only proxies.",
           "record": "research/screening/TA-002-C.md"
         }
-      ],
-      "identifiers": {
-        "europe_pmc": [
-          "AGR:IND609258041"
-        ]
-      },
-      "possible_stages": [
-        "v0.3"
-      ],
-      "reason": "Full text required; Measures aggregate-linked EPS response and adhesion/rheology in a granular system. Link extracted EPS to specimens and separate polymer measurements and theoretical stability from any macroscopic cohesion actually measured.",
-      "decision_stage": "title/abstract",
-      "screening_status": "full_text_needed",
-      "adjudication": {
-        "reviewer": "coordinator",
-        "date": "2026-12-02",
-        "record": "research/screening/TA-002-adjudication.md",
-        "initial_agreement": true
-      }
+      ]
     },
     {
       "id": "CAN-102",
@@ -12193,6 +13411,53 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:40624448",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1007/s11356-025-36687-8"
+            ],
+            "europe_pmc": [
+              "MED:40624448"
+            ],
+            "pmcid": [
+              "PMC12328514"
+            ],
+            "pmid": [
+              "40624448"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                7
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1715,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Physicochemical, microbial, and microbiome dynamics in winery waste composting.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/40624448",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 7,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -12217,7 +13482,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND609259584"
+          "AGR:IND609259584",
+          "MED:40624448"
+        ],
+        "doi": [
+          "10.1007/s11356-025-36687-8"
+        ],
+        "pmcid": [
+          "PMC12328514"
+        ],
+        "pmid": [
+          "40624448"
         ]
       },
       "possible_stages": [],
@@ -12229,12 +13504,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1007/s11356-025-36687-8",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-103",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "included",
       "discovery": [
         {
           "method": "database search",
@@ -12273,9 +13550,126 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:40737872",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.jenvman.2025.126741"
+            ],
+            "europe_pmc": [
+              "MED:40737872"
+            ],
+            "pmid": [
+              "40737872"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                4
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1729,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Strategies for granule formation of mixed purple phototrophic bacteria culture in a photo-sequencing batch reactor.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/40737872",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 4,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "45d944142e0a8edaafe1c112ea0d447e9ec4d660383fd7404b940e9d6db2c16c",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.jenvman.2025.126741"
+            ],
+            "pmid": [
+              "40737872"
+            ],
+            "europe_pmc": [
+              "MED:40737872"
+            ]
+          },
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 209,
+          "seed": "SRC-005",
+          "direction": "forward",
+          "service": "Europe PMC REST",
+          "retrieved_utc": "2026-12-02T17:14:57+00:00",
+          "source": "MED",
+          "source_id": "40737872",
+          "local_raw": "SRC-005-citations-page-001.json",
+          "entry": 18,
+          "title": "Strategies for granule formation of mixed purple phototrophic bacteria culture in a photo-sequencing batch reactor.",
+          "year": 2025,
+          "date_state": "dated-within-cutoff"
         }
       ],
       "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "include",
+          "date": "2026-12-02",
+          "stage": "full text",
+          "record": "research/screening/FT-008-A.md"
+        },
+        {
+          "reviewer": "reviewer C",
+          "decision": "include",
+          "date": "2026-12-02",
+          "stage": "full text",
+          "record": "research/screening/FT-008-C.md"
+        }
+      ],
+      "identifiers": {
+        "europe_pmc": [
+          "AGR:IND609262832",
+          "MED:40737872"
+        ],
+        "doi": [
+          "10.1016/j.jenvman.2025.126741"
+        ],
+        "pmid": [
+          "40737872"
+        ]
+      },
+      "possible_stages": [
+        "v0.3",
+        "v0.3.2"
+      ],
+      "reason": "Fig. 2 documents dated granular material across cultivation.",
+      "decision_stage": "full text",
+      "screening_status": "included",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/FT-008-adjudication.md",
+        "initial_agreement": true
+      },
+      "doi": "10.1016/j.jenvman.2025.126741",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "publication": "SRC-022",
+      "assessment_history": [
         {
           "reviewer": "reviewer A",
           "decision": "advance",
@@ -12294,30 +13688,12 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "reason": "Formation of anoxygenic phototrophic granules — Distinct PPB particles formed, with reported diameter and settlement, in contrast to flocculent material. Assign the latter separately if it has an eligible experiment-level observation.",
           "record": "research/screening/TA-002-C.md"
         }
-      ],
-      "identifiers": {
-        "europe_pmc": [
-          "AGR:IND609262832"
-        ]
-      },
-      "possible_stages": [
-        "v0.3",
-        "v0.3.2"
-      ],
-      "reason": "Full text required; Reactor observations show granulation, sizes, settling and EPS composition under operating changes. Address floc physical and phototrophic status separately if the full text actually measures a distinct comparison.",
-      "decision_stage": "title/abstract",
-      "screening_status": "full_text_needed",
-      "adjudication": {
-        "reviewer": "coordinator",
-        "date": "2026-12-02",
-        "record": "research/screening/TA-002-adjudication.md",
-        "initial_agreement": true
-      }
+      ]
     },
     {
       "id": "CAN-104",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "included",
       "discovery": [
         {
           "method": "database search",
@@ -12356,9 +13732,96 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:40716373",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.jenvman.2025.126648"
+            ],
+            "europe_pmc": [
+              "MED:40716373"
+            ],
+            "pmid": [
+              "40716373"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                5
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1727,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "An artificial intelligence modeling framework based on microbial community structure prediction enhances the pollutant removal efficiency of the algae-bacteria granular sludge system.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/40716373",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 5,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "include",
+          "date": "2026-12-02",
+          "stage": "full text",
+          "record": "research/screening/FT-008-A.md"
+        },
+        {
+          "reviewer": "reviewer C",
+          "decision": "include",
+          "date": "2026-12-02",
+          "stage": "full text",
+          "record": "research/screening/FT-008-C.md"
+        }
+      ],
+      "identifiers": {
+        "europe_pmc": [
+          "AGR:IND609281660",
+          "MED:40716373"
+        ],
+        "doi": [
+          "10.1016/j.jenvman.2025.126648"
+        ],
+        "pmid": [
+          "40716373"
+        ]
+      },
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Table S9 reports empirical granule sizes; Table S1 defines the variable.",
+      "decision_stage": "full text",
+      "screening_status": "included",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/FT-008-adjudication.md",
+        "initial_agreement": true
+      },
+      "doi": "10.1016/j.jenvman.2025.126648",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "publication": "SRC-023",
+      "assessment_history": [
         {
           "reviewer": "reviewer A",
           "decision": "unclear",
@@ -12377,24 +13840,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "reason": "Original biological data versus modelling only unresolved — The abstract describes an optimisation/prediction framework. Check whether it presents original observations on identifiable granules rather than simulated outputs or reused training inputs.",
           "record": "research/screening/TA-002-C.md"
         }
-      ],
-      "identifiers": {
-        "europe_pmc": [
-          "AGR:IND609281660"
-        ]
-      },
-      "possible_stages": [
-        "v0.3"
-      ],
-      "reason": "Full text required; The abstract establishes model development and optimisation, not whether training/validation contains new empirical observations attributable to identified algal–bacterial granules. Exclude if the analysis is purely predictive or reuses others' data without new eligible observations.",
-      "decision_stage": "title/abstract",
-      "screening_status": "full_text_needed",
-      "adjudication": {
-        "reviewer": "coordinator",
-        "date": "2026-12-02",
-        "record": "research/screening/TA-002-adjudication.md",
-        "initial_agreement": true
-      }
+      ]
     },
     {
       "id": "CAN-105",
@@ -12438,9 +13884,95 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:40782748",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.jenvman.2025.126888"
+            ],
+            "europe_pmc": [
+              "MED:40782748"
+            ],
+            "pmid": [
+              "40782748"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                4
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1738,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Identification of c-di-AMP in microalgae-bacteria consortium and its roles in mediating exopolysaccharide synthesis for enhancement of microbial aggregation under ammonium shock.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/40782748",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 4,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "full text",
+          "record": "research/screening/FT-008-A.md"
+        },
+        {
+          "reviewer": "reviewer C",
+          "decision": "include",
+          "date": "2026-12-02",
+          "stage": "full text",
+          "record": "research/screening/FT-008-C.md"
+        }
+      ],
+      "identifiers": {
+        "europe_pmc": [
+          "AGR:IND609281778",
+          "MED:40782748"
+        ],
+        "doi": [
+          "10.1016/j.jenvman.2025.126888"
+        ],
+        "pmid": [
+          "40782748"
+        ]
+      },
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Methods or primary images must establish that settled flocs contained phototrophs.",
+      "decision_stage": "full text",
+      "screening_status": "full_text_unresolved",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/FT-008-adjudication.md",
+        "initial_agreement": false
+      },
+      "doi": "10.1016/j.jenvman.2025.126888",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "assessment_history": [
         {
           "reviewer": "reviewer A",
           "decision": "unclear",
@@ -12459,24 +13991,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "reason": "Physical aggregation versus culture settling proxy unresolved — The reported short-term treatment changed consortium settling and extracellular matrix indicators. Check whether discrete phototrophic bodies were directly observed and whether enhanced aggregation is measured rather than inferred.",
           "record": "research/screening/TA-002-C.md"
         }
-      ],
-      "identifiers": {
-        "europe_pmc": [
-          "AGR:IND609281778"
-        ]
-      },
-      "possible_stages": [
-        "v0.3"
-      ],
-      "reason": "Full text required; Ammonium challenge is followed by settlement and extracellular composition changes, with aggregation claimed. Check for direct observations of physically associated cells or aggregate-linked samples beyond settlement, modelling and bulk consortium chemistry.",
-      "decision_stage": "title/abstract",
-      "screening_status": "full_text_needed",
-      "adjudication": {
-        "reviewer": "coordinator",
-        "date": "2026-12-02",
-        "record": "research/screening/TA-002-adjudication.md",
-        "initial_agreement": true
-      }
+      ]
     },
     {
       "id": "CAN-106",
@@ -12520,6 +14035,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:40483943",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.jhazmat.2025.138832"
+            ],
+            "europe_pmc": [
+              "MED:40483943"
+            ],
+            "pmid": [
+              "40483943"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                2
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1703,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Deciphering the hidden defensive behavior and binding mechanism of anammox process to microcystin from the perspective of granular properties, intracellular metabolism and molecular docking.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/40483943",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 2,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -12544,7 +14103,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND609287016"
+          "AGR:IND609287016",
+          "MED:40483943"
+        ],
+        "doi": [
+          "10.1016/j.jhazmat.2025.138832"
+        ],
+        "pmid": [
+          "40483943"
         ]
       },
       "possible_stages": [
@@ -12558,7 +14124,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1016/j.jhazmat.2025.138832",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-107",
@@ -12602,6 +14170,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:40494246",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.jhazmat.2025.138848"
+            ],
+            "europe_pmc": [
+              "MED:40494246"
+            ],
+            "pmid": [
+              "40494246"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                3
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1705,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Enhancement of Bacillus subtilis inactivated Microcystis aeruginosa by shaped biochar: Performance and mechanism study.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/40494246",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 3,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -12626,7 +14238,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND609287030"
+          "AGR:IND609287030",
+          "MED:40494246"
+        ],
+        "doi": [
+          "10.1016/j.jhazmat.2025.138848"
+        ],
+        "pmid": [
+          "40494246"
         ]
       },
       "possible_stages": [
@@ -12641,7 +14260,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1016/j.jhazmat.2025.138848",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-108",
@@ -12685,6 +14306,80 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:40858016",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.jhazmat.2025.139631"
+            ],
+            "europe_pmc": [
+              "MED:40858016"
+            ],
+            "pmid": [
+              "40858016"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                5
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1744,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Enhanced performance of algal-bacterial granular sludge in treating wastewater under PFOA stress: Synergistic effects and mechanisms.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/40858016",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 5,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
+        },
+        {
+          "method": "database search",
+          "database": "pubmed",
+          "native_id": "40858016",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.jhazmat.2025.139631"
+            ],
+            "pmid": [
+              "40858016"
+            ]
+          },
+          "provenance": [
+            {
+              "partitions": [
+                "root"
+              ],
+              "query_id": "PUBMED-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 2546,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Enhanced performance of algal-bacterial granular sludge in treating wastewater under PFOA stress: Synergistic effects and mechanisms.",
+            "year": 2025,
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -12709,7 +14404,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND609287163"
+          "AGR:IND609287163",
+          "MED:40858016"
+        ],
+        "doi": [
+          "10.1016/j.jhazmat.2025.139631"
+        ],
+        "pmid": [
+          "40858016"
         ]
       },
       "possible_stages": [
@@ -12724,7 +14426,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1016/j.jhazmat.2025.139631",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-109",
@@ -12850,6 +14554,79 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:40850576",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.biortech.2025.133197"
+            ],
+            "europe_pmc": [
+              "MED:40850576"
+            ],
+            "pmid": [
+              "40850576"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                3
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1743,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Optimizing microalgal-bacterial granular sludge performance with solar-LED nighttime light supplementation for improved wastewater treatment.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/40850576",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 3,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "ce87d0cc84925ec0720390412017af1fcd36562ac61bbd9ab4456e2afd3c7f12",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.biortech.2025.133197"
+            ],
+            "pmid": [
+              "40850576"
+            ],
+            "europe_pmc": [
+              "MED:40850576"
+            ]
+          },
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 208,
+          "seed": "SRC-005",
+          "direction": "forward",
+          "service": "Europe PMC REST",
+          "retrieved_utc": "2026-12-02T17:14:57+00:00",
+          "source": "MED",
+          "source_id": "40850576",
+          "local_raw": "SRC-005-citations-page-001.json",
+          "entry": 17,
+          "title": "Optimizing microalgal-bacterial granular sludge performance with solar-LED nighttime light supplementation for improved wastewater treatment.",
+          "year": 2025,
+          "date_state": "dated-within-cutoff"
         }
       ],
       "assessments": [
@@ -12874,7 +14651,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND609288836"
+          "AGR:IND609288836",
+          "MED:40850576"
+        ],
+        "doi": [
+          "10.1016/j.biortech.2025.133197"
+        ],
+        "pmid": [
+          "40850576"
         ]
       },
       "possible_stages": [
@@ -12888,7 +14672,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1016/j.biortech.2025.133197",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-111",
@@ -12932,6 +14718,166 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:40403940",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.biotechadv.2025.108610"
+            ],
+            "europe_pmc": [
+              "MED:40403940"
+            ],
+            "pmid": [
+              "40403940"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                4
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1697,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "A review on recent advancement in algal-bacterial aerobic granular sludge: From inoculation approaches to operation strategies.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/40403940",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 4,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "9c0e91eba460964933fb2b7ab388b4ea66df40a5b8fa730a7ce8de32696fcbbd",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.biotechadv.2025.108610"
+            ],
+            "pmid": [
+              "40403940"
+            ],
+            "europe_pmc": [
+              "MED:40403940"
+            ]
+          },
+          "input_sha256": "8b89555b8b537b182717f4011f84278b5e5e0f135dfc803cb5c42fc63f4d16ed",
+          "input_row": 55,
+          "seed": "SRC-001",
+          "direction": "forward",
+          "service": "Europe PMC REST",
+          "retrieved_utc": "2026-12-02T16:31:20+00:00",
+          "source": "MED",
+          "source_id": "40403940",
+          "local_raw": "SRC-001-citations-page-001.json",
+          "entry": 16,
+          "title": "A review on recent advancement in algal-bacterial aerobic granular sludge: From inoculation approaches to operation strategies.",
+          "year": 2025,
+          "date_state": "dated-within-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "b45858c43a8b5e5dcab0f98cd6892203e98adc1b041638756dcf2af6ad84a31c",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.biotechadv.2025.108610"
+            ],
+            "pmid": [
+              "40403940"
+            ],
+            "europe_pmc": [
+              "MED:40403940"
+            ]
+          },
+          "input_sha256": "8b89555b8b537b182717f4011f84278b5e5e0f135dfc803cb5c42fc63f4d16ed",
+          "input_row": 342,
+          "seed": "SRC-002",
+          "direction": "forward",
+          "service": "Europe PMC REST",
+          "retrieved_utc": "2026-12-02T16:34:30+00:00",
+          "source": "MED",
+          "source_id": "40403940",
+          "local_raw": "SRC-002-citations-page-001.json",
+          "entry": 18,
+          "title": "A review on recent advancement in algal-bacterial aerobic granular sludge: From inoculation approaches to operation strategies.",
+          "year": 2025,
+          "date_state": "dated-within-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "caafb546c1ebb4dfbbec06124009c6f005a05fedcc1ab4da1d6e3697af322077",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.biotechadv.2025.108610"
+            ],
+            "pmid": [
+              "40403940"
+            ],
+            "europe_pmc": [
+              "MED:40403940"
+            ]
+          },
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 24,
+          "seed": "SRC-004",
+          "direction": "forward",
+          "service": "Europe PMC REST",
+          "retrieved_utc": "2026-12-02T17:14:57+00:00",
+          "source": "MED",
+          "source_id": "40403940",
+          "local_raw": "SRC-004-citations-page-001.json",
+          "entry": 4,
+          "title": "A review on recent advancement in algal-bacterial aerobic granular sludge: From inoculation approaches to operation strategies.",
+          "year": 2025,
+          "date_state": "dated-within-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "fca772ceba6e6358b8e994f1cade587dc567b1ae735b76540638184146ca98d9",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.biotechadv.2025.108610"
+            ],
+            "pmid": [
+              "40403940"
+            ],
+            "europe_pmc": [
+              "MED:40403940"
+            ]
+          },
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 212,
+          "seed": "SRC-005",
+          "direction": "forward",
+          "service": "Europe PMC REST",
+          "retrieved_utc": "2026-12-02T17:14:57+00:00",
+          "source": "MED",
+          "source_id": "40403940",
+          "local_raw": "SRC-005-citations-page-001.json",
+          "entry": 21,
+          "title": "A review on recent advancement in algal-bacterial aerobic granular sludge: From inoculation approaches to operation strategies.",
+          "year": 2025,
+          "date_state": "dated-within-cutoff"
         }
       ],
       "assessments": [
@@ -12956,7 +14902,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND609291377"
+          "AGR:IND609291377",
+          "MED:40403940"
+        ],
+        "doi": [
+          "10.1016/j.biotechadv.2025.108610"
+        ],
+        "pmid": [
+          "40403940"
         ]
       },
       "possible_stages": [
@@ -12970,7 +14923,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1016/j.biotechadv.2025.108610",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-112",
@@ -13096,6 +15051,80 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:39764963",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.jhazmat.2025.137120"
+            ],
+            "europe_pmc": [
+              "MED:39764963"
+            ],
+            "pmid": [
+              "39764963"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                8
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1639,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Insight into radionuclide <sup>235</sup>U deposition in multiple-environmental media in Muztagh Ata Glacier Basin of the eastern Pamirs.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/39764963",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 8,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
+        },
+        {
+          "method": "database search",
+          "database": "pubmed",
+          "native_id": "39764963",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.jhazmat.2025.137120"
+            ],
+            "pmid": [
+              "39764963"
+            ]
+          },
+          "provenance": [
+            {
+              "partitions": [
+                "root"
+              ],
+              "query_id": "PUBMED-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 2520,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Insight into radionuclide 235U deposition in multiple-environmental media in Muztagh Ata Glacier Basin of the eastern Pamirs.",
+            "year": 2025,
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -13120,7 +15149,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND609298776"
+          "AGR:IND609298776",
+          "MED:39764963"
+        ],
+        "doi": [
+          "10.1016/j.jhazmat.2025.137120"
+        ],
+        "pmid": [
+          "39764963"
         ]
       },
       "possible_stages": [],
@@ -13132,7 +15168,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1016/j.jhazmat.2025.137120",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-114",
@@ -13176,6 +15214,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:40168914",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.watres.2025.123216"
+            ],
+            "europe_pmc": [
+              "MED:40168914"
+            ],
+            "pmid": [
+              "40168914"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                5
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1680,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Recent advances and challenges in mechanistic modelling of photosynthetic processes for wastewater treatment.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/40168914",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 5,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -13200,7 +15282,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND609301242"
+          "AGR:IND609301242",
+          "MED:40168914"
+        ],
+        "doi": [
+          "10.1016/j.watres.2025.123216"
+        ],
+        "pmid": [
+          "40168914"
         ]
       },
       "possible_stages": [
@@ -13214,7 +15303,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1016/j.watres.2025.123216",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-115",
@@ -13669,6 +15760,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:41261206",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1007/s11274-025-04679-y"
+            ],
+            "europe_pmc": [
+              "MED:41261206"
+            ],
+            "pmid": [
+              "41261206"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                6
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1787,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Cyanobacterial bioformulations enhance growth and stress resilience in maize genotypes under moisture-limited conditions.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/41261206",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 6,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -13693,7 +15828,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND609339377"
+          "AGR:IND609339377",
+          "MED:41261206"
+        ],
+        "doi": [
+          "10.1007/s11274-025-04679-y"
+        ],
+        "pmid": [
+          "41261206"
         ]
       },
       "possible_stages": [
@@ -13707,7 +15849,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-002-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1007/s11274-025-04679-y",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-121",
@@ -13751,6 +15895,50 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
             },
             "abstract_available": true
           }
+        },
+        {
+          "method": "database search",
+          "database": "europe_pmc",
+          "native_id": "MED:41348244",
+          "manifest_sha256": "192151c4ea6025b28a72d5aa7e20eb8d5ffdcb855a186cb79e113d18cc20f118",
+          "identifiers": {
+            "doi": [
+              "10.1007/s11274-025-04696-x"
+            ],
+            "europe_pmc": [
+              "MED:41348244"
+            ],
+            "pmid": [
+              "41348244"
+            ]
+          },
+          "provenance": [
+            {
+              "pages": [
+                4
+              ],
+              "partitions": [],
+              "query_id": "EUROPEPMC-PA"
+            }
+          ],
+          "screening_metadata": {
+            "file": "metadata.jsonl",
+            "row": 1794,
+            "sha256": "c7ad258892240f00c0933bc2d92dbc77b17c0ca844cf89e215263fca9bf5dc79",
+            "title": "Synergistic co-culture of Desertifilum tharense MASKD1 and bacterial consortium DBPS1 in an integrated biorefinery for sewage remediation and recovery of phycocyanin, biodiesel and green hydrogen.",
+            "year": 2025,
+            "url": "https://europepmc.org/article/MED/41348244",
+            "source_fields": {
+              "abstract": "abstractText",
+              "title": "title"
+            },
+            "metadata_provenance": {
+              "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+              "page": 4,
+              "query_id": "EUROPEPMC-PA"
+            },
+            "abstract_available": true
+          }
         }
       ],
       "assessments": [
@@ -13775,7 +15963,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "identifiers": {
         "europe_pmc": [
-          "AGR:IND609349843"
+          "AGR:IND609349843",
+          "MED:41348244"
+        ],
+        "doi": [
+          "10.1007/s11274-025-04696-x"
+        ],
+        "pmid": [
+          "41348244"
         ]
       },
       "possible_stages": [],
@@ -13787,7 +15982,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-003-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "doi": "10.1007/s11274-025-04696-x",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-122",
@@ -67683,6 +69880,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "Effect of TiO2 nanoparticles on aerobic granulation of algal-bacterial symbiosis system and nutrients removal from synthetic wastewater",
           "year": "2015",
           "date_state": "dated-within-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "66c11a18deab8315bf306761d1d19b839b62f0202f850265b74834ca78f71905",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {},
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 540,
+          "seed": "SRC-006",
+          "direction": "backward",
+          "service": "Elsevier indexed bibliography preview",
+          "retrieved_utc": "2026-12-02T17:20:21+00:00",
+          "source": "Publisher bibliography item",
+          "local_raw": "additional-bibliographies.json",
+          "entry": 8,
+          "title": "Effect of TiO2 nanoparticles on aerobic granulation of algal-bacterial symbiosis system and nutrients removal from synthetic wastewater",
+          "year": "2015",
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [
@@ -67728,7 +69943,8 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-013-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-645",
@@ -74360,7 +76576,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-709",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -74410,21 +76626,15 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "assessments": [
         {
           "reviewer": "reviewer A",
-          "decision": "unclear",
+          "decision": "duplicate",
           "date": "2026-12-02",
-          "stage": "title/abstract",
-          "provisional_stage": "Potential v0.3, diatom cell aggregates. Also v0.3.1 attached biofilm",
-          "reason": "The paper links capsule-producing cells to aggregation and surface attachment. Check whether free bodies were measured separately and whether capsule measurements concern individual cells rather than joined colonies.",
-          "record": "research/screening/TA-014-A.md"
+          "record": "research/identity-title-assessment-A.md"
         },
         {
-          "reviewer": "reviewer C",
-          "decision": "unclear",
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
           "date": "2026-12-02",
-          "stage": "title/abstract",
-          "provisional_stage": "v0.3 possible, v0.3.1 attached system",
-          "reason": "A bacterium induces capsules, aggregation and attachment of diatoms. Check whether any separately quantified free aggregates precede or coexist with the attached biofilm.",
-          "record": "research/screening/TA-014-C.md"
+          "record": "research/identity-title-assessment-B.md"
         }
       ],
       "identifiers": {
@@ -74443,20 +76653,53 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "v0.3",
         "v0.3.1"
       ],
-      "reason": "Full text required; The paper links capsule-producing cells to aggregation and surface attachment. Check whether free bodies were measured separately and whether capsule measurements concern individual cells rather than joined colonies.",
-      "decision_stage": "title/abstract",
-      "screening_status": "full_text_needed",
+      "reason": "Both native records name Windler M and date the report to 2015. The lead author and publication coordinates agree with the DOI deposit. The native author strings differ in trailing credits.",
+      "decision_stage": "identity adjudication",
+      "screening_status": "duplicate",
       "adjudication": {
         "reviewer": "coordinator",
         "date": "2026-12-02",
-        "record": "research/screening/TA-014-adjudication.md",
+        "record": "research/identity-title-adjudication-001.md",
         "initial_agreement": true
-      }
+      },
+      "assessment_history": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "Potential v0.3, diatom cell aggregates. Also v0.3.1 attached biofilm",
+          "reason": "The paper links capsule-producing cells to aggregation and surface attachment. Check whether free bodies were measured separately and whether capsule measurements concern individual cells rather than joined colonies.",
+          "record": "research/screening/TA-014-A.md"
+        },
+        {
+          "reviewer": "reviewer C",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 possible, v0.3.1 attached system",
+          "reason": "A bacterium induces capsules, aggregation and attachment of diatoms. Check whether any separately quantified free aggregates precede or coexist with the attached biofilm.",
+          "record": "research/screening/TA-014-C.md"
+        }
+      ],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending",
+        "reason": "Full text required; The paper links capsule-producing cells to aggregation and surface attachment. Check whether free bodies were measured separately and whether capsule measurements concern individual cells rather than joined colonies.",
+        "adjudication": {
+          "reviewer": "coordinator",
+          "date": "2026-12-02",
+          "record": "research/screening/TA-014-adjudication.md",
+          "initial_agreement": true
+        }
+      },
+      "duplicate_of": "CAN-038",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-710",
       "stage": "v0.3",
-      "status": "excluded",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -74506,6 +76749,42 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "assessments": [
         {
           "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {
+        "doi": [
+          "10.1111/jpy.12224"
+        ],
+        "europe_pmc": [
+          "MED:26988646"
+        ],
+        "pmid": [
+          "26988646"
+        ]
+      },
+      "doi": "10.1111/jpy.12224",
+      "possible_stages": [],
+      "reason": "Both native records name Arshad S and date the report to 2014. The lead author and publication coordinates agree with the DOI deposit. AGR appends an editorial name to the matching author list.",
+      "decision_stage": "identity adjudication",
+      "screening_status": "duplicate",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      },
+      "assessment_history": [
+        {
+          "reviewer": "reviewer A",
           "decision": "exclude",
           "date": "2026-12-02",
           "stage": "title/abstract",
@@ -74523,28 +76802,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "record": "research/screening/TA-014-C.md"
         }
       ],
-      "identifiers": {
-        "doi": [
-          "10.1111/jpy.12224"
-        ],
-        "europe_pmc": [
-          "MED:26988646"
-        ],
-        "pmid": [
-          "26988646"
-        ]
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "excluded",
+        "reason": "system-out-of-scope. Metabolic cycles are measured in unicellular cultures, and the granule forms are intracellular glycogen.",
+        "adjudication": {
+          "reviewer": "coordinator",
+          "date": "2026-12-02",
+          "record": "research/screening/TA-014-adjudication.md",
+          "initial_agreement": true
+        }
       },
-      "doi": "10.1111/jpy.12224",
-      "possible_stages": [],
-      "reason": "system-out-of-scope. Metabolic cycles are measured in unicellular cultures, and the granule forms are intracellular glycogen.",
-      "decision_stage": "title/abstract",
-      "screening_status": "excluded",
-      "adjudication": {
-        "reviewer": "coordinator",
-        "date": "2026-12-02",
-        "record": "research/screening/TA-014-adjudication.md",
-        "initial_agreement": true
-      }
+      "duplicate_of": "CAN-037",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-711",
@@ -77864,7 +80134,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-739",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -77914,21 +80184,15 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "assessments": [
         {
           "reviewer": "reviewer A",
-          "decision": "defer",
+          "decision": "duplicate",
           "date": "2026-12-02",
-          "stage": "title/abstract",
-          "provisional_stage": "v0.3.1, endolithic colonies and beachrock surface biofilm",
-          "reason": "Cross-sections localise pigment to cells sharing a sheath within a substrate-associated layer. Check physical organisation and parent history separately for the enrichment experiment. The abstract does not describe independently formed free bodies.",
-          "record": "research/screening/TA-015-A.md"
+          "record": "research/identity-title-assessment-A.md"
         },
         {
-          "reviewer": "reviewer C",
-          "decision": "advance",
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
           "date": "2026-12-02",
-          "stage": "title/abstract",
-          "provisional_stage": "v0.3 discrete cluster possible, v0.3.1 endolithic/surface system",
-          "reason": "Hyperspectral imaging attributes far-red pigment signatures to individually described sheath-bound cyanobacterial clusters beneath a surface biofilm. Verify bounded cluster architecture and keep whole attached-layer and enrichment readouts separate.",
-          "record": "research/screening/TA-015-C.md"
+          "record": "research/identity-title-assessment-B.md"
         }
       ],
       "identifiers": {
@@ -77947,15 +80211,48 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "v0.3",
         "v0.3.1"
       ],
-      "reason": "Spatial imaging locates pigment within sheath-bounded cell clusters. Verify whether these meet the discrete-body criterion within the attached layer and separately classify bulk beachrock and enrichment measurements.",
-      "decision_stage": "title/abstract",
-      "screening_status": "full_text_needed",
+      "reason": "Both native records name Trampe E and date the report to 2016. Their ordered author lists agree.",
+      "decision_stage": "identity adjudication",
+      "screening_status": "duplicate",
       "adjudication": {
         "reviewer": "coordinator",
         "date": "2026-12-02",
-        "record": "research/screening/TA-015-adjudication.md",
-        "initial_agreement": false
-      }
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      },
+      "assessment_history": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.1, endolithic colonies and beachrock surface biofilm",
+          "reason": "Cross-sections localise pigment to cells sharing a sheath within a substrate-associated layer. Check physical organisation and parent history separately for the enrichment experiment. The abstract does not describe independently formed free bodies.",
+          "record": "research/screening/TA-015-A.md"
+        },
+        {
+          "reviewer": "reviewer C",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 discrete cluster possible, v0.3.1 endolithic/surface system",
+          "reason": "Hyperspectral imaging attributes far-red pigment signatures to individually described sheath-bound cyanobacterial clusters beneath a surface biofilm. Verify bounded cluster architecture and keep whole attached-layer and enrichment readouts separate.",
+          "record": "research/screening/TA-015-C.md"
+        }
+      ],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending",
+        "reason": "Spatial imaging locates pigment within sheath-bounded cell clusters. Verify whether these meet the discrete-body criterion within the attached layer and separately classify bulk beachrock and enrichment measurements.",
+        "adjudication": {
+          "reviewer": "coordinator",
+          "date": "2026-12-02",
+          "record": "research/screening/TA-015-adjudication.md",
+          "initial_agreement": false
+        }
+      },
+      "duplicate_of": "CAN-048",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-740",
@@ -82125,7 +84422,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-016-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2177",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-780",
@@ -92157,7 +94461,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-017-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2171",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-866",
@@ -99312,7 +101623,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-019-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2187",
+          "relation": "probable preprint/article relationship pending explicit version crosswalk",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-928",
@@ -111134,7 +113452,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1038",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -111186,22 +113504,16 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       ],
       "assessments": [
         {
-          "reviewer": "reviewer B",
-          "decision": "unclear",
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
           "date": "2026-12-02",
-          "stage": "title/abstract",
-          "provisional_stage": "possible v0.3",
-          "reason": "Electron microscopy locates gold particles around dense cyanobacterial cells. Check whether multicellular filaments or other organized cell groups are spatially resolved.",
-          "record": "research/screening/TA-021-B.md"
+          "record": "research/identity-title-assessment-A.md"
         },
         {
-          "reviewer": "reviewer C",
-          "decision": "unclear",
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
           "date": "2026-12-02",
-          "stage": "title/abstract",
-          "provisional_stage": "v0.3.1 possible",
-          "reason": "Microscopy reports gold particle clusters outside cyanobacterial cells in dense regions. Check for direct observation of filament organisation.",
-          "record": "research/screening/TA-021-C.md"
+          "record": "research/identity-title-assessment-B.md"
         }
       ],
       "identifiers": {
@@ -111223,15 +113535,48 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "v0.3",
         "v0.3.1"
       ],
-      "reason": "Full text required; Electron microscopy locates gold particles around dense cyanobacterial cells. Check whether multicellular filaments or other organized cell groups are spatially resolved.",
-      "decision_stage": "title/abstract",
-      "screening_status": "full_text_needed",
+      "reason": "Both native records name Tabatabai B and date the report to 2019. Their ordered author lists agree.",
+      "decision_stage": "identity adjudication",
+      "screening_status": "duplicate",
       "adjudication": {
         "reviewer": "coordinator",
         "date": "2026-12-02",
-        "record": "research/screening/TA-021-adjudication.md",
+        "record": "research/identity-title-adjudication-001.md",
         "initial_agreement": true
-      }
+      },
+      "assessment_history": [
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "possible v0.3",
+          "reason": "Electron microscopy locates gold particles around dense cyanobacterial cells. Check whether multicellular filaments or other organized cell groups are spatially resolved.",
+          "record": "research/screening/TA-021-B.md"
+        },
+        {
+          "reviewer": "reviewer C",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.1 possible",
+          "reason": "Microscopy reports gold particle clusters outside cyanobacterial cells in dense regions. Check for direct observation of filament organisation.",
+          "record": "research/screening/TA-021-C.md"
+        }
+      ],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending",
+        "reason": "Full text required; Electron microscopy locates gold particles around dense cyanobacterial cells. Check whether multicellular filaments or other organized cell groups are spatially resolved.",
+        "adjudication": {
+          "reviewer": "coordinator",
+          "date": "2026-12-02",
+          "record": "research/screening/TA-021-adjudication.md",
+          "initial_agreement": true
+        }
+      },
+      "duplicate_of": "CAN-054",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-1039",
@@ -112009,7 +114354,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-021-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2206",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1042",
@@ -112391,7 +114743,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-021-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2091",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1046",
@@ -113253,7 +115612,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-021-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2114",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1055",
@@ -114093,7 +116459,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-021-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2156",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1062",
@@ -116096,7 +118469,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1081",
       "stage": "v0.3.1",
-      "status": "deferred",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -116146,21 +118519,15 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "assessments": [
         {
           "reviewer": "reviewer A",
-          "decision": "defer",
+          "decision": "duplicate",
           "date": "2026-12-02",
-          "stage": "title/abstract",
-          "provisional_stage": "v0.3.1",
-          "reason": "Isolates from benthic mats were examined morphologically. Verify the original multicellular characters.",
-          "record": "research/screening/TA-022-A.md"
+          "record": "research/identity-title-assessment-A.md"
         },
         {
-          "reviewer": "reviewer C",
-          "decision": "defer",
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
           "date": "2026-12-02",
-          "stage": "title/abstract",
-          "provisional_stage": "v0.3.1",
-          "reason": "Filamentous cyanobacterial isolates from benthic mats undergo morphological characterization.",
-          "record": "research/screening/TA-022-C.md"
+          "record": "research/identity-title-assessment-B.md"
         }
       ],
       "identifiers": {
@@ -116178,15 +118545,48 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "possible_stages": [
         "v0.3.1"
       ],
-      "reason": "Later-stage full-text queue; Isolates from benthic mats were examined morphologically. Verify the original multicellular characters.",
-      "decision_stage": "title/abstract",
-      "screening_status": "full_text_needed",
+      "reason": "Both native records name Lefler FW and date the report to 2021. The lead author and publication coordinates agree with the DOI deposit. The MED list includes the author suffix.",
+      "decision_stage": "identity adjudication",
+      "screening_status": "duplicate",
       "adjudication": {
         "reviewer": "coordinator",
         "date": "2026-12-02",
-        "record": "research/screening/TA-022-adjudication.md",
+        "record": "research/identity-title-adjudication-001.md",
         "initial_agreement": true
-      }
+      },
+      "assessment_history": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.1",
+          "reason": "Isolates from benthic mats were examined morphologically. Verify the original multicellular characters.",
+          "record": "research/screening/TA-022-A.md"
+        },
+        {
+          "reviewer": "reviewer C",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.1",
+          "reason": "Filamentous cyanobacterial isolates from benthic mats undergo morphological characterization.",
+          "record": "research/screening/TA-022-C.md"
+        }
+      ],
+      "prior_routing": {
+        "stage": "v0.3.1",
+        "status": "deferred",
+        "reason": "Later-stage full-text queue; Isolates from benthic mats were examined morphologically. Verify the original multicellular characters.",
+        "adjudication": {
+          "reviewer": "coordinator",
+          "date": "2026-12-02",
+          "record": "research/screening/TA-022-adjudication.md",
+          "initial_agreement": true
+        }
+      },
+      "duplicate_of": "CAN-059",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-1082",
@@ -118498,7 +120898,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1101",
       "stage": "v0.3",
-      "status": "excluded",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -118548,6 +120948,42 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "assessments": [
         {
           "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {
+        "doi": [
+          "10.1002/jsfa.10886"
+        ],
+        "europe_pmc": [
+          "MED:33063345"
+        ],
+        "pmid": [
+          "33063345"
+        ]
+      },
+      "doi": "10.1002/jsfa.10886",
+      "possible_stages": [],
+      "reason": "Both native records name Liu G and date the report to 2021. Their ordered author lists agree.",
+      "decision_stage": "identity adjudication",
+      "screening_status": "duplicate",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      },
+      "assessment_history": [
+        {
+          "reviewer": "reviewer A",
           "decision": "exclude",
           "date": "2026-12-02",
           "stage": "title/abstract",
@@ -118565,28 +121001,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "record": "research/screening/TA-022-C.md"
         }
       ],
-      "identifiers": {
-        "doi": [
-          "10.1002/jsfa.10886"
-        ],
-        "europe_pmc": [
-          "MED:33063345"
-        ],
-        "pmid": [
-          "33063345"
-        ]
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "excluded",
+        "reason": "no-eligible-observation — Viable counts and biochemical responses concern a strain mixture in manure.",
+        "adjudication": {
+          "reviewer": "coordinator",
+          "date": "2026-12-02",
+          "record": "research/screening/TA-022-adjudication.md",
+          "initial_agreement": true
+        }
       },
-      "doi": "10.1002/jsfa.10886",
-      "possible_stages": [],
-      "reason": "no-eligible-observation — Viable counts and biochemical responses concern a strain mixture in manure.",
-      "decision_stage": "title/abstract",
-      "screening_status": "excluded",
-      "adjudication": {
-        "reviewer": "coordinator",
-        "date": "2026-12-02",
-        "record": "research/screening/TA-022-adjudication.md",
-        "initial_agreement": true
-      }
+      "duplicate_of": "CAN-060",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-1102",
@@ -122872,7 +125299,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1144",
       "stage": "v0.3",
-      "status": "excluded",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -122922,6 +125349,42 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "assessments": [
         {
           "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {
+        "doi": [
+          "10.1111/ppl.13394"
+        ],
+        "europe_pmc": [
+          "MED:33709388"
+        ],
+        "pmid": [
+          "33709388"
+        ]
+      },
+      "doi": "10.1111/ppl.13394",
+      "possible_stages": [],
+      "reason": "Both native records name Allahverdiyeva Y and date the report to 2021. The lead author and publication coordinates agree with the DOI deposit.",
+      "decision_stage": "identity adjudication",
+      "screening_status": "duplicate",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      },
+      "assessment_history": [
+        {
+          "reviewer": "reviewer A",
           "decision": "exclude",
           "date": "2026-12-02",
           "stage": "title/abstract",
@@ -122939,33 +125402,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "record": "research/screening/TA-023-C.md"
         }
       ],
-      "identifiers": {
-        "doi": [
-          "10.1111/ppl.13394"
-        ],
-        "europe_pmc": [
-          "MED:33709388"
-        ],
-        "pmid": [
-          "33709388"
-        ]
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "excluded",
+        "reason": "ineligible-publication-type — This communication summarises research centre projects and outcomes.",
+        "adjudication": {
+          "reviewer": "coordinator",
+          "date": "2026-12-02",
+          "record": "research/screening/TA-023-adjudication.md",
+          "initial_agreement": true
+        }
       },
-      "doi": "10.1111/ppl.13394",
-      "possible_stages": [],
-      "reason": "ineligible-publication-type — This communication summarises research centre projects and outcomes.",
-      "decision_stage": "title/abstract",
-      "screening_status": "excluded",
-      "adjudication": {
-        "reviewer": "coordinator",
-        "date": "2026-12-02",
-        "record": "research/screening/TA-023-adjudication.md",
-        "initial_agreement": true
-      }
+      "duplicate_of": "CAN-065",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-1145",
       "stage": "v0.3",
-      "status": "excluded",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -123015,6 +125469,42 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "assessments": [
         {
           "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {
+        "doi": [
+          "10.1111/ppl.13391"
+        ],
+        "europe_pmc": [
+          "MED:33751623"
+        ],
+        "pmid": [
+          "33751623"
+        ]
+      },
+      "doi": "10.1111/ppl.13391",
+      "possible_stages": [],
+      "reason": "Both native records name Chauton MS and date the report to 2021. Their ordered author lists agree.",
+      "decision_stage": "identity adjudication",
+      "screening_status": "duplicate",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      },
+      "assessment_history": [
+        {
+          "reviewer": "reviewer A",
           "decision": "exclude",
           "date": "2026-12-02",
           "stage": "title/abstract",
@@ -123032,28 +125522,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "record": "research/screening/TA-023-C.md"
         }
       ],
-      "identifiers": {
-        "doi": [
-          "10.1111/ppl.13391"
-        ],
-        "europe_pmc": [
-          "MED:33751623"
-        ],
-        "pmid": [
-          "33751623"
-        ]
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "excluded",
+        "reason": "ineligible-publication-type — Review of algal production and processing activities.",
+        "adjudication": {
+          "reviewer": "coordinator",
+          "date": "2026-12-02",
+          "record": "research/screening/TA-023-adjudication.md",
+          "initial_agreement": true
+        }
       },
-      "doi": "10.1111/ppl.13391",
-      "possible_stages": [],
-      "reason": "ineligible-publication-type — Review of algal production and processing activities.",
-      "decision_stage": "title/abstract",
-      "screening_status": "excluded",
-      "adjudication": {
-        "reviewer": "coordinator",
-        "date": "2026-12-02",
-        "record": "research/screening/TA-023-adjudication.md",
-        "initial_agreement": true
-      }
+      "duplicate_of": "CAN-064",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-1146",
@@ -123233,7 +125714,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-023-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2165",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1147",
@@ -124317,7 +126805,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-023-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2131",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1158",
@@ -128155,7 +130650,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-024-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2164",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1192",
@@ -128248,7 +130750,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-024-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2186",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1193",
@@ -128343,7 +130852,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-024-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2181",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1194",
@@ -128919,7 +131435,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-024-adjudication.md",
         "initial_agreement": false
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2178",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1200",
@@ -130742,7 +133265,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-024-adjudication.md",
         "initial_agreement": false
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2180",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1211",
@@ -130835,7 +133365,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "date": "2026-12-02",
         "record": "research/screening/TA-024-adjudication.md",
         "initial_agreement": true
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2184",
+          "relation": "probable preprint/article relationship pending explicit version crosswalk",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1212",
@@ -131856,7 +134393,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Granule pore sizes and disintegration differ across carbon dioxide exposures over 60 days. Settling and pollutant removal have other sampling units.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Carbon dioxide exposure changes granule porosity and structural integrity over a 60-day comparison.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.watres.2021.117865"
@@ -131868,7 +134424,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "34826738"
         ]
       },
-      "doi": "10.1016/j.watres.2021.117865"
+      "doi": "10.1016/j.watres.2021.117865",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Granule pore sizes and disintegration differ across carbon dioxide exposures over 60 days. Settling and pollutant removal have other sampling units.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1222",
@@ -131920,7 +134488,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 and v0.3.2 possible",
+          "reason": "Polymer and phosphorus extraction compares phototrophic and bacterial granules from common activated sludge. Check for measurements on intact bodies before extraction.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Material extracted from algal–bacterial and bacterial granules differs in polymer yield and phosphorus content. Check intact granule observations and keep the bacterial comparator in v0.3.2.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2021.126411"
@@ -131932,7 +134519,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "34838630"
         ]
       },
-      "doi": "10.1016/j.biortech.2021.126411"
+      "doi": "10.1016/j.biortech.2021.126411",
+      "possible_stages": [
+        "v0.3",
+        "v0.3.2"
+      ],
+      "reason": "Full text required; Polymer and phosphorus extraction compares phototrophic and bacterial granules from common activated sludge. Check for measurements on intact bodies before extraction.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": false
+      }
     },
     {
       "id": "CAN-1223",
@@ -132051,7 +134651,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "seed_doi": "10.1080/15230430.2001.12003413"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 possible",
+          "reason": "Geochemistry of glacier hole material differs by elevation. Check for a granular phototrophic fraction observed separately from loose sediment.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 provisional",
+          "reason": "The field survey measures elemental concentrations in cryoconite-hole material. Inspect whether discrete granules were isolated or described.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1038/s41598-021-02601-8"
@@ -132066,7 +134685,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "34845291"
         ]
       },
-      "doi": "10.1038/s41598-021-02601-8"
+      "doi": "10.1038/s41598-021-02601-8",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Geochemistry of glacier hole material differs by elevation. Check for a granular phototrophic fraction observed separately from loose sediment.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1224",
@@ -132118,7 +134749,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 and v0.3.2 possible",
+          "reason": "Reactor phosphorus balance suggests reserves in granules. Check for direct measurements on algal and bacterial granules separately.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "The phosphorus balance distinguishes granule reserves from influent in systems with bacterial and algal–bacterial granules. Check what was measured directly on the granules.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2021.126439"
@@ -132130,12 +134780,25 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "34848332"
         ]
       },
-      "doi": "10.1016/j.biortech.2021.126439"
+      "doi": "10.1016/j.biortech.2021.126439",
+      "possible_stages": [
+        "v0.3",
+        "v0.3.2"
+      ],
+      "reason": "Full text required; Reactor phosphorus balance suggests reserves in granules. Check for direct measurements on algal and bacterial granules separately.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": false
+      }
     },
     {
       "id": "CAN-1225",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -132182,7 +134845,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Paramylon storage inclusions in single Euglena cells are organelles.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope. Paramylon is a storage organelle inside a single algal cell.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1021/acs.analchem.1c03216"
@@ -132194,7 +134876,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "34870976"
         ]
       },
-      "doi": "10.1021/acs.analchem.1c03216"
+      "doi": "10.1021/acs.analchem.1c03216",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Paramylon storage inclusions in single Euglena cells are organelles.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1226",
@@ -132313,7 +135005,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "seed_doi": "10.1080/15230430.2001.12003413"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 possible",
+          "reason": "Bacteria and microalgae were profiled across cryoconite holes. Check whether intact mineral–microbial granules were isolated or imaged.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 provisional",
+          "reason": "Marker profiles of polar cryoconite holes include algae and bacteria. Verify whether the sampled material comprised particulate granules or mixed hole contents.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3389/fmicb.2021.738451"
@@ -132328,12 +135039,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "34899626"
         ]
       },
-      "doi": "10.3389/fmicb.2021.738451"
+      "doi": "10.3389/fmicb.2021.738451",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Bacteria and microalgae were profiled across cryoconite holes. Check whether intact mineral–microbial granules were isolated or imaged.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1227",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -132383,7 +135106,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Synuclein protein aggregates form inside human neural cells.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope. The aggregates are neuronal proteins.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1093/glycob/cwab126"
@@ -132398,12 +135140,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "34939110"
         ]
       },
-      "doi": "10.1093/glycob/cwab126"
+      "doi": "10.1093/glycob/cwab126",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Synuclein protein aggregates form inside human neural cells.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1228",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -132453,7 +135205,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "no-eligible-observation — Bacterial stress lipids in bulk sediment infer the origin and preservation of algal material. Previous aggregation is the premise.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "no-eligible-observation. Sediment lipids indicate the contribution of ice algae. Aggregate export is invoked from previous work.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3390/microorganisms9122626"
@@ -132468,7 +135239,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "34946228"
         ]
       },
-      "doi": "10.3390/microorganisms9122626"
+      "doi": "10.3390/microorganisms9122626",
+      "possible_stages": [],
+      "reason": "no-eligible-observation — Bacterial stress lipids in bulk sediment infer the origin and preservation of algal material. Previous aggregation is the premise.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1229",
@@ -132578,7 +135359,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "seed_doi": "10.1080/15230430.2001.12003413"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 possible",
+          "reason": "Pre- and post-rain cryoconite samples characterize material from holes. Verify whether discrete phototroph-bearing granules were sampled.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 provisional",
+          "reason": "Radioactivity and organic matter were measured in cryoconite. Rain removed several holes. Check whether any particle-level retention or structure was observed.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.scitotenv.2021.152656"
@@ -132590,7 +135390,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "34954174"
         ]
       },
-      "doi": "10.1016/j.scitotenv.2021.152656"
+      "doi": "10.1016/j.scitotenv.2021.152656",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Pre- and post-rain cryoconite samples characterize material from holes. Verify whether discrete phototroph-bearing granules were sampled.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1230",
@@ -132726,7 +135538,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Four measured granule size classes have separate community and specific substrate-removal measurements.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Separate granule-size fractions were compared for extracellular polymers and specific nutrient removal.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2021.126649"
@@ -132738,7 +135569,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "34974093"
         ]
       },
-      "doi": "10.1016/j.biortech.2021.126649"
+      "doi": "10.1016/j.biortech.2021.126649",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Four measured granule size classes have separate community and specific substrate-removal measurements.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1231",
@@ -132826,7 +135669,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 possible",
+          "reason": "Tardigrade microbiomes are compared with cryoconite sediment. Check whether the reference samples resolve discrete granules with phototrophs.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 provisional",
+          "reason": "Field cryoconite was compared with material associated with fed and starved tardigrades. Verify that identifiable granules contributed direct observations.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1371/journal.pone.0262039"
@@ -132841,7 +135703,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35020747"
         ]
       },
-      "doi": "10.1371/journal.pone.0262039"
+      "doi": "10.1371/journal.pone.0262039",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Tardigrade microbiomes are compared with cryoconite sediment. Check whether the reference samples resolve discrete granules with phototrophs.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1232",
@@ -132923,7 +135797,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 and v0.3.2",
+          "reason": "Size-sorted aerobic granules serve as inocula for photogranulation. Assess physical transformation and strength apart from reactor treatment.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Granulation and growth of phototrophic bodies were compared across starting sludge sizes, with a filamentous algal component in the later granules.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.scitotenv.2022.153204"
@@ -132935,7 +135828,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35051449"
         ]
       },
-      "doi": "10.1016/j.scitotenv.2022.153204"
+      "doi": "10.1016/j.scitotenv.2022.153204",
+      "possible_stages": [
+        "v0.3",
+        "v0.3.2"
+      ],
+      "reason": "Full text required; Size-sorted aerobic granules serve as inocula for photogranulation. Assess physical transformation and strength apart from reactor treatment.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1233",
@@ -132990,7 +135896,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Aggregation and sedimentation of cultured cyanobacterial cells are reported. Verify the particle observations underlying the harvesting endpoint.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "The harvesting experiment measures aggregation and sedimentation of cyanobacterial cells.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1038/s41467-021-27665-y"
@@ -133005,12 +135930,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35087023"
         ]
       },
-      "doi": "10.1038/s41467-021-27665-y"
+      "doi": "10.1038/s41467-021-27665-y",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Aggregation and sedimentation of cultured cyanobacterial cells are reported. Verify the particle observations underlying the harvesting endpoint.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1234",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -133057,7 +135994,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — The insoluble bodies are recombinant protein aggregates.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope. The insoluble products are recombinant protein aggregates.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1007/978-1-0716-1859-2_1"
@@ -133069,7 +136025,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35089548"
         ]
       },
-      "doi": "10.1007/978-1-0716-1859-2_1"
+      "doi": "10.1007/978-1-0716-1859-2_1",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — The insoluble bodies are recombinant protein aggregates.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1235",
@@ -133158,7 +136124,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "duplicate_of": "CAN-072",
       "identity_record": "research/screening/FT-005-adjudication.md",
       "screening_status": "duplicate",
-      "assessment_history": [],
+      "assessment_history": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 possible",
+          "reason": "Marine size fractions imply picocyanobacterial aggregates. Check whether microscopy resolves aggregates independently from symbionts in larger fractions. Compare CAN-072.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 provisional",
+          "reason": "Size-fractionated ocean metagenomes suggest picocyanobacterial aggregates. Check whether microscopy directly resolves these assemblages.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "decision_stage": "identity adjudication",
       "reason": "Both independent reviewers confirmed the bibliographic match to CAN-072.",
       "adjudication": {
@@ -133171,7 +136156,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1236",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -133218,7 +136203,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Activated carbon is the granular filter medium. Algal bioassays test wastewater toxicity.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope. Granular activated carbon is a filter medium in a treatment-plant bioassay.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.watres.2022.118084"
@@ -133230,7 +136234,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35114528"
         ]
       },
-      "doi": "10.1016/j.watres.2022.118084"
+      "doi": "10.1016/j.watres.2022.118084",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Activated carbon is the granular filter medium. Algal bioassays test wastewater toxicity.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1237",
@@ -133282,7 +136296,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Surface cell aggregates appeared under specific flocculation treatments, while other phytoplankton sedimented. Check observed bodies and their origins.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Induced aggregation of buoyant or flagellated phytoplankton was observed during flocculation in reservoir water.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.jenvman.2022.114626"
@@ -133294,7 +136327,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35131708"
         ]
       },
-      "doi": "10.1016/j.jenvman.2022.114626"
+      "doi": "10.1016/j.jenvman.2022.114626",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Surface cell aggregates appeared under specific flocculation treatments, while other phytoplankton sedimented. Check observed bodies and their origins.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1238",
@@ -133382,7 +136427,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 possible",
+          "reason": "Cryoconite assemblages were sequenced across snowfall. Check if material at both times was identified as discrete granular cryoconite.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 provisional",
+          "reason": "Cryoconite composition was sampled before and after snowfall. Confirm selection of discrete phototrophic material and the scale of the temporal comparison.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3389/fmicb.2021.784273"
@@ -133397,12 +136461,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35154026"
         ]
       },
-      "doi": "10.3389/fmicb.2021.784273"
+      "doi": "10.3389/fmicb.2021.784273",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Cryoconite assemblages were sequenced across snowfall. Check if material at both times was identified as discrete granular cryoconite.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1239",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -133449,7 +136525,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Experiments measure enzymatic degradation of model lipid monolayers.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope. Model membranes provide the measured substrate for an enzyme experiment.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.bbamem.2022.183888"
@@ -133461,12 +136556,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35189110"
         ]
       },
-      "doi": "10.1016/j.bbamem.2022.183888"
+      "doi": "10.1016/j.bbamem.2022.183888",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Experiments measure enzymatic degradation of model lipid monolayers.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1240",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -133516,7 +136621,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — The fluorescent probes report molecular interactions and intracellular stress-granule proteins.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope. The fluorescence assay concerns intracellular protein and RNA interactions.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1039/d1sc04839b"
@@ -133531,7 +136655,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35211278"
         ]
       },
-      "doi": "10.1039/d1sc04839b"
+      "doi": "10.1039/d1sc04839b",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — The fluorescent probes report molecular interactions and intracellular stress-granule proteins.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1241",
@@ -133697,7 +136831,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Algal–mycelial pellet nuclei shorten granulation time relative to control. Size and density characterize the resulting granular bodies.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Pellet-seeded and control reactors yielded granules at different times. Particle density, size and settlement were measured.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.watres.2022.118210"
@@ -133709,7 +136862,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35220065"
         ]
       },
-      "doi": "10.1016/j.watres.2022.118210"
+      "doi": "10.1016/j.watres.2022.118210",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Algal–mycelial pellet nuclei shorten granulation time relative to control. Size and density characterize the resulting granular bodies.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1242",
@@ -133854,7 +137019,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 or v0.3.1 possible",
+          "reason": "The cultured consortium originated from mats. Verify whether its measured carbon exchange or persistence was tied to a physical structure in culture.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 provisional",
+          "reason": "An enrichment from soda-lake mats maintained carbon transfer for years. Ascertain whether the cultured assemblages retained any physical architecture and classify the observed form.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3389/fmicb.2022.780346"
@@ -133869,7 +137053,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35222325"
         ]
       },
-      "doi": "10.3389/fmicb.2022.780346"
+      "doi": "10.3389/fmicb.2022.780346",
+      "possible_stages": [
+        "v0.3",
+        "v0.3.1"
+      ],
+      "reason": "Full text required; The cultured consortium originated from mats. Verify whether its measured carbon exchange or persistence was tied to a physical structure in culture.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1243",
@@ -133924,7 +137121,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "SEM reveals Microcystis cells aggregated with dead bacterial filaments. Cell removal in suspension is a separate endpoint.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Electron microscopy resolves aggregates of Microcystis cells and the filamentous bacterial material used as a flocculant.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.7717/peerj.12867"
@@ -133939,7 +137155,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35223202"
         ]
       },
-      "doi": "10.7717/peerj.12867"
+      "doi": "10.7717/peerj.12867",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; SEM reveals Microcystis cells aggregated with dead bacterial filaments. Cell removal in suspension is a separate endpoint.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1244",
@@ -134049,7 +137277,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 possible",
+          "reason": "The day/night reactor uses microalgal–bacterial granules. Check for particle structure or functional assays on identifiable granular samples.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "A day–night study compares metabolism in a named granular phototrophic system. Check attribution of reactor outcomes to the constituent particles.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.126914"
@@ -134061,7 +137308,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35231593"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.126914"
+      "doi": "10.1016/j.biortech.2022.126914",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; The day/night reactor uses microalgal–bacterial granules. Check for particle structure or functional assays on identifiable granular samples.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": false
+      }
     },
     {
       "id": "CAN-1245",
@@ -134116,7 +137375,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 or v0.3.2",
+          "reason": "Micrographs and size-separated fractions resolve aggregate-associated diazotrophs. Verify the location of winter phototrophs and assign heterotroph-only aggregates separately.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 provisional",
+          "reason": "Nitrogen fixation was compared between aggregate and free fractions and microscopy localised diazotrophs. Verify which photographed aggregates contained phototrophs. Heterotroph-only particles belong to v0.3.2.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3389/fmicb.2022.779820"
@@ -134131,7 +137409,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35237246"
         ]
       },
-      "doi": "10.3389/fmicb.2022.779820"
+      "doi": "10.3389/fmicb.2022.779820",
+      "possible_stages": [
+        "v0.3",
+        "v0.3.2"
+      ],
+      "reason": "Full text required; Micrographs and size-separated fractions resolve aggregate-associated diazotrophs. Verify the location of winter phototrophs and assign heterotroph-only aggregates separately.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": false
+      }
     },
     {
       "id": "CAN-1246",
@@ -134183,7 +137474,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Mature filamentous algae–bacteria granules were characterized against activated sludge. Check microscopic evidence for Oscillatoria-associated bacteria.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Algal–bacterial granulation and sludge characteristics were assessed under quorum-signalling treatments.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1002/wer.10697"
@@ -134195,7 +137505,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35243720"
         ]
       },
-      "doi": "10.1002/wer.10697"
+      "doi": "10.1002/wer.10697",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Mature filamentous algae–bacteria granules were characterized against activated sludge. Check microscopic evidence for Oscillatoria-associated bacteria.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1247",
@@ -134247,7 +137569,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "The Scenedesmus consortium reportedly formed granules during exposure. Locate the underlying particle observation independently of bulk chemistry.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Granules formed in the exposed mixed cultures. Examine the measured structural endpoint separately from bulk pollutant removal.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.126964"
@@ -134259,7 +137600,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35272036"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.126964"
+      "doi": "10.1016/j.biortech.2022.126964",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; The Scenedesmus consortium reportedly formed granules during exposure. Locate the underlying particle observation independently of bulk chemistry.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1248",
@@ -134370,7 +137723,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 and v0.3.2",
+          "reason": "Four-reactor start-up comparison reports photogranule and conventional granule formation times, diameters and compactness.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Paired conventional and illuminated reactor designs compare the formation and compactness of sludge granules. Queue the bacterial comparison for v0.3.2.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.scitotenv.2022.154402"
@@ -134382,7 +137754,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35276148"
         ]
       },
-      "doi": "10.1016/j.scitotenv.2022.154402"
+      "doi": "10.1016/j.scitotenv.2022.154402",
+      "possible_stages": [
+        "v0.3",
+        "v0.3.2"
+      ],
+      "reason": "Full text required; Four-reactor start-up comparison reports photogranule and conventional granule formation times, diameters and compactness.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1249",
@@ -134437,7 +137822,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 and v0.3.1 possible",
+          "reason": "Microscopy distinguishes aggregated cyanobacterial cells without direct calcite attachment from mineral-coated trichomes on tufa. Assess each site's physical boundary.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Aggregated cells in a subsurface calcite layer and a separate laminated stromatolite are described. Determine whether the first group forms discrete particles. Queue attached sheets for v0.3.1.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1127/nova_hedwigia/2021/0615"
@@ -134452,7 +137856,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35282312"
         ]
       },
-      "doi": "10.1127/nova_hedwigia/2021/0615"
+      "doi": "10.1127/nova_hedwigia/2021/0615",
+      "possible_stages": [
+        "v0.3",
+        "v0.3.1"
+      ],
+      "reason": "Full text required; Microscopy distinguishes aggregated cyanobacterial cells without direct calcite attachment from mineral-coated trichomes on tufa. Assess each site's physical boundary.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1250",
@@ -134693,7 +138110,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Mineral–microbial cryoconite samples are characterized by metagenomics and fluorescence. Check the physical unit of each assay and retain functional genes as potential.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "The authors sampled geographically distinct cryoconite for community and gene profiling. Check exact granule selection and distinguish functional potential from measured flux.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1186/s40168-022-01238-7"
@@ -134708,12 +138144,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35317857"
         ]
       },
-      "doi": "10.1186/s40168-022-01238-7"
+      "doi": "10.1186/s40168-022-01238-7",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Mineral–microbial cryoconite samples are characterized by metagenomics and fluorescence. Check the physical unit of each assay and retain functional genes as potential.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1251",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -134789,7 +138237,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Critical overview of published work on granular consortia in wastewater treatment.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "not-primary. Literature overview of resource recovery with granular consortia.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127028"
@@ -134801,12 +138268,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35318147"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127028"
+      "doi": "10.1016/j.biortech.2022.127028",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Critical overview of published work on granular consortia in wastewater treatment.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1252",
-      "stage": "v0.3",
-      "status": "pending",
+      "stage": "v0.3.1",
+      "status": "deferred",
       "discovery": [
         {
           "method": "database search",
@@ -134856,7 +138333,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.1",
+          "reason": "Akinete envelopes release new short filaments and tracer assays detect restored communication in the germinating filament.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.1",
+          "reason": "Akinete germination produces short filaments with restored intercellular communication. The observed organisation is filamentous.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3390/life12030429"
@@ -134871,12 +138367,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35330180"
         ]
       },
-      "doi": "10.3390/life12030429"
+      "doi": "10.3390/life12030429",
+      "possible_stages": [
+        "v0.3.1"
+      ],
+      "reason": "Later-stage full-text queue; Akinete envelopes release new short filaments and tracer assays detect restored communication in the germinating filament.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1253",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -134923,7 +138431,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Review of granular consortia and reported hydrogen yields.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "not-primary. Review of biohydrogen production by granular consortia.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127036"
@@ -134935,12 +138462,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35331885"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127036"
+      "doi": "10.1016/j.biortech.2022.127036",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Review of granular consortia and reported hydrogen yields.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1254",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -134987,7 +138524,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Review of intracellular polymer production by diverse organisms.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "not-primary. Review of intracellular polymer production.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1007/s00248-022-01995-w"
@@ -134999,12 +138555,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35333950"
         ]
       },
-      "doi": "10.1007/s00248-022-01995-w"
+      "doi": "10.1007/s00248-022-01995-w",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Review of intracellular polymer production by diverse organisms.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1255",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -135080,7 +138646,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Review of published granulation, transport and reactor studies.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "not-primary. Review of microalgal–bacterial granule treatments.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127089"
@@ -135092,12 +138677,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35358672"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127089"
+      "doi": "10.1016/j.biortech.2022.127089",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Review of published granulation, transport and reactor studies.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1256",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -135147,7 +138742,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Review of algal biofertilizer applications.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "not-primary. Review of algal fertilisers and soil fertility.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.sjbs.2022.03.020"
@@ -135162,7 +138776,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35360501"
         ]
       },
-      "doi": "10.1016/j.sjbs.2022.03.020"
+      "doi": "10.1016/j.sjbs.2022.03.020",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Review of algal biofertilizer applications.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1257",
@@ -135214,7 +138838,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Phosphorus removal kinetics are examined in a defined granular system. Check the experimental unit and distinguish measured uptake from modeled pore-diffusion contributions.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Phosphorus transport and uptake in a granular system were assessed under changing light conditions. Establish the scale of the kinetic measurements.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127104"
@@ -135226,12 +138869,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35378284"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127104"
+      "doi": "10.1016/j.biortech.2022.127104",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Phosphorus removal kinetics are examined in a defined granular system. Check the experimental unit and distinguish measured uptake from modeled pore-diffusion contributions.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1258",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -135278,7 +138933,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — NMR measures the purified photoreceptor domain and chromophore.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope. Measurements resolve changes in a light-sensing protein. Aggregation is background.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1007/s43630-022-00204-4"
@@ -135290,12 +138964,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35394641"
         ]
       },
-      "doi": "10.1007/s43630-022-00204-4"
+      "doi": "10.1007/s43630-022-00204-4",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — NMR measures the purified photoreceptor domain and chromophore.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1259",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -135342,7 +139026,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Review of indigenous granular consortia establishment and operation.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "not-primary. Review of granular indigenous microalgal–bacterial treatment systems.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127130"
@@ -135354,7 +139057,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35398536"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127130"
+      "doi": "10.1016/j.biortech.2022.127130",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Review of indigenous granular consortia establishment and operation.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1260",
@@ -135520,7 +139233,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Comparisons across rotating speeds report a granule integrity coefficient and disintegration at the highest speed.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Stirring comparisons measured granule integrity and reported disintegration at the highest tested speed.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127134"
@@ -135532,12 +139264,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35405212"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127134"
+      "doi": "10.1016/j.biortech.2022.127134",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Comparisons across rotating speeds report a granule integrity coefficient and disintegration at the highest speed.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1261",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -135584,7 +139328,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Literature synthesis of signaling and wastewater-treatment approaches with future research directions.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "not-primary. Synthesis of signalling and design strategies for wastewater treatment without a reported original qualifying experiment.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127161"
@@ -135596,12 +139359,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35429596"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127161"
+      "doi": "10.1016/j.biortech.2022.127161",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Literature synthesis of signaling and wastewater-treatment approaches with future research directions.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1262",
-      "stage": "v0.3",
-      "status": "pending",
+      "stage": "v0.3.1",
+      "status": "deferred",
       "discovery": [
         {
           "method": "database search",
@@ -135651,7 +139424,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.1",
+          "reason": "Activity labeling localizes methanotrophs on cyanobacterial filaments. Isotope uptake in mixed culture requires separate attribution.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.1",
+          "reason": "Active methane oxidisers were localised on cyanobacterial filaments, supporting a filament-associated functional observation.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3389/fmicb.2022.837198"
@@ -135666,7 +139458,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35432228"
         ]
       },
-      "doi": "10.3389/fmicb.2022.837198"
+      "doi": "10.3389/fmicb.2022.837198",
+      "possible_stages": [
+        "v0.3.1"
+      ],
+      "reason": "Later-stage full-text queue; Activity labeling localizes methanotrophs on cyanobacterial filaments. Isotope uptake in mixed culture requires separate attribution.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1263",
@@ -135718,7 +139522,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 and v0.3.2",
+          "reason": "Physical integrity coefficients were measured for phototrophic and conventional aerobic granules under salinity stress.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Salinity experiments compare structural integrity in sludge granules containing filamentous algae with the bacterial comparator.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127182"
@@ -135730,12 +139553,25 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35439564"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127182"
+      "doi": "10.1016/j.biortech.2022.127182",
+      "possible_stages": [
+        "v0.3",
+        "v0.3.2"
+      ],
+      "reason": "Full text required; Physical integrity coefficients were measured for phototrophic and conventional aerobic granules under salinity stress.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1264",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -135785,7 +139621,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "no-eligible-observation — Growth inhibition and regrowth in named cocultures supply no direct observation of floc or filament structure.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "no-eligible-observation. Disinfection and regrowth were measured in single and mixed cultures. No assembled structure is identified as the measured unit.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3390/microorganisms10040735"
@@ -135800,7 +139655,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35456785"
         ]
       },
-      "doi": "10.3390/microorganisms10040735"
+      "doi": "10.3390/microorganisms10040735",
+      "possible_stages": [],
+      "reason": "no-eligible-observation — Growth inhibition and regrowth in named cocultures supply no direct observation of floc or filament structure.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1265",
@@ -135949,7 +139814,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 possible",
+          "reason": "Pink berries are identifiable aggregates. Verify whether the publication contains direct observations of their organization beyond DNA methylation and genome assembly.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 provisional",
+          "reason": "Marsh pink berries supplied metagenomic material. Check which physical aggregates were sampled and whether an aggregate-scale observation accompanied the genome reconstructions.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1038/s41396-022-01242-7"
@@ -135964,12 +139848,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35459792"
         ]
       },
-      "doi": "10.1038/s41396-022-01242-7"
+      "doi": "10.1038/s41396-022-01242-7",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Pink berries are identifiable aggregates. Verify whether the publication contains direct observations of their organization beyond DNA methylation and genome assembly.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1266",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -136045,7 +139941,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Perspective on engineering gaps summarizes earlier granular sludge studies.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "not-primary. Review of engineering knowledge and scale-up gaps.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127201"
@@ -136057,7 +139972,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35460841"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127201"
+      "doi": "10.1016/j.biortech.2022.127201",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Perspective on engineering gaps summarizes earlier granular sludge studies.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1267",
@@ -136139,7 +140064,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Granule size and structural stability were assessed under microplastic exposure. Preserve the reported weak size response alongside stability findings.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Microplastic-exposed and control granules were compared for settling, particle size and stability.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127202"
@@ -136151,12 +140095,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35460843"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127202"
+      "doi": "10.1016/j.biortech.2022.127202",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Granule size and structural stability were assessed under microplastic exposure. Preserve the reported weak size response alongside stability findings.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1268",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -136233,7 +140189,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Review of granular consortia for hydrogen production.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "not-primary. Review of granular systems for biohydrogen production.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127203"
@@ -136245,12 +140220,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35462016"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127203"
+      "doi": "10.1016/j.biortech.2022.127203",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Review of granular consortia for hydrogen production.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1269",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -136300,7 +140285,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Review and conceptual framework for diazotrophy on planktonic aggregates.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "not-primary. Review and conceptual framework for diazotrophy in planktonic aggregates.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3389/fmicb.2022.875050"
@@ -136315,7 +140319,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35464923"
         ]
       },
-      "doi": "10.3389/fmicb.2022.875050"
+      "doi": "10.3389/fmicb.2022.875050",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Review and conceptual framework for diazotrophy on planktonic aggregates.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1270",
@@ -136397,7 +140411,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "A light-exposed granular sludge population changes in sphericity and diameter during operation. Characterize these independently of effluent chemistry.",
+          "record": "research/screening/TA-025-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Illuminated reactor granules changed in sphericity and diameter during the study.",
+          "record": "research/screening/TA-025-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127226"
@@ -136409,12 +140442,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35477103"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127226"
+      "doi": "10.1016/j.biortech.2022.127226",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; A light-exposed granular sludge population changes in sphericity and diameter during operation. Characterize these independently of effluent chemistry.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-025-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1271",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -136464,7 +140509,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "no-eligible-observation — Baltic biomass is summed by taxon and station. No physical aggregates are measured.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Aggregation of biomass values is statistical grouping by taxon.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.dib.2022.108158"
@@ -136479,12 +140543,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35496486"
         ]
       },
-      "doi": "10.1016/j.dib.2022.108158"
+      "doi": "10.1016/j.dib.2022.108158",
+      "possible_stages": [],
+      "reason": "no-eligible-observation — Baltic biomass is summed by taxon and station. No physical aggregates are measured.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1272",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -136531,7 +140605,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Review of Brazilian biocrust literature and extrapolation to other worlds.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Non-primary. Synthesis of Brazilian biological soil crust research.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1093/jxb/erac162"
@@ -136543,12 +140636,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35522077"
         ]
       },
-      "doi": "10.1093/jxb/erac162"
+      "doi": "10.1093/jxb/erac162",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Review of Brazilian biocrust literature and extrapolation to other worlds.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1273",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -136598,7 +140701,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Review synthesizing biocrust definitions.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Non-primary. Review proposing a definition of biocrusts.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1111/brv.12862"
@@ -136613,12 +140735,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35584903"
         ]
       },
-      "doi": "10.1111/brv.12862"
+      "doi": "10.1111/brv.12862",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Review synthesizing biocrust definitions.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1274",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -136665,7 +140797,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Mouse gut microbiome and immune pathology after respiratory exposure.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Granulomas are mammalian inflammatory lesions.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.taap.2022.116066"
@@ -136677,7 +140828,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35595072"
         ]
       },
-      "doi": "10.1016/j.taap.2022.116066"
+      "doi": "10.1016/j.taap.2022.116066",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Mouse gut microbiome and immune pathology after respiratory exposure.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1275",
@@ -136729,7 +140890,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 and v0.3.2",
+          "reason": "Physical strength and settling of algal and bacterial granules are compared over organic loading stages.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Loading-rate comparisons measure settleability and strength of phototrophic and bacterial sludge granules. Queue bacterial-only comparisons for v0.3.2.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127343"
@@ -136741,12 +140921,25 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35605775"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127343"
+      "doi": "10.1016/j.biortech.2022.127343",
+      "possible_stages": [
+        "v0.3",
+        "v0.3.2"
+      ],
+      "reason": "Full text required; Physical strength and settling of algal and bacterial granules are compared over organic loading stages.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1276",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -136796,7 +140989,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Granular activated carbon is filter material in a water treatment cost model.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "The granulated carbon is a drinking-water filter medium.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1029/2021wr031257"
@@ -136811,7 +141023,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35619732"
         ]
       },
-      "doi": "10.1029/2021wr031257"
+      "doi": "10.1029/2021wr031257",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Granular activated carbon is filter material in a water treatment cost model.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1277",
@@ -136866,7 +141088,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.1 possible",
+          "reason": "Check if kelp blade metagenomes were linked to directly observed surface biofilm organization.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 provisional",
+          "reason": "Host-associated kelp microbes supplied inferred functions from genomic data. Check for direct measurements on an attached biofilm and queue for v0.3.1 if present.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1128/msystems.01422-21"
@@ -136881,7 +141122,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35642511"
         ]
       },
-      "doi": "10.1128/msystems.01422-21"
+      "doi": "10.1128/msystems.01422-21",
+      "possible_stages": [
+        "v0.3",
+        "v0.3.1"
+      ],
+      "reason": "Full text required; Check if kelp blade metagenomes were linked to directly observed surface biofilm organization.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1278",
@@ -136936,7 +141190,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Microscopy distinguishes green cell aggregates from solitary and small-cluster forms after UV exposure.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Algal aggregation accompanies UV exposure in the strain comparison. Check which protection outcomes were measured on aggregates.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3390/plants11111431"
@@ -136951,12 +141224,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35684204"
         ]
       },
-      "doi": "10.3390/plants11111431"
+      "doi": "10.3390/plants11111431",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Microscopy distinguishes green cell aggregates from solitary and small-cluster forms after UV exposure.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1279",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -137003,7 +141288,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Purified phycocyanin subunit aggregation is molecular.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Purified phycocyanin subunits form molecular complexes.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/s0021-9258(18)45573-1"
@@ -137015,12 +141319,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "3571260"
         ]
       },
-      "doi": "10.1016/s0021-9258(18)45573-1"
+      "doi": "10.1016/s0021-9258(18)45573-1",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Purified phycocyanin subunit aggregation is molecular.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1280",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -137067,7 +141381,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Review of composite water quality indices.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Non-primary. Review of indices summarising water quality.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.envpol.2022.119611"
@@ -137079,12 +141412,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35716892"
         ]
       },
-      "doi": "10.1016/j.envpol.2022.119611"
+      "doi": "10.1016/j.envpol.2022.119611",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Review of composite water quality indices.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1281",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -137134,7 +141477,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "no-eligible-observation — Metabolic exchange between cultured partners gives no observation of a physically organized group.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Culture omics identify cross-feeding without a spatially identified multicellular body.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1186/s13068-022-02163-5"
@@ -137149,7 +141511,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35733176"
         ]
       },
-      "doi": "10.1186/s13068-022-02163-5"
+      "doi": "10.1186/s13068-022-02163-5",
+      "possible_stages": [],
+      "reason": "no-eligible-observation — Metabolic exchange between cultured partners gives no observation of a physically organized group.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1282",
@@ -137237,7 +141609,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "no-eligible-observation — Chamber fluxes are per ice area and hole habitat. No measurement resolves intact granular material.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 provisional",
+          "reason": "Gas emissions were measured over cryoconite holes and other ice surfaces. Check whether a measurement isolates a phototrophic particle fraction.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3389/fmicb.2022.886293"
@@ -137252,7 +141643,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35747370"
         ]
       },
-      "doi": "10.3389/fmicb.2022.886293"
+      "doi": "10.3389/fmicb.2022.886293",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "The chamber measurements cover whole habitats. Check the paper for any separately sampled cryoconite particles.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": false
+      }
     },
     {
       "id": "CAN-1283",
@@ -137334,7 +141737,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 possible",
+          "reason": "Glacier genomic catalogue includes cryoconite. Check for observations tying samples to discrete phototrophic granules.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 provisional",
+          "reason": "The genome catalogue combines ice, snow and cryoconite samples. Examine whether a granule fraction has directly attributable observations.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1038/s41587-022-01367-2"
@@ -137346,12 +141768,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35760913"
         ]
       },
-      "doi": "10.1038/s41587-022-01367-2"
+      "doi": "10.1038/s41587-022-01367-2",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Glacier genomic catalogue includes cryoconite. Check for observations tying samples to discrete phototrophic granules.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1284",
-      "stage": "v0.3",
-      "status": "pending",
+      "stage": "v0.3.2",
+      "status": "deferred",
       "discovery": [
         {
           "method": "database search",
@@ -137401,7 +141835,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.2",
+          "reason": "Heterotrophic bacterial clusters have a differentiated shell and core and produce new clusters. Algal polymer is food.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.2",
+          "reason": "Growth, resource partitioning and propagation occur in multicellular bacterial clusters on alginate.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.cub.2022.06.011"
@@ -137416,12 +141869,31 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35777363"
         ]
       },
-      "doi": "10.1016/j.cub.2022.06.011"
+      "doi": "10.1016/j.cub.2022.06.011",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2190",
+          "relation": "probable preprint/article relationship pending explicit version crosswalk",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ],
+      "possible_stages": [
+        "v0.3.2"
+      ],
+      "reason": "Later-stage full-text queue; Heterotrophic bacterial clusters have a differentiated shell and core and produce new clusters. Algal polymer is food.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1285",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -137468,7 +141940,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Toxicity is measured in isolated clam blood cells.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Clam hemocyte types and toxicity are the units.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.fsi.2022.06.039"
@@ -137480,7 +141971,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35777709"
         ]
       },
-      "doi": "10.1016/j.fsi.2022.06.039"
+      "doi": "10.1016/j.fsi.2022.06.039",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Toxicity is measured in isolated clam blood cells.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1286",
@@ -137535,7 +142036,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "no-eligible-observation — Mathematical aggregation and transport model reports simulated colony dynamics. No original empirical observations are described.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 provisional",
+          "reason": "A colony model predicts aggregation. Check whether the paper adds original aggregate measurements for validation.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1002/ece3.9042"
@@ -137550,12 +142070,31 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35795358"
         ]
       },
-      "doi": "10.1002/ece3.9042"
+      "doi": "10.1002/ece3.9042",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2192",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ],
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "The abstract describes a theoretical model. Verify the origin of the colony observations used for comparison.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": false
+      }
     },
     {
       "id": "CAN-1287",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -137605,7 +142144,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Vacuoles and storage granules measured within exposed cyanobacterial cells.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "The observed storage granules are intracellular.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3389/fmicb.2022.930357"
@@ -137620,7 +142178,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35814666"
         ]
       },
-      "doi": "10.3389/fmicb.2022.930357"
+      "doi": "10.3389/fmicb.2022.930357",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Vacuoles and storage granules measured within exposed cyanobacterial cells.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1288",
@@ -137803,7 +142371,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "duplicate_of": "CAN-067",
       "identity_record": "research/screening/FT-004-adjudication.md",
       "screening_status": "duplicate",
-      "assessment_history": [],
+      "assessment_history": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 and v0.3.2",
+          "reason": "Granular structure and intragranular oxygen transport are compared in algal and bacterial granules under ammonia exposure.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Granular integrity and intragranular oxygen transport were compared under high ammonia.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "reason": "AGR and MED records identify the same publication, DOI 10.1016/j.heliyon.2022.e09844.",
       "decision_stage": "identity adjudication",
       "adjudication": {
@@ -137816,7 +142403,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1289",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -137863,7 +142450,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Carbon-dot nanoparticles aggregate inside algal cells and Daphnia.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "The particles taken up by animals and algal cells are carbon dots.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.scitotenv.2022.157201"
@@ -137875,7 +142481,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35817103"
         ]
       },
-      "doi": "10.1016/j.scitotenv.2022.157201"
+      "doi": "10.1016/j.scitotenv.2022.157201",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Carbon-dot nanoparticles aggregate inside algal cells and Daphnia.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1290",
@@ -137957,7 +142573,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 possible",
+          "reason": "EPS production in lake cyanobacterial aggregates is implicated in organic matter exchange. Check how the aggregates were sampled.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "The nutrient-limitation comparison identifies changes in polymer production in cyanobacterial aggregates. Check isolation from other suspended matter.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.scitotenv.2022.157257"
@@ -137969,7 +142604,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35817111"
         ]
       },
-      "doi": "10.1016/j.scitotenv.2022.157257"
+      "doi": "10.1016/j.scitotenv.2022.157257",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; EPS production in lake cyanobacterial aggregates is implicated in organic matter exchange. Check how the aggregates were sampled.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": false
+      }
     },
     {
       "id": "CAN-1291",
@@ -138021,7 +142668,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Colonial and unicellular forms of a single Microcystis strain provide distinct physical sampling groups for expression analysis.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Colonial Microcystis supplies buoyant particles for measurements of the associated microbial assemblage.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1111/1462-2920.16133"
@@ -138033,12 +142699,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35837847"
         ]
       },
-      "doi": "10.1111/1462-2920.16133"
+      "doi": "10.1111/1462-2920.16133",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Colonial and unicellular forms of a single Microcystis strain provide distinct physical sampling groups for expression analysis.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1292",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -138085,7 +142763,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Review of nucleariid diversity and life cycles.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Non-primary. Review of nucleariid diversity and life histories.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.protis.2022.125895"
@@ -138097,12 +142794,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35841659"
         ]
       },
-      "doi": "10.1016/j.protis.2022.125895"
+      "doi": "10.1016/j.protis.2022.125895",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Review of nucleariid diversity and life cycles.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1293",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -138152,7 +142859,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Cyanophycin is an intracellular polymer recovered from sludge.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "The manufactured product is cyanophycin polypeptide extracted from sludge.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1128/aem.00742-22"
@@ -138167,7 +142893,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35862662"
         ]
       },
-      "doi": "10.1128/aem.00742-22"
+      "doi": "10.1128/aem.00742-22",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Cyanophycin is an intracellular polymer recovered from sludge.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1294",
@@ -138222,7 +142958,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 possible",
+          "reason": "Check whether bloom metagenomes represent picked or physically fractionated Microcystis colonies.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 provisional",
+          "reason": "The metabolic inference concerns taxa associated with colonial Microcystis. Check whether actual colonies were isolated and compared.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1128/aem.01803-21"
@@ -138237,12 +142992,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35862730"
         ]
       },
-      "doi": "10.1128/aem.01803-21"
+      "doi": "10.1128/aem.01803-21",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Check whether bloom metagenomes represent picked or physically fractionated Microcystis colonies.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1295",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -138292,7 +143059,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "no-eligible-observation — Lipid and biomass assays concern a strain named granulata.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Granulata is a species epithet. Biomass and lipid yields describe cultures.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3390/md20070424"
@@ -138307,12 +143093,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35877717"
         ]
       },
-      "doi": "10.3390/md20070424"
+      "doi": "10.3390/md20070424",
+      "possible_stages": [],
+      "reason": "no-eligible-observation — Lipid and biomass assays concern a strain named granulata.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1296",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -138362,7 +143158,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "no-eligible-observation — Genome divergence and isolate physiology are measured. Fresh organic aggregates are suggested habitats.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Organic aggregates are proposed habitats for a bacterioplankton genome without observed association.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1128/mbio.00571-22"
@@ -138377,12 +143192,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35880883"
         ]
       },
-      "doi": "10.1128/mbio.00571-22"
+      "doi": "10.1128/mbio.00571-22",
+      "possible_stages": [],
+      "reason": "no-eligible-observation — Genome divergence and isolate physiology are measured. Fresh organic aggregates are suggested habitats.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1297",
-      "stage": "v0.3",
-      "status": "pending",
+      "stage": "v0.3.1",
+      "status": "deferred",
       "discovery": [
         {
           "method": "database search",
@@ -138432,7 +143257,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "no-eligible-observation — Proteomics follows respiratory transition. The aggregation described involves pigment inside cells.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.1",
+          "reason": "A filamentous bacterial culture was followed during a shift to phototrophy. Establish the sampling unit for the protein time course.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3390/microorganisms10071288"
@@ -138447,12 +143291,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35889008"
         ]
       },
-      "doi": "10.3390/microorganisms10071288"
+      "doi": "10.3390/microorganisms10071288",
+      "possible_stages": [
+        "v0.3.1"
+      ],
+      "reason": "The proteomic series concerns a filamentous culture and pigment assembly inside its cells. Check the sampling unit in the later-stage review.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": false
+      }
     },
     {
       "id": "CAN-1298",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -138535,7 +143391,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Grape ripening and volatile chemistry.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "The experiment measures grape volatiles during fruit ripening.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3390/plants11151935"
@@ -138550,12 +143425,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35893640"
         ]
       },
-      "doi": "10.3390/plants11151935"
+      "doi": "10.3390/plants11151935",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Grape ripening and volatile chemistry.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1299",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -138602,7 +143487,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Gold nanoparticle aggregation in a biosensor for toxins.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Non-primary. Review of microbial toxin detection using nanoparticle colour changes.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1007/s00216-022-04227-9"
@@ -138614,7 +143518,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35902394"
         ]
       },
-      "doi": "10.1007/s00216-022-04227-9"
+      "doi": "10.1007/s00216-022-04227-9",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Gold nanoparticle aggregation in a biosensor for toxins.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1300",
@@ -138666,7 +143580,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Outdoor photogranule size changes through a 30-day observation, with filamentous microalgae on granules.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Carbon addition was associated with size changes of phototrophic granules during outdoor operation.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.scitotenv.2022.157657"
@@ -138678,12 +143611,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35907521"
         ]
       },
-      "doi": "10.1016/j.scitotenv.2022.157657"
+      "doi": "10.1016/j.scitotenv.2022.157657",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Outdoor photogranule size changes through a 30-day observation, with filamentous microalgae on granules.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1301",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -138733,7 +143678,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "no-eligible-observation — Coculture validation and seedling growth do not resolve a physical microbial body.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Plant seedling growth is the outcome after microbial inoculation. A spatially associated microbial structure is unspecified.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1038/s41598-022-17547-8"
@@ -138748,12 +143712,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35909166"
         ]
       },
-      "doi": "10.1038/s41598-022-17547-8"
+      "doi": "10.1038/s41598-022-17547-8",
+      "possible_stages": [],
+      "reason": "no-eligible-observation — Coculture validation and seedling growth do not resolve a physical microbial body.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1302",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -138800,7 +143774,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Review of nanoparticle fabrication and food preservation.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Non-primary. Review of food preservation with microbially fabricated nanoparticles.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.ijfoodmicro.2022.109833"
@@ -138812,12 +143805,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35914405"
         ]
       },
-      "doi": "10.1016/j.ijfoodmicro.2022.109833"
+      "doi": "10.1016/j.ijfoodmicro.2022.109833",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Review of nanoparticle fabrication and food preservation.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1303",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -138867,7 +143870,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "no-eligible-observation — Ancestral recruitment of granulation genes is inferred phylogenetically.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Phylogenomic inference of ancient gene recruitment supplies no directly observed granule history.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1093/molbev/msac170"
@@ -138882,7 +143904,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35920138"
         ]
       },
-      "doi": "10.1093/molbev/msac170"
+      "doi": "10.1093/molbev/msac170",
+      "possible_stages": [],
+      "reason": "no-eligible-observation — Ancestral recruitment of granulation genes is inferred phylogenetically.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1304",
@@ -138989,7 +144021,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Nanoparticles on photogranule surfaces are implicated in shading. Check surface localization and the units of photophysiology.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Zinc oxide exposure affects established phototrophic sludge granules. Check structural and metabolic assay units.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127713"
@@ -139001,12 +144052,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35926556"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127713"
+      "doi": "10.1016/j.biortech.2022.127713",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Nanoparticles on photogranule surfaces are implicated in shading. Check surface localization and the units of photophysiology.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1305",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -139053,7 +144116,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Nanoparticle aggregates occur within food vacuoles of grazing protozoa.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "The reported aggregates in protozoan vacuoles are nanoparticles.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.envpol.2022.119900"
@@ -139065,7 +144147,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35940484"
         ]
       },
-      "doi": "10.1016/j.envpol.2022.119900"
+      "doi": "10.1016/j.envpol.2022.119900",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Nanoparticle aggregates occur within food vacuoles of grazing protozoa.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1306",
@@ -139117,7 +144209,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Cation treatments alter aggregation in a microalgal–bacterial system. Check the physical particle measurements.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "The cation comparison measures aggregation of mixed microalgal–bacterial biomass.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127755"
@@ -139129,12 +144240,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35944866"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127755"
+      "doi": "10.1016/j.biortech.2022.127755",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Cation treatments alter aggregation in a microalgal–bacterial system. Check the physical particle measurements.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1307",
-      "stage": "v0.3",
-      "status": "pending",
+      "stage": "v0.3.2",
+      "status": "deferred",
       "discovery": [
         {
           "method": "database search",
@@ -139181,7 +144304,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.2",
+          "reason": "A bacterial granular system generates hydrogen. The algal component is a biomass hydrolysate.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.2",
+          "reason": "Hydrogen production was measured in a bacterial granular system. Algal hydrolysate supplied substrate.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.jbiotec.2022.08.008"
@@ -139193,12 +144335,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35970360"
         ]
       },
-      "doi": "10.1016/j.jbiotec.2022.08.008"
+      "doi": "10.1016/j.jbiotec.2022.08.008",
+      "possible_stages": [
+        "v0.3.2"
+      ],
+      "reason": "Later-stage full-text queue; A bacterial granular system generates hydrogen. The algal component is a biomass hydrolysate.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1308",
-      "stage": "v0.3",
-      "status": "pending",
+      "stage": "v0.3.1",
+      "status": "deferred",
       "discovery": [
         {
           "method": "database search",
@@ -139245,7 +144399,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.1",
+          "reason": "UV exposure alters aggregation and composition of subaerial biofilms on heritage surfaces.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.1",
+          "reason": "UV exposure changes the composition and aggregation of subaerial attached biofilms.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.envres.2022.114061"
@@ -139257,7 +144430,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35985488"
         ]
       },
-      "doi": "10.1016/j.envres.2022.114061"
+      "doi": "10.1016/j.envres.2022.114061",
+      "possible_stages": [
+        "v0.3.1"
+      ],
+      "reason": "Later-stage full-text queue; UV exposure alters aggregation and composition of subaerial biofilms on heritage surfaces.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1309",
@@ -139309,7 +144494,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Microcystis colonies form after calcium exposure. Aggregation and daughter-cell division are distinguished over time.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Calcium treatment changes the contribution of cell adhesion and division to Microcystis colony formation.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.envpol.2022.119997"
@@ -139321,12 +144525,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35995295"
         ]
       },
-      "doi": "10.1016/j.envpol.2022.119997"
+      "doi": "10.1016/j.envpol.2022.119997",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Microcystis colonies form after calcium exposure. Aggregation and daughter-cell division are distinguished over time.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1310",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -139409,7 +144625,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Protein aggregation and chaperone activity are measured in vitro.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "A citrate synthase aggregation assay characterises a bacterial protein.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3390/microorganisms10081654"
@@ -139424,7 +144659,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36014072"
         ]
       },
-      "doi": "10.3390/microorganisms10081654"
+      "doi": "10.3390/microorganisms10081654",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Protein aggregation and chaperone activity are measured in vitro.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1311",
@@ -139476,7 +144721,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 and v0.3.2 possible",
+          "reason": "Bioaugmentation of aerobic granules with microalgae is reported. Check colonization and compare the nonphototrophic granular system separately.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "The reactor study added algae to aerobic granules and compared oxygen-related performance with an anammox system.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.chemosphere.2022.136184"
@@ -139488,12 +144752,25 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36030947"
         ]
       },
-      "doi": "10.1016/j.chemosphere.2022.136184"
+      "doi": "10.1016/j.chemosphere.2022.136184",
+      "possible_stages": [
+        "v0.3",
+        "v0.3.2"
+      ],
+      "reason": "Full text required; Bioaugmentation of aerobic granules with microalgae is reported. Check colonization and compare the nonphototrophic granular system separately.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1312",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -139543,7 +144820,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Saliva taxa in clinical cohorts include Aggregatibacter.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Aggregatibacter is a genus in a saliva community survey.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3389/fcimb.2022.989188"
@@ -139558,12 +144854,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36034695"
         ]
       },
-      "doi": "10.3389/fcimb.2022.989188"
+      "doi": "10.3389/fcimb.2022.989188",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Saliva taxa in clinical cohorts include Aggregatibacter.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1313",
-      "stage": "v0.3",
-      "status": "pending",
+      "stage": "v0.3.1",
+      "status": "deferred",
       "discovery": [
         {
           "method": "database search",
@@ -139610,7 +144916,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.2; v0.3.1 possible",
+          "reason": "A bacterial strain forms microscopic aggregates. Microcystis growth responds to aggregated substances. Check whether biofilms are also directly measured.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "defer",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.2",
+          "reason": "The bacterial aggregation phenotype is linked to a cyanobacterial growth response. Check whether algal cells enter the aggregates.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.scitotenv.2022.158354"
@@ -139622,7 +144947,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36041622"
         ]
       },
-      "doi": "10.1016/j.scitotenv.2022.158354"
+      "doi": "10.1016/j.scitotenv.2022.158354",
+      "possible_stages": [
+        "v0.3.1",
+        "v0.3.2"
+      ],
+      "reason": "Later-stage full-text queue; A bacterial strain forms microscopic aggregates. Microcystis growth responds to aggregated substances. Check whether biofilms are also directly measured.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1314",
@@ -139674,7 +145012,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3.1 possible",
+          "reason": "Check whether the cyanobacterial taxonomic description resolves filament or colony architecture beyond constituent cell sizes.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "unclear",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 provisional",
+          "reason": "The description emphasises cell and heterocyst morphology. Check whether measured trichome or colony architecture qualifies for a later stage.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1111/jpy.13283"
@@ -139686,12 +145043,25 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36054495"
         ]
       },
-      "doi": "10.1111/jpy.13283"
+      "doi": "10.1111/jpy.13283",
+      "possible_stages": [
+        "v0.3",
+        "v0.3.1"
+      ],
+      "reason": "Full text required; Check whether the cyanobacterial taxonomic description resolves filament or colony architecture beyond constituent cell sizes.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1315",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -139738,7 +145108,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "ineligible-publication-type — Review of polymer recovery from different sludge structures.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Non-primary. Review of recovering polymers from granular and flocculent sludge.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2022.127854"
@@ -139750,7 +145139,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36067889"
         ]
       },
-      "doi": "10.1016/j.biortech.2022.127854"
+      "doi": "10.1016/j.biortech.2022.127854",
+      "possible_stages": [],
+      "reason": "ineligible-publication-type — Review of polymer recovery from different sludge structures.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1316",
@@ -139802,7 +145201,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 and v0.3.1 possible",
+          "reason": "Cold-grown Nostoc cells aggregate with EPS and filaments shorten. Check whether compact groups arise from larger filaments.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Nostoc cells aggregate with extracellular polymers. Segmentation into short filaments also warrants a filament-parent classification.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1007/s10265-022-01411-x"
@@ -139814,12 +145232,25 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36107269"
         ]
       },
-      "doi": "10.1007/s10265-022-01411-x"
+      "doi": "10.1007/s10265-022-01411-x",
+      "possible_stages": [
+        "v0.3",
+        "v0.3.1"
+      ],
+      "reason": "Full text required; Cold-grown Nostoc cells aggregate with EPS and filaments shorten. Check whether compact groups arise from larger filaments.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1317",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -139866,7 +145297,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "system-out-of-scope — Spectral shifts of pigments within chlorosomes.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "The measured photochemistry concerns pigments in chlorosomes.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1007/s11120-022-00942-7"
@@ -139878,12 +145328,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36115930"
         ]
       },
-      "doi": "10.1007/s11120-022-00942-7"
+      "doi": "10.1007/s11120-022-00942-7",
+      "possible_stages": [],
+      "reason": "system-out-of-scope — Spectral shifts of pigments within chlorosomes.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1318",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "excluded",
       "discovery": [
         {
           "method": "database search",
@@ -139930,7 +145390,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "no-eligible-observation — Biotransformation is measured in an enrichment. Marine snow is a proposed natural transport route.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "exclude",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "—",
+          "reason": "Omics of an anaerobic enrichment describe community responses without an identifiable physical aggregate.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.envres.2022.114410"
@@ -139942,7 +145421,17 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36154856"
         ]
       },
-      "doi": "10.1016/j.envres.2022.114410"
+      "doi": "10.1016/j.envres.2022.114410",
+      "possible_stages": [],
+      "reason": "no-eligible-observation — Biotransformation is measured in an enrichment. Marine snow is a proposed natural transport route.",
+      "decision_stage": "title/abstract",
+      "screening_status": "excluded",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1319",
@@ -140030,7 +145519,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3 and v0.3.1 possible",
+          "reason": "Aphanizomenon aggregation ratios change with temperature and EPS removal. Check the body composed of constituent filaments.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Cell aggregation was measured in Aphanizomenon under temperature and extracellular polymer comparisons.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.3389/fmicb.2022.971433"
@@ -140045,7 +145553,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36160236"
         ]
       },
-      "doi": "10.3389/fmicb.2022.971433"
+      "doi": "10.3389/fmicb.2022.971433",
+      "possible_stages": [
+        "v0.3",
+        "v0.3.1"
+      ],
+      "reason": "Full text required; Aphanizomenon aggregation ratios change with temperature and EPS removal. Check the body composed of constituent filaments.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1320",
@@ -140100,7 +145621,26 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Particle samples reveal cells embedded in large organic aggregates and multicellular clusters linked by extracellular matrix.",
+          "record": "research/screening/TA-026-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "advance",
+          "date": "2026-12-02",
+          "stage": "title/abstract",
+          "provisional_stage": "v0.3",
+          "reason": "Picocyanobacterial cells occur within sinking particles and matrix-linked clusters. Keep export flux measurements separate from microscopic evidence.",
+          "record": "research/screening/TA-026-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1038/s41396-022-01319-3"
@@ -140115,7 +145655,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36163270"
         ]
       },
-      "doi": "10.1038/s41396-022-01319-3"
+      "doi": "10.1038/s41396-022-01319-3",
+      "possible_stages": [
+        "v0.3"
+      ],
+      "reason": "Full text required; Particle samples reveal cells embedded in large organic aggregates and multicellular clusters linked by extracellular matrix.",
+      "decision_stage": "title/abstract",
+      "screening_status": "full_text_needed",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/screening/TA-026-adjudication.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1321",
@@ -140405,7 +145957,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1325",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -140455,7 +146007,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1111/1365-2435.14101"
@@ -140470,7 +146035,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36247100"
         ]
       },
-      "doi": "10.1111/1365-2435.14101"
+      "doi": "10.1111/1365-2435.14101",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-068",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Mueller B and date the report to 2022. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1326",
@@ -142350,7 +147931,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36557590"
         ]
       },
-      "doi": "10.3390/microorganisms10122337"
+      "doi": "10.3390/microorganisms10122337",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2207",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1349",
@@ -144791,7 +150379,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36864092"
         ]
       },
-      "doi": "10.1038/s41522-023-00376-6"
+      "doi": "10.1038/s41522-023-00376-6",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2204",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1379",
@@ -144931,7 +150526,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36876060"
         ]
       },
-      "doi": "10.3389/fmicb.2023.1039292"
+      "doi": "10.3389/fmicb.2023.1039292",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2202",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1381",
@@ -146531,7 +152133,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "37015942"
         ]
       },
-      "doi": "10.1038/s41522-023-00381-9"
+      "doi": "10.1038/s41522-023-00381-9",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2212",
+          "relation": "probable preprint/article relationship pending explicit version crosswalk",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1397",
@@ -149435,7 +155044,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1430",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -149512,7 +155121,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.foodres.2023.113004"
@@ -149524,7 +155146,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "37316073"
         ]
       },
-      "doi": "10.1016/j.foodres.2023.113004"
+      "doi": "10.1016/j.foodres.2023.113004",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-074",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Turchetti B and date the report to 2023. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1431",
@@ -150709,7 +156347,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "37404190"
         ]
       },
-      "doi": "10.1128/aem.00177-23"
+      "doi": "10.1128/aem.00177-23",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2219",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1444",
@@ -151299,7 +156944,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "37501457"
         ]
       },
-      "doi": "10.3934/mbe.2023561"
+      "doi": "10.3934/mbe.2023561",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2198",
+          "relation": "probable preprint/article relationship pending explicit version crosswalk",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1451",
@@ -153217,7 +158869,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "37723200"
         ]
       },
-      "doi": "10.1038/s42003-023-05318-8"
+      "doi": "10.1038/s42003-023-05318-8",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2196",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1473",
@@ -153603,7 +159262,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "37819096"
         ]
       },
-      "doi": "10.1128/spectrum.02217-23"
+      "doi": "10.1128/spectrum.02217-23",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2220",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1478",
@@ -156267,7 +161933,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1505",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -156317,7 +161983,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.heliyon.2023.e23239"
@@ -156332,7 +162011,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "38163167"
         ]
       },
-      "doi": "10.1016/j.heliyon.2023.e23239"
+      "doi": "10.1016/j.heliyon.2023.e23239",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-083",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Barnes J and date the report to 2024. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1506",
@@ -158022,7 +163717,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "38476006"
         ]
       },
-      "doi": "10.1111/gbi.12593"
+      "doi": "10.1111/gbi.12593",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2237",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1527",
@@ -158416,7 +164118,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "38561371"
         ]
       },
-      "doi": "10.1038/s41522-024-00510-y"
+      "doi": "10.1038/s41522-024-00510-y",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2233",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1532",
@@ -158620,7 +164329,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "38609451"
         ]
       },
-      "doi": "10.1038/s42003-024-06098-5"
+      "doi": "10.1038/s42003-024-06098-5",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2229",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1535",
@@ -158852,7 +164568,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1538",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -158958,7 +164674,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.envres.2024.118963"
@@ -158970,7 +164699,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "38640991"
         ]
       },
-      "doi": "10.1016/j.envres.2024.118963"
+      "doi": "10.1016/j.envres.2024.118963",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-080",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Hassan S and date the report to 2024. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1539",
@@ -163708,7 +169453,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "39082797"
         ]
       },
-      "doi": "10.1128/msystems.00583-24"
+      "doi": "10.1128/msystems.00583-24",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2236",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1589",
@@ -166857,7 +172609,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1625",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -166904,7 +172656,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1007/s11274-024-04191-9"
@@ -166916,7 +172681,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "39532755"
         ]
       },
-      "doi": "10.1007/s11274-024-04191-9"
+      "doi": "10.1007/s11274-024-04191-9",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-087",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Lorenzi AS and date the report to 2024. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1626",
@@ -167083,7 +172864,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "39562434"
         ]
       },
-      "doi": "10.1007/s11356-024-35581-z"
+      "doi": "10.1007/s11356-024-35581-z",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2255",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1628",
@@ -167556,7 +173344,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1634",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -167603,7 +173391,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.fm.2024.104683"
@@ -167615,7 +173416,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "39667855"
         ]
       },
-      "doi": "10.1016/j.fm.2024.104683"
+      "doi": "10.1016/j.fm.2024.104683",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-088",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Li Z and date the report to 2024 and 2025. The lead author and publication coordinates agree with the DOI deposit.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1635",
@@ -169098,7 +174915,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1651",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -169175,7 +174992,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.jhazmat.2025.137120"
@@ -169187,7 +175017,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "39764963"
         ]
       },
-      "doi": "10.1016/j.jhazmat.2025.137120"
+      "doi": "10.1016/j.jhazmat.2025.137120",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-113",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Dong Z and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1652",
@@ -169531,7 +175377,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "39839888"
         ]
       },
-      "doi": "10.1093/ismeco/ycae170"
+      "doi": "10.1093/ismeco/ycae170",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2253",
+          "relation": "probable preprint/article relationship pending explicit version crosswalk",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1657",
@@ -171071,7 +176924,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1677",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -171118,7 +176971,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.watres.2025.123394"
@@ -171130,7 +176996,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40037098"
         ]
       },
-      "doi": "10.1016/j.watres.2025.123394"
+      "doi": "10.1016/j.watres.2025.123394",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-093",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Zhu R and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1678",
@@ -171407,7 +177289,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1680",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -171454,7 +177336,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1007/s11274-025-04303-z"
@@ -171466,7 +177361,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40050458"
         ]
       },
-      "doi": "10.1007/s11274-025-04303-z"
+      "doi": "10.1007/s11274-025-04303-z",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-091",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name da Silva Santos TN and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1681",
@@ -171629,7 +177540,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40077904"
         ]
       },
-      "doi": "10.1111/1758-2229.70077"
+      "doi": "10.1111/1758-2229.70077",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2250",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1683",
@@ -172685,7 +178603,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1691",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -172732,7 +178650,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.watres.2025.123216"
@@ -172744,7 +178675,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40168914"
         ]
       },
-      "doi": "10.1016/j.watres.2025.123216"
+      "doi": "10.1016/j.watres.2025.123216",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-114",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Rossi S and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1692",
@@ -174231,7 +180178,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1708",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -174394,7 +180341,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biotechadv.2025.108610"
@@ -174406,7 +180366,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40403940"
         ]
       },
-      "doi": "10.1016/j.biotechadv.2025.108610"
+      "doi": "10.1016/j.biotechadv.2025.108610",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-111",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Lyu X and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1709",
@@ -174475,7 +180451,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1710",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -174522,7 +180498,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2025.132717"
@@ -174534,7 +180523,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40414518"
         ]
       },
-      "doi": "10.1016/j.biortech.2025.132717"
+      "doi": "10.1016/j.biortech.2025.132717",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-100",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Chen C and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1711",
@@ -174821,7 +180826,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1713",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -174898,7 +180903,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2025.132754"
@@ -174910,12 +180928,28 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40456330"
         ]
       },
-      "doi": "10.1016/j.biortech.2025.132754"
+      "doi": "10.1016/j.biortech.2025.132754",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-101",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Liu Z and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1714",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -174962,7 +180996,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.jhazmat.2025.138832"
@@ -174974,7 +181021,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40483943"
         ]
       },
-      "doi": "10.1016/j.jhazmat.2025.138832"
+      "doi": "10.1016/j.jhazmat.2025.138832",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-106",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Chen X and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1715",
@@ -175043,7 +181106,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1716",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -175090,7 +181153,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.jhazmat.2025.138848"
@@ -175102,7 +181178,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40494246"
         ]
       },
-      "doi": "10.1016/j.jhazmat.2025.138848"
+      "doi": "10.1016/j.jhazmat.2025.138848",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-107",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Yu A and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1717",
@@ -175403,7 +181495,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40541978"
         ]
       },
-      "doi": "10.1038/s41598-025-03955-z"
+      "doi": "10.1038/s41598-025-03955-z",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2088",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1721",
@@ -175926,7 +182025,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1726",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -175976,7 +182075,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1007/s11356-025-36687-8"
@@ -175991,7 +182103,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40624448"
         ]
       },
-      "doi": "10.1007/s11356-025-36687-8"
+      "doi": "10.1007/s11356-025-36687-8",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-102",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Mitropoulou G and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1727",
@@ -176061,7 +182189,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40626910"
         ]
       },
-      "doi": "10.1093/ismejo/wraf142"
+      "doi": "10.1093/ismejo/wraf142",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2238",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1728",
@@ -176432,12 +182567,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40693898"
         ]
       },
-      "doi": "10.7554/elife.100768"
+      "doi": "10.7554/elife.100768",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2240",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1733",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -176484,7 +182626,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.marenvres.2025.107377"
@@ -176496,7 +182651,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40700918"
         ]
       },
-      "doi": "10.1016/j.marenvres.2025.107377"
+      "doi": "10.1016/j.marenvres.2025.107377",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-097",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Liu J and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1734",
@@ -176787,7 +182958,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1738",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -176834,7 +183005,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.jenvman.2025.126648"
@@ -176846,7 +183030,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40716373"
         ]
       },
-      "doi": "10.1016/j.jenvman.2025.126648"
+      "doi": "10.1016/j.jenvman.2025.126648",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-104",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Liu Z and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1739",
@@ -176921,7 +183121,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1740",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -176997,7 +183197,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.jenvman.2025.126741"
@@ -177009,7 +183222,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40737872"
         ]
       },
-      "doi": "10.1016/j.jenvman.2025.126741"
+      "doi": "10.1016/j.jenvman.2025.126741",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-103",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Yu S and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1741",
@@ -177657,7 +183886,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1749",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -177704,7 +183933,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.jenvman.2025.126888"
@@ -177716,7 +183958,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40782748"
         ]
       },
-      "doi": "10.1016/j.jenvman.2025.126888"
+      "doi": "10.1016/j.jenvman.2025.126888",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-105",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Hu Y and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1750",
@@ -178046,7 +184304,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1754",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -178122,7 +184380,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.biortech.2025.133197"
@@ -178134,12 +184405,28 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40850576"
         ]
       },
-      "doi": "10.1016/j.biortech.2025.133197"
+      "doi": "10.1016/j.biortech.2025.133197",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-110",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Tong C and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1755",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -178216,7 +184503,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.jhazmat.2025.139631"
@@ -178228,7 +184528,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40858016"
         ]
       },
-      "doi": "10.1016/j.jhazmat.2025.139631"
+      "doi": "10.1016/j.jhazmat.2025.139631",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-108",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Ji F and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1756",
@@ -181575,7 +187891,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1798",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -181622,7 +187938,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1007/s11274-025-04679-y"
@@ -181634,7 +187963,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "41261206"
         ]
       },
-      "doi": "10.1007/s11274-025-04679-y"
+      "doi": "10.1007/s11274-025-04679-y",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-120",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Sharma V and date the report to 2025. Their ordered author lists agree.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1799",
@@ -182150,7 +188495,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-1805",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "database search",
@@ -182197,7 +188542,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           }
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1007/s11274-025-04696-x"
@@ -182209,7 +188567,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "41348244"
         ]
       },
-      "doi": "10.1007/s11274-025-04696-x"
+      "doi": "10.1007/s11274-025-04696-x",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-121",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both native records name Andhare P and date the report to 2025. The lead author and publication coordinates agree with the DOI deposit. The native author lists have minor rendering differences.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-1806",
@@ -182349,7 +188723,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "41382286"
         ]
       },
-      "doi": "10.1186/s40793-025-00825-z"
+      "doi": "10.1186/s40793-025-00825-z",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2258",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1808",
@@ -183655,7 +190036,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "41501153"
         ]
       },
-      "doi": "10.1038/s41598-025-33762-5"
+      "doi": "10.1038/s41598-025-33762-5",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2112",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1820",
@@ -183853,7 +190241,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "41543250"
         ]
       },
-      "doi": "10.1128/msystems.00801-25"
+      "doi": "10.1128/msystems.00801-25",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2096",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1823",
@@ -184081,7 +190476,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "41559821"
         ]
       },
-      "doi": "10.1111/1751-7915.70302"
+      "doi": "10.1111/1751-7915.70302",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2104",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1826",
@@ -191584,7 +197986,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "42401049"
         ]
       },
-      "doi": "10.1016/j.micres.2026.128607"
+      "doi": "10.1016/j.micres.2026.128607",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2125",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1914",
@@ -192678,7 +199087,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "42474201"
         ]
       },
-      "doi": "10.1128/aem.01043-26"
+      "doi": "10.1128/aem.01043-26",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2099",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1925",
@@ -193978,7 +200394,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "42612379"
         ]
       },
-      "doi": "10.1016/j.watres.2026.126645"
+      "doi": "10.1016/j.watres.2026.126645",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2124",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1944",
@@ -194118,7 +200541,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "42615625"
         ]
       },
-      "doi": "10.1128/mbio.00999-26"
+      "doi": "10.1128/mbio.00999-26",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2123",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-1946",
@@ -204643,7 +211073,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR1003691"
         ]
       },
-      "doi": "10.21203/rs.3.rs-5790690/v1"
+      "doi": "10.21203/rs.3.rs-5790690/v1",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1720",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2089",
@@ -204817,7 +211254,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR101895"
         ]
       },
-      "doi": "10.1101/839886"
+      "doi": "10.1101/839886",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1045",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2092",
@@ -205107,7 +211551,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR1028807"
         ]
       },
-      "doi": "10.1101/2025.05.29.656823"
+      "doi": "10.1101/2025.05.29.656823",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1822",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2097",
@@ -205281,7 +211732,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR1036172"
         ]
       },
-      "doi": "10.1101/2025.06.10.658773"
+      "doi": "10.1101/2025.06.10.658773",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1924",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2100",
@@ -205619,7 +212077,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR1064350"
         ]
       },
-      "doi": "10.1101/2025.08.08.669266"
+      "doi": "10.1101/2025.08.08.669266",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1825",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2105",
@@ -206132,7 +212597,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR1130608"
         ]
       },
-      "doi": "10.21203/rs.3.rs-7271395/v1"
+      "doi": "10.21203/rs.3.rs-7271395/v1",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1819",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2113",
@@ -206248,7 +212720,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR113579"
         ]
       },
-      "doi": "10.1101/2020.02.17.952218"
+      "doi": "10.1101/2020.02.17.952218",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1054",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2115",
@@ -206822,7 +213301,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR1215482"
         ]
       },
-      "doi": "10.64898/2026.04.09.717567"
+      "doi": "10.64898/2026.04.09.717567",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1945",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2124",
@@ -206880,7 +213366,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR1217609"
         ]
       },
-      "doi": "10.64898/2026.03.25.714148"
+      "doi": "10.64898/2026.03.25.714148",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1943",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2125",
@@ -206938,7 +213431,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR1217816"
         ]
       },
-      "doi": "10.64898/2026.03.27.713163"
+      "doi": "10.64898/2026.03.27.713163",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1913",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2126",
@@ -207286,7 +213786,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR123959"
         ]
       },
-      "doi": "10.21203/rs.2.21749/v2"
+      "doi": "10.21203/rs.2.21749/v2",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1157",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2132",
@@ -208743,7 +215250,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR151184"
         ]
       },
-      "doi": "10.21203/rs.2.22486/v2"
+      "doi": "10.21203/rs.2.22486/v2",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1061",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2157",
@@ -209207,7 +215721,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR203050"
         ]
       },
-      "doi": "10.21203/rs.3.rs-58148/v1"
+      "doi": "10.21203/rs.3.rs-58148/v1",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1191",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2165",
@@ -209265,7 +215786,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR224089"
         ]
       },
-      "doi": "10.21203/rs.3.rs-87439/v1"
+      "doi": "10.21203/rs.3.rs-87439/v1",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1146",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2166",
@@ -209613,7 +216141,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR25635"
         ]
       },
-      "doi": "10.1101/155622"
+      "doi": "10.1101/155622",
+      "related_candidates": [
+        {
+          "candidate": "CAN-865",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2172",
@@ -209984,7 +216519,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR29349"
         ]
       },
-      "doi": "10.1101/068130"
+      "doi": "10.1101/068130",
+      "related_candidates": [
+        {
+          "candidate": "CAN-779",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2178",
@@ -210042,7 +216584,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR296693"
         ]
       },
-      "doi": "10.1101/2021.03.10.434842"
+      "doi": "10.1101/2021.03.10.434842",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1199",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2179",
@@ -210231,7 +216780,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR302891"
         ]
       },
-      "doi": "10.1101/2021.03.24.436778"
+      "doi": "10.1101/2021.03.24.436778",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1210",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2181",
@@ -210289,7 +216845,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR311823"
         ]
       },
-      "doi": "10.1101/2021.04.14.439767"
+      "doi": "10.1101/2021.04.14.439767",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1193",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2182",
@@ -210463,7 +217026,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR340019"
         ]
       },
-      "doi": "10.21203/rs.3.rs-404397/v1"
+      "doi": "10.21203/rs.3.rs-404397/v1",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1211",
+          "relation": "probable preprint/article relationship pending explicit version crosswalk",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2185",
@@ -210587,7 +217157,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR351373"
         ]
       },
-      "doi": "10.21203/rs.3.rs-467486/v1"
+      "doi": "10.21203/rs.3.rs-467486/v1",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1192",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2187",
@@ -210645,7 +217222,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR36270"
         ]
       },
-      "doi": "10.7287/peerj.preprints.26961v1"
+      "doi": "10.7287/peerj.preprints.26961v1",
+      "related_candidates": [
+        {
+          "candidate": "CAN-927",
+          "relation": "probable preprint/article relationship pending explicit version crosswalk",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2188",
@@ -210819,7 +217403,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR414550"
         ]
       },
-      "doi": "10.1101/2021.11.01.466752"
+      "doi": "10.1101/2021.11.01.466752",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1284",
+          "relation": "probable preprint/article relationship pending explicit version crosswalk",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2191",
@@ -210935,7 +217526,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR429650"
         ]
       },
-      "doi": "10.22541/au.163894268.89576164/v1"
+      "doi": "10.22541/au.163894268.89576164/v1",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1286",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2193",
@@ -211167,7 +217765,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR469225"
         ]
       },
-      "doi": "10.1101/2022.03.15.483797"
+      "doi": "10.1101/2022.03.15.483797",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1472",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2197",
@@ -211283,7 +217888,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR489331"
         ]
       },
-      "doi": "10.22541/au.165164765.50169779/v1"
+      "doi": "10.22541/au.165164765.50169779/v1",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1450",
+          "relation": "probable preprint/article relationship pending explicit version crosswalk",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2199",
@@ -211515,7 +218127,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR513252"
         ]
       },
-      "doi": "10.1101/2022.07.01.498518"
+      "doi": "10.1101/2022.07.01.498518",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1380",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2203",
@@ -211631,7 +218250,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR518395"
         ]
       },
-      "doi": "10.1101/2022.07.13.498973"
+      "doi": "10.1101/2022.07.13.498973",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1378",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2205",
@@ -211747,7 +218373,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR54462"
         ]
       },
-      "doi": "10.1101/404988"
+      "doi": "10.1101/404988",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1041",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2207",
@@ -211805,7 +218438,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR545439"
         ]
       },
-      "doi": "10.20944/preprints202209.0219.v1"
+      "doi": "10.20944/preprints202209.0219.v1",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1348",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2208",
@@ -212095,7 +218735,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR554355"
         ]
       },
-      "doi": "10.1101/2022.10.04.510905"
+      "doi": "10.1101/2022.10.04.510905",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1396",
+          "relation": "probable preprint/article relationship pending explicit version crosswalk",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2213",
@@ -212540,7 +219187,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "36798152"
         ]
       },
-      "doi": "10.1101/2023.02.06.527410"
+      "doi": "10.1101/2023.02.06.527410",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1443",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2220",
@@ -212598,7 +219252,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR628018"
         ]
       },
-      "doi": "10.1101/2023.03.03.531066"
+      "doi": "10.1101/2023.03.03.531066",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1477",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2221",
@@ -212772,7 +219433,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR635664"
         ]
       },
-      "doi": "10.1101/2023.03.21.533724"
+      "doi": "10.1101/2023.03.21.533724",
+      "related_candidates": [
+        {
+          "candidate": "CAN-081",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2224",
@@ -213145,7 +219813,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR703817"
         ]
       },
-      "doi": "10.21203/rs.3.rs-3234880/v1"
+      "doi": "10.21203/rs.3.rs-3234880/v1",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1534",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2230",
@@ -213400,7 +220075,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR732994"
         ]
       },
-      "doi": "10.1101/2023.09.27.559704"
+      "doi": "10.1101/2023.09.27.559704",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1531",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2234",
@@ -213574,7 +220256,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR757461"
         ]
       },
-      "doi": "10.1101/2023.11.08.566273"
+      "doi": "10.1101/2023.11.08.566273",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1588",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2237",
@@ -213632,7 +220321,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR761822"
         ]
       },
-      "doi": "10.1101/2023.11.19.567733"
+      "doi": "10.1101/2023.11.19.567733",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1526",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2238",
@@ -213690,7 +220386,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR771831"
         ]
       },
-      "doi": "10.1101/2023.12.09.570939"
+      "doi": "10.1101/2023.12.09.570939",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1727",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2239",
@@ -213806,7 +220509,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR801400"
         ]
       },
-      "doi": "10.1101/2024.02.06.579126"
+      "doi": "10.1101/2024.02.06.579126",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1732",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2241",
@@ -214386,7 +221096,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR885463"
         ]
       },
-      "doi": "10.1101/2024.07.22.604553"
+      "doi": "10.1101/2024.07.22.604553",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1682",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2251",
@@ -214560,7 +221277,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR912649"
         ]
       },
-      "doi": "10.1101/2024.09.18.613610"
+      "doi": "10.1101/2024.09.18.613610",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1656",
+          "relation": "probable preprint/article relationship pending explicit version crosswalk",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2254",
@@ -214676,7 +221400,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR944876"
         ]
       },
-      "doi": "10.21203/rs.3.rs-4629286/v1"
+      "doi": "10.21203/rs.3.rs-4629286/v1",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1627",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2256",
@@ -214850,7 +221581,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "PPR:PPR992948"
         ]
       },
-      "doi": "10.1101/2025.03.20.643298"
+      "doi": "10.1101/2025.03.20.643298",
+      "related_candidates": [
+        {
+          "candidate": "CAN-1807",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2259",
@@ -215807,10 +222545,30 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "Development of self-sustaining phototrophic granular biomass for bioremediation applications",
           "year": "2015",
           "date_state": "year-before-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "d5b63ecc624e5adf6221fb928b9ef85f058b942b560056df7c61ae817022203c",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {},
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 108,
+          "seed": "SRC-004",
+          "direction": "backward",
+          "service": "PMC published bibliography",
+          "retrieved_utc": "2026-12-02T17:14:54+00:00",
+          "source": "PMC bibliography item",
+          "source_id": "CR19",
+          "local_raw": "seed-bibliographies.json",
+          "entry": 21,
+          "title": "Development of self-sustaining phototrophic granular biomass for bioremediation applications",
+          "year": "2015",
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [],
-      "identifiers": {}
+      "identifiers": {},
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2272",
@@ -222887,10 +229645,35 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "Physiological and ecological aspects of sulfur isotope fractionation during bacterial sulfate reduction",
           "year": "2004",
           "date_state": "year-before-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "a92aeb17b6abfe5e0c57253136e48314373aa4ff43ed01a7c4752e98a8b5739f",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {},
+          "input_sha256": "8b89555b8b537b182717f4011f84278b5e5e0f135dfc803cb5c42fc63f4d16ed",
+          "input_row": 622,
+          "seed": "SRC-003",
+          "direction": "backward",
+          "service": "Crossref REST",
+          "retrieved_utc": "2026-12-02T16:32:06+00:00",
+          "source": "Crossref deposited reference",
+          "source_id": "e_1_2_7_8_1",
+          "local_raw": "SRC-003-crossref.json",
+          "entry": 7,
+          "title": "Physiological and ecological aspects of sulfur isotope fractionation during bacterial sulfate reduction",
+          "year": "2004",
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [],
-      "identifiers": {}
+      "identifiers": {
+        "doi": [
+          "10.1130/0-8137-2379-5.1"
+        ]
+      },
+      "doi": "10.1130/0-8137-2379-5.1",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2349",
@@ -223465,7 +230248,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "35245282"
         ]
       },
-      "doi": "10.1371/journal.pcbi.1009877"
+      "doi": "10.1371/journal.pcbi.1009877",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2453",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2357",
@@ -223549,7 +230339,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "37169871"
         ]
       },
-      "doi": "10.1038/s41396-023-01431-y"
+      "doi": "10.1038/s41396-023-01431-y",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2514",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2358",
@@ -225138,7 +231935,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "41989202"
         ]
       },
-      "doi": "10.1128/aem.02391-25"
+      "doi": "10.1128/aem.02391-25",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2493",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2373",
@@ -225908,15 +232712,97 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "PROTEIN MEASUREMENT WITH THE FOLIN PHENOL REAGENT",
           "year": "1951",
           "date_state": "year-before-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "9f75c1073924008d542de258fe7aa343de89bc48ce29b182aac86aaf45d4623a",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "pmid": [
+              "14907713"
+            ],
+            "europe_pmc": [
+              "MED:14907713"
+            ]
+          },
+          "input_sha256": "8b89555b8b537b182717f4011f84278b5e5e0f135dfc803cb5c42fc63f4d16ed",
+          "input_row": 39,
+          "seed": "SRC-001",
+          "direction": "backward",
+          "service": "Europe PMC REST",
+          "retrieved_utc": "2026-12-02T16:37:00+00:00",
+          "source": "MED",
+          "source_id": "14907713",
+          "local_raw": "SRC-001-references-page-002.json",
+          "entry": 14,
+          "title": "Protein measurement with the Folin phenol reagent.",
+          "year": 1951,
+          "date_state": "year-before-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "ef3e6a2d0115d6b86cef569d85b0091393861018e9319eb3a9567b0e8d068041",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "pmid": [
+              "14907713"
+            ]
+          },
+          "input_sha256": "8b89555b8b537b182717f4011f84278b5e5e0f135dfc803cb5c42fc63f4d16ed",
+          "input_row": 247,
+          "seed": "SRC-001",
+          "direction": "backward",
+          "service": "PMC published bibliography",
+          "retrieved_utc": "2026-12-02T16:31:21+00:00",
+          "source": "PMC bibliography item",
+          "source_id": "CR63",
+          "local_raw": "seed-bibliographies.json",
+          "entry": 63,
+          "title": "Protein measurement with the folin phenol reagent",
+          "year": "1951",
+          "date_state": "year-before-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "83350684e9190f704f7df8ca701448283e17412ef51155afc94eedcb1558e550",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "pmid": [
+              "14907713"
+            ],
+            "europe_pmc": [
+              "MED:14907713"
+            ]
+          },
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 576,
+          "seed": "SRC-007",
+          "direction": "backward",
+          "service": "Europe PMC REST",
+          "retrieved_utc": "2026-12-02T17:15:06+00:00",
+          "source": "MED",
+          "source_id": "14907713",
+          "local_raw": "SRC-007-references-page-002.json",
+          "entry": 3,
+          "title": "Protein measurement with the Folin phenol reagent.",
+          "year": 1951,
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [],
       "identifiers": {
         "doi": [
           "10.1016/s0021-9258(19)52451-6"
+        ],
+        "europe_pmc": [
+          "MED:14907713"
+        ],
+        "pmid": [
+          "14907713"
         ]
       },
-      "doi": "10.1016/s0021-9258(19)52451-6"
+      "doi": "10.1016/s0021-9258(19)52451-6",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2383",
@@ -226094,7 +232980,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "37938730"
         ]
       },
-      "doi": "10.1038/s43705-022-00134-3"
+      "doi": "10.1038/s43705-022-00134-3",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2565",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2386",
@@ -231513,8 +238406,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "identifiers": {
         "europe_pmc": [
           "PPR:PPR192444"
+        ],
+        "doi": [
+          "10.1101/2020.07.25.220822"
         ]
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2356",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ],
+      "doi": "10.1101/2020.07.25.220822"
     },
     {
       "id": "CAN-2454",
@@ -233730,6 +240634,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "Extraction of extracellular polymers from activated sludge using a cation exchange resin",
           "year": "1996",
           "date_state": "year-before-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "15df0562ee3816ee3e023d4e2f1d66b1dea312b4d51859da9c343523d904737b",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {},
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 346,
+          "seed": "SRC-005",
+          "direction": "backward",
+          "service": "HAL v1 author bibliography",
+          "retrieved_utc": "2026-12-02T17:20:21+00:00",
+          "source": "Author manuscript bibliography item",
+          "local_raw": "additional-bibliographies.json",
+          "entry": 34,
+          "title": "Extraction of Extracellular Polymers from Activated Sludge Using a Cation Exchange Resin",
+          "year": "1996",
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [],
@@ -233738,7 +240660,8 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "10.1016/0043-1354(95)00323-1"
         ]
       },
-      "doi": "10.1016/0043-1354(95)00323-1"
+      "doi": "10.1016/0043-1354(95)00323-1",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2485",
@@ -234322,8 +241245,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "identifiers": {
         "europe_pmc": [
           "PPR:PPR945044"
+        ],
+        "doi": [
+          "10.1101/2024.11.23.624985"
         ]
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2372",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ],
+      "doi": "10.1101/2024.11.23.624985"
     },
     {
       "id": "CAN-2494",
@@ -235942,8 +242876,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "identifiers": {
         "europe_pmc": [
           "PPR:PPR284215"
+        ],
+        "doi": [
+          "10.1101/2021.02.17.431581"
         ]
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2357",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ],
+      "doi": "10.1101/2021.02.17.431581"
     },
     {
       "id": "CAN-2515",
@@ -237339,7 +244284,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-2527",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -237417,7 +244362,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "europe_pmc": [
           "MED:14907713"
@@ -237425,6 +244383,22 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "pmid": [
           "14907713"
         ]
+      },
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2382",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "The reference gives the four authors and pages under both the DOI and PMID.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
       }
     },
     {
@@ -237460,8 +244434,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "identifiers": {
         "europe_pmc": [
           "PPR:PPR915557"
+        ],
+        "doi": [
+          "10.21203/rs.3.rs-5112784/v1"
         ]
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2549",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ],
+      "doi": "10.21203/rs.3.rs-5112784/v1"
     },
     {
       "id": "CAN-2529",
@@ -238121,7 +245106,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-2540",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -238143,8 +245128,37 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
-      "identifiers": {}
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {},
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2348",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "The JATS bibliography and Crossref deposit for the same cited chapter both identify Brüchert, GSA Special Paper 379, p. 1. The chapter deposit confirms the DOI.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2541",
@@ -238579,7 +245593,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "40287716"
         ]
       },
-      "doi": "10.1186/s40168-025-02085-y"
+      "doi": "10.1186/s40168-025-02085-y",
+      "related_candidates": [
+        {
+          "candidate": "CAN-2528",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ]
     },
     {
       "id": "CAN-2550",
@@ -239361,8 +246382,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "identifiers": {
         "europe_pmc": [
           "PPR:PPR474223"
+        ],
+        "doi": [
+          "10.1101/2022.03.29.486285"
         ]
-      }
+      },
+      "related_candidates": [
+        {
+          "candidate": "CAN-2385",
+          "relation": "preprint/article relationship",
+          "record": "research/identity-title-adjudication-001.md"
+        }
+      ],
+      "doi": "10.1101/2022.03.29.486285"
     },
     {
       "id": "CAN-2566",
@@ -241362,10 +248394,60 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "Diffusion of Substrate and Oxygen in Aerobic Granule",
           "year": "2005",
           "date_state": "year-before-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "1b8c2ebc53d4f9a7b187df53d94cffbee16b30f5c2c3b7fbce9f173f65faf728",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.bej.2005.06.012"
+            ]
+          },
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 272,
+          "seed": "SRC-005",
+          "direction": "backward",
+          "service": "Crossref REST",
+          "retrieved_utc": "2026-12-02T17:15:04+00:00",
+          "source": "Crossref deposited reference",
+          "source_id": "ref24/cit24",
+          "local_raw": "SRC-005-crossref.json",
+          "entry": 24,
+          "title": "Diffusion of substrate and oxygen in aerobic granule",
+          "year": "2005",
+          "date_state": "year-before-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "d04ae2bbe1ff8e7fffb6194cbdcdee1a9f8bf050c2c82d10c3d5ebd20bc3eb0c",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "doi": [
+              "10.1016/j.bej.2005.06.012"
+            ]
+          },
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 159,
+          "seed": "SRC-005",
+          "direction": "backward",
+          "service": "Europe PMC REST",
+          "retrieved_utc": "2026-12-02T17:14:54+00:00",
+          "local_raw": "SRC-005-references-page-001.json",
+          "entry": 24,
+          "title": "Diffusion of substrate and oxygen in aerobic granule",
+          "year": "2005",
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [],
-      "identifiers": {}
+      "identifiers": {
+        "doi": [
+          "10.1016/j.bej.2005.06.012"
+        ]
+      },
+      "doi": "10.1016/j.bej.2005.06.012",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2608",
@@ -244058,6 +251140,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "Microbial population dynamics during sludge granulation in an A/O/A sequencing batch reactor.",
           "year": 2016,
           "date_state": "dated-within-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "256d4079578bbaa92f21cca314f0b4126df4a605bffab92b140ff114ebfb8eb8",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {},
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 546,
+          "seed": "SRC-006",
+          "direction": "backward",
+          "service": "Elsevier indexed bibliography preview",
+          "retrieved_utc": "2026-12-02T17:20:21+00:00",
+          "source": "Publisher bibliography item",
+          "local_raw": "additional-bibliographies.json",
+          "entry": 14,
+          "title": "Microbial population dynamics during sludge granulation in an A/O/A sequencing batch reactor",
+          "year": "2016",
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [],
@@ -244072,7 +251172,8 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "27115745"
         ]
       },
-      "doi": "10.1016/j.biortech.2016.04.088"
+      "doi": "10.1016/j.biortech.2016.04.088",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2639",
@@ -244415,6 +251516,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "Effect of wastewater-borne bacteria on algal growth and nutrients removal in wastewater-based algae cultivation system.",
           "year": 2014,
           "date_state": "dated-within-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "3df928204d5ee743707f23c4b72b7392a8398c525ce18576ca0b35710915ed49",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {},
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 533,
+          "seed": "SRC-006",
+          "direction": "backward",
+          "service": "Elsevier indexed bibliography preview",
+          "retrieved_utc": "2026-12-02T17:20:21+00:00",
+          "source": "Publisher bibliography item",
+          "local_raw": "additional-bibliographies.json",
+          "entry": 1,
+          "title": "Effect of wastewater-borne bacteria on algal growth and nutrients removal in wastewater-based algae cultivation system",
+          "year": "2014",
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [],
@@ -244429,7 +251548,8 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "24968106"
         ]
       },
-      "doi": "10.1016/j.biortech.2014.05.087"
+      "doi": "10.1016/j.biortech.2014.05.087",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2644",
@@ -245302,7 +252422,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-2654",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -245323,8 +252443,37 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
-      "identifiers": {}
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {},
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2484",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both primary bibliographies give the four authors, volume and pages.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2655",
@@ -245761,6 +252910,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "Depositional characteristics of NH4+ on Ürümqi Glacier No. 1, eastern Tien Shan, China",
           "year": "2008",
           "date_state": "dated-within-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "40881d61159b85ffd28df4b05cee477e1fce51eff82000b4a9208e5c8bfcaa33",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {},
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 893,
+          "seed": "SRC-008",
+          "direction": "backward",
+          "service": "OUP indexed VoR bibliography",
+          "retrieved_utc": "2026-12-02T17:20:21+00:00",
+          "source": "Publisher bibliography item",
+          "local_raw": "additional-bibliographies.json",
+          "entry": 26,
+          "title": "Depositional characteristics of NH4+ on Ürümqi Glacier No. 1, eastern Tien Shan, China",
+          "year": "2008",
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [],
@@ -245769,7 +252936,8 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "10.3189/172756408787814762"
         ]
       },
-      "doi": "10.3189/172756408787814762"
+      "doi": "10.3189/172756408787814762",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2660",
@@ -246246,7 +253414,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-2667",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -246293,13 +253461,42 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1016/j.bej.2005.06.012"
         ]
       },
-      "doi": "10.1016/j.bej.2005.06.012"
+      "doi": "10.1016/j.bej.2005.06.012",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2607",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "The manuscript reference identifies Li and Liu and gives volume 27 and pp. 45–52.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2668",
@@ -246866,10 +254063,30 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "Standard Methods for the Examination of Water & Wastewater",
           "year": "2005",
           "date_state": "year-before-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "7281347b34ea08d6ba58aba88fd2c68ee5f1c1632dac15dc848f128303285a33",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {},
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 280,
+          "seed": "SRC-005",
+          "direction": "backward",
+          "service": "Crossref REST",
+          "retrieved_utc": "2026-12-02T17:15:04+00:00",
+          "source": "Crossref deposited reference",
+          "source_id": "ref32/cit32",
+          "local_raw": "SRC-005-crossref.json",
+          "entry": 32,
+          "title": "Standard Methods for the Examination of Water & Wastewater",
+          "year": "2005",
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [],
-      "identifiers": {}
+      "identifiers": {},
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2675",
@@ -247106,6 +254323,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "Aerobic denitrification: a review of important advances of the last 30 years",
           "year": "2015",
           "date_state": "dated-within-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "b14e6a8064ff64ba82354400c0402405a2a8a281deaeb7a1bc88165be1827258",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {},
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 886,
+          "seed": "SRC-008",
+          "direction": "backward",
+          "service": "OUP indexed VoR bibliography",
+          "retrieved_utc": "2026-12-02T17:20:21+00:00",
+          "source": "Publisher bibliography item",
+          "local_raw": "additional-bibliographies.json",
+          "entry": 19,
+          "title": "Aerobic denitrification: a review of important advances of the last 30 years",
+          "year": "2015",
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [],
@@ -247114,7 +254349,8 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "10.1007/s12257-015-0009-0"
         ]
       },
-      "doi": "10.1007/s12257-015-0009-0"
+      "doi": "10.1007/s12257-015-0009-0",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2678",
@@ -248423,7 +255659,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-2695",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -248444,8 +255680,37 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
-      "identifiers": {}
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {},
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2638",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "The short bibliography identifies Q. He, journal and year. The deposited reference adds volume and first page.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2696",
@@ -250446,6 +257711,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff",
           "seed_route": "linked-preprint",
           "seed_doi": "10.1101/2021.05.28.446125"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "cad309615087cf9710de4ef364cacd111a856bfdafeddf80b2ccaad59604d93c",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {},
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 892,
+          "seed": "SRC-008",
+          "direction": "backward",
+          "service": "OUP indexed VoR bibliography",
+          "retrieved_utc": "2026-12-02T17:20:21+00:00",
+          "source": "Publisher bibliography item",
+          "local_raw": "additional-bibliographies.json",
+          "entry": 25,
+          "title": "Fast and accurate short read alignment with Burrows–Wheeler transform",
+          "year": "2009",
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [],
@@ -250463,7 +257746,8 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "19451168"
         ]
       },
-      "doi": "10.1093/bioinformatics/btp324"
+      "doi": "10.1093/bioinformatics/btp324",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2716",
@@ -250524,6 +257808,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "Municipal wastewater treatment and biomass accumulation with a wastewater-born and settleable algal-bacterial culture",
           "year": "2011",
           "date_state": "dated-within-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "455aa1412ad87f5b41c4502c1079df148f9cdd2864804c74cd55ba651e137864",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {},
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 536,
+          "seed": "SRC-006",
+          "direction": "backward",
+          "service": "Elsevier indexed bibliography preview",
+          "retrieved_utc": "2026-12-02T17:20:21+00:00",
+          "source": "Publisher bibliography item",
+          "local_raw": "additional-bibliographies.json",
+          "entry": 4,
+          "title": "Municipal wastewater treatment and biomass accumulation with a wastewater-born and settleable algal-bacterial culture",
+          "year": "2011",
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [],
@@ -250538,7 +257840,8 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "21513965"
         ]
       },
-      "doi": "10.1016/j.watres.2011.03.046"
+      "doi": "10.1016/j.watres.2011.03.046",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2717",
@@ -252095,7 +259398,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-2738",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -252116,8 +259419,37 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
-      "identifiers": {}
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {},
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2643",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "The short bibliography identifies X. Ma, journal and year. The deposited reference adds volume and first page.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2739",
@@ -252341,7 +259673,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-2742",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -252362,8 +259694,37 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
-      "identifiers": {}
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {},
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2659",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "The publisher bibliography gives Li and colleagues, volume 49 and pp. 161–165. Preserve the deposited author-name order variation.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2743",
@@ -252700,7 +260061,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-2746",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -252721,8 +260082,37 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
-      "identifiers": {}
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {},
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2716",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "The reference identifies Y. Su, journal and year. The indexed publication adds volume and pages.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2747",
@@ -255909,7 +263299,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-2791",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -255930,8 +263320,37 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
-      "identifiers": {}
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {},
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-644",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "The author-manuscript bibliography names B. Li, Bioresource Technology and 2015.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2792",
@@ -256569,10 +263988,132 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "MEGAHIT: an ultra-fast single-node solution for large and complex metagenomics assembly via succinct de Bruijn graph",
           "year": "2015",
           "date_state": "year-before-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "b0000c72a57fd08b8d2904d49cb0f47145cf28f253a0513061d89fc7260a5c4a",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "doi": [
+              "10.1093/bioinformatics/btv033"
+            ],
+            "pmid": [
+              "25609793"
+            ]
+          },
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 807,
+          "seed": "SRC-008",
+          "direction": "backward",
+          "service": "Crossref REST",
+          "retrieved_utc": "2026-12-02T17:15:06+00:00",
+          "source": "Crossref deposited reference",
+          "source_id": "2020112321163901500_bib24",
+          "local_raw": "SRC-008-crossref.json",
+          "entry": 24,
+          "title": "MEGAHIT: an ultra-fast single-node solution for large and complex metagenomics assembly via succinct de Bruijn graph",
+          "year": "2015",
+          "date_state": "dated-within-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "e9df852c968ae2c457d520ad3984c1b1302180418094e8c3aa152aae384b4fdc",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "doi": [
+              "10.1093/bioinformatics/btv033"
+            ],
+            "pmid": [
+              "25609793"
+            ],
+            "europe_pmc": [
+              "MED:25609793"
+            ]
+          },
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 717,
+          "seed": "SRC-008",
+          "direction": "backward",
+          "service": "Europe PMC REST",
+          "retrieved_utc": "2026-12-02T17:14:58+00:00",
+          "source": "MED",
+          "source_id": "25609793",
+          "local_raw": "SRC-008-references-page-001.json",
+          "entry": 24,
+          "title": "MEGAHIT: an ultra-fast single-node solution for large and complex metagenomics assembly via succinct de Bruijn graph.",
+          "year": 2015,
+          "date_state": "dated-within-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "54c1da32373842f382032bed7e3006fbbf2882c9e56e82fe81d7bc7210ea9176",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "doi": [
+              "10.1093/bioinformatics/btv033"
+            ],
+            "pmid": [
+              "25609793"
+            ]
+          },
+          "input_sha256": "a81e634a4f1d022c78de5f2b0b5b22d2e48c6ee2ec634acd53d75f74a802c73d",
+          "input_row": 620,
+          "seed": "SRC-018",
+          "direction": "backward",
+          "service": "Crossref REST",
+          "retrieved_utc": "2026-12-02T18:26:47+00:00",
+          "source": "Crossref deposited reference",
+          "source_id": "10.1016/j.biortech.2025.132895_b0095",
+          "local_raw": "SRC-018-crossref.json",
+          "entry": 19,
+          "title": "MEGAHIT: an ultra-fast single-node solution for large and complex metagenomics assembly via succinct de Bruijn graph",
+          "year": "2015",
+          "date_state": "dated-within-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "d4eb64eb938c0f740e62da17fe18025b38a796a95244b7d0943b63e03e4541fd",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "doi": [
+              "10.1093/bioinformatics/btv033"
+            ],
+            "pmid": [
+              "25609793"
+            ],
+            "europe_pmc": [
+              "MED:25609793"
+            ]
+          },
+          "input_sha256": "a81e634a4f1d022c78de5f2b0b5b22d2e48c6ee2ec634acd53d75f74a802c73d",
+          "input_row": 577,
+          "seed": "SRC-018",
+          "direction": "backward",
+          "service": "Europe PMC REST",
+          "retrieved_utc": "2026-12-02T18:26:24+00:00",
+          "source": "MED",
+          "source_id": "25609793",
+          "local_raw": "SRC-018-references-page-001.json",
+          "entry": 19,
+          "title": "MEGAHIT: an ultra-fast single-node solution for large and complex metagenomics assembly via succinct de Bruijn graph.",
+          "year": 2015,
+          "date_state": "dated-within-cutoff"
         }
       ],
       "assessments": [],
-      "identifiers": {}
+      "identifiers": {
+        "doi": [
+          "10.1093/bioinformatics/btv033"
+        ],
+        "europe_pmc": [
+          "MED:25609793"
+        ],
+        "pmid": [
+          "25609793"
+        ]
+      },
+      "doi": "10.1093/bioinformatics/btv033",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2802",
@@ -256880,7 +264421,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-2806",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -256902,8 +264443,37 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
-      "identifiers": {}
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {},
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2674",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Both SRC-005 citations identify the APHA book and 2005. The NLM catalogue identifies the 21st edition and ISBN. Further editions have their own identities.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2807",
@@ -257102,6 +264672,24 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "Simultaneous nitrification, denitrification and phosphorus removal in an aerobic granular sequencing batch reactor with mixed carbon sources: reactor performance, extracellular polymeric substances and microbial successions",
           "year": "2018",
           "date_state": "year-before-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "cd0a087996b744f643b6874ae48973b809c39f65da0646974a6b2c20b440a54f",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {},
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 539,
+          "seed": "SRC-006",
+          "direction": "backward",
+          "service": "Elsevier indexed bibliography preview",
+          "retrieved_utc": "2026-12-02T17:20:21+00:00",
+          "source": "Publisher bibliography item",
+          "local_raw": "additional-bibliographies.json",
+          "entry": 7,
+          "title": "Simultaneous nitrification, denitrification and phosphorus removal in an aerobic granular sequencing batch reactor with mixed carbon sources: reactor performance, extracellular polymeric substances and microbial successions",
+          "year": "2018",
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [],
@@ -257110,7 +264698,8 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "10.1016/j.cej.2017.09.060"
         ]
       },
-      "doi": "10.1016/j.cej.2017.09.060"
+      "doi": "10.1016/j.cej.2017.09.060",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2810",
@@ -260711,15 +268300,51 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "Miaoergou Glaciers in the Kalik Mountains, western China: report of a reconnaissance for future ice core drilling and biological study",
           "year": "2008",
           "date_state": "year-before-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "ca61c90fd01fbc2770b2e2818d739c2ba7c786c9e8005bec4d8e4cd6131f7688",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {},
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 743,
+          "seed": "SRC-008",
+          "direction": "backward",
+          "service": "Europe PMC REST",
+          "retrieved_utc": "2026-12-02T17:15:06+00:00",
+          "local_raw": "SRC-008-references-page-002.json",
+          "entry": 25,
+          "title": "Miaoergou Glaciers in the Kalik Mountains, western China: report of a reconnaissance for future ice core drilling and biological study",
+          "year": 2008,
+          "date_state": "year-before-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "d7bf3304fa6aff9b0d1e2889f3798d094ea440b91e53d371d2676e8b01ddc2a1",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {},
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 917,
+          "seed": "SRC-008",
+          "direction": "backward",
+          "service": "OUP indexed VoR bibliography",
+          "retrieved_utc": "2026-12-02T17:20:21+00:00",
+          "source": "Publisher bibliography item",
+          "local_raw": "additional-bibliographies.json",
+          "entry": 50,
+          "title": "Miaoergou Glaciers in the Kalik Mountains, western China: report of a reconnaissance for future ice core drilling and biological study",
+          "year": "2008",
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [],
-      "identifiers": {}
+      "identifiers": {},
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2869",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -260832,7 +268457,20 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "dated-within-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1093/bioinformatics/btv033"
@@ -260844,7 +268482,23 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "25609793"
         ]
       },
-      "doi": "10.1093/bioinformatics/btv033"
+      "doi": "10.1093/bioinformatics/btv033",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2801",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "The OUP reference gives authors, volume and page range. The MED record confirms publication coordinates.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2870",
@@ -260924,7 +268578,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-2871",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -260945,8 +268599,37 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
-      "identifiers": {}
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {},
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2677",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "The original OUP reference identifies lead authors, volume, year and page range.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2872",
@@ -261616,7 +269299,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-2883",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -261636,13 +269319,42 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
-      "identifiers": {}
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {},
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2868",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Three paths to SRC-008 reference 50 give compatible author, volume and pagination. The research institute annual report confirms these coordinates.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2884",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -261663,8 +269375,37 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
-      "identifiers": {}
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {},
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2715",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "The OUP reference and MED record give both authors, volume and pages.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2885",
@@ -261745,7 +269486,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-2887",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -261766,8 +269507,37 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
-      "identifiers": {}
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {},
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2809",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "The manuscript bibliography identifies Q. He and the journal. Both paths lead to the same granular sludge paper. The early DOI registration and issue year can differ.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2888",
@@ -261922,7 +269692,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-2892",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -261944,13 +269714,42 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
-      "identifiers": {}
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {},
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2271",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Two primary bibliographies give both authors, journal, volume and page range. The journal issue confirms them.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2893",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -261971,8 +269770,37 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
-      "identifiers": {}
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
+      "identifiers": {},
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2868",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "Three paths to SRC-008 reference 50 give compatible author, volume and pagination. The research institute annual report confirms these coordinates.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2894",
@@ -262569,10 +270397,60 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "title": "Culture of denitrifying phosphorus removal granules with different influent wastewater",
           "year": "2016",
           "date_state": "year-before-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "f8e4669ba6078d2d7f285d0f9dba3fecef8d92b4faadea89a5ff8596e03b9ec0",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "doi": [
+              "10.1080/19443994.2015.1083891"
+            ]
+          },
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 500,
+          "seed": "SRC-006",
+          "direction": "backward",
+          "service": "Crossref REST",
+          "retrieved_utc": "2026-12-02T17:15:05+00:00",
+          "source": "Crossref deposited reference",
+          "source_id": "10.1016/j.jhazmat.2018.07.051_bib0085",
+          "local_raw": "SRC-006-crossref.json",
+          "entry": 17,
+          "title": "Culture of denitrifying phosphorus removal granules with different influent wastewater",
+          "year": "2016",
+          "date_state": "year-before-cutoff"
+        },
+        {
+          "method": "citation traversal",
+          "edge_sha256": "fdc84af7e31bac2f4c37008872c43cd588680f3644a8f23fdb741eeeea867bb5",
+          "publication_cutoff": "2026-12-02",
+          "identifiers": {
+            "doi": [
+              "10.1080/19443994.2015.1083891"
+            ]
+          },
+          "input_sha256": "ac0bdb159bbbad4e6131a520ac9910946c90ec69647b01ecf106a9507a852001",
+          "input_row": 375,
+          "seed": "SRC-006",
+          "direction": "backward",
+          "service": "Europe PMC REST",
+          "retrieved_utc": "2026-12-02T17:14:54+00:00",
+          "local_raw": "SRC-006-references-page-001.json",
+          "entry": 17,
+          "title": "Culture of denitrifying phosphorus removal granules with different influent wastewater",
+          "year": 2016,
+          "date_state": "year-before-cutoff"
         }
       ],
       "assessments": [],
-      "identifiers": {}
+      "identifiers": {
+        "doi": [
+          "10.1080/19443994.2015.1083891"
+        ]
+      },
+      "doi": "10.1080/19443994.2015.1083891",
+      "identity_record": "research/identity-title-adjudication-001.md"
     },
     {
       "id": "CAN-2906",
@@ -262919,7 +270797,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "CAN-2913",
       "stage": "v0.3",
-      "status": "pending",
+      "status": "duplicate",
       "discovery": [
         {
           "method": "citation traversal",
@@ -262966,13 +270844,42 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
           "date_state": "year-before-cutoff"
         }
       ],
-      "assessments": [],
+      "assessments": [
+        {
+          "reviewer": "reviewer A",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-A.md"
+        },
+        {
+          "reviewer": "reviewer B",
+          "decision": "duplicate",
+          "date": "2026-12-02",
+          "record": "research/identity-title-assessment-B.md"
+        }
+      ],
       "identifiers": {
         "doi": [
           "10.1080/19443994.2015.1083891"
         ]
       },
-      "doi": "10.1080/19443994.2015.1083891"
+      "doi": "10.1080/19443994.2015.1083891",
+      "assessment_history": [],
+      "prior_routing": {
+        "stage": "v0.3",
+        "status": "pending"
+      },
+      "duplicate_of": "CAN-2905",
+      "identity_record": "research/identity-title-adjudication-001.md",
+      "screening_status": "duplicate",
+      "decision_stage": "identity adjudication",
+      "reason": "The manuscript reference identifies Q. He, journal and issue year. The Crossref reference has volume 57 and first page 17247.",
+      "adjudication": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/identity-title-adjudication-001.md",
+        "initial_agreement": true
+      }
     },
     {
       "id": "CAN-2914",
@@ -333116,7 +341023,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "SRC-006",
       "candidate": "CAN-005",
-      "status": "pending",
+      "status": "approved",
       "related_publications": [],
       "citation": "He et al. (2018), *Natural sunlight induced rapid formation of water-born algal-bacterial granules in an aerobic bacterial granular photo-sequencing batch reactor*. Journal of Hazardous Materials 359, 222–230. [DOI 10.1016/j.jhazmat.2018.07.051](https://doi.org/10.1016/j.jhazmat.2018.07.051)",
       "canonical_url": "https://doi.org/10.1016/j.jhazmat.2018.07.051",
@@ -333125,22 +341032,31 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "peer_review": "peer-reviewed article",
       "language": "English",
       "pmid": "30036752",
-      "access": "Partially accessible; primary original publisher excerpts and actual Fig. 1 only inspected 2026-12-02 UTC. Full authorized main text and other figure/SI files unavailable",
-      "data_reuse": "Original publisher Fig. 1 viewable, copyright reserved; native files and their terms unavailable",
+      "access": "Publisher reactor and morphology excerpts, original Figs. 1–8 and the high-resolution Fig. 3 inset checked. Complete Methods and supplements remain unavailable.",
+      "data_reuse": "Published figure images accessible. Underlying numerical measurements, sample crosswalk and permission for figure redistribution were not established.",
       "extractor": "reviewer B",
       "s1": [
         "**Start.** Existing compact, relatively regular, yellowish aerobic bacterial granules with a rod-dominated microscopic view, shown at day 1 in Fig. 1A–B/a–b and identified as seed in the morphology preview. They were not dispersed naïve sludge.",
         "**Formation.** Fig. 1C–G and detail panels show altered gross colour and filamentous surface features by day 3 and a different darker, filament-rich appearance by day 7. The authors report algae first associating at the surface and later entering the granules (morphology and Conclusions excerpts). It is a change in already aggregated material. Two-day and four-day gaps do not establish continuous kinetics or tracks of specific particles.",
         "**Cohesion.** Fig. 1 documents physical structure, and the preview proposes filament bridging and EPS as contributors. Mechanical isolation, applied force, shear perturbation and replicate structure cannot be assessed from the accessible portions. A change in visual filaments is not an isolated cohesion mechanism.",
-        "**Persistence.** The visual endpoints remain granular by day 7 after transition. The abstract describes later population retention and associated activity, but the original activity methods/plots and linkage to a named object were not accessible. Do not treat bulk retention or activity as tracked function.",
+        "**Persistence.** The sampled population contains granules at day 7. Fig. 4 measures suspension-level oxygen uptake; individual-particle persistence is unresolved.",
         "**Breakup.** No parent-to-fragment record is shown in Fig. 1 or the opened methods/results excerpts. Any further breakup details and follow-up are unavailable from the unseen full article. Imaging of a selected sample or transfer to a plate is not an observed split.",
         "**Proposed discrimination.** Track individually identified seed granules through algal entry and any split using a timed frame sequence, then acquire matched pre-event and immediate/late functional measurements on retained versus rearranged portions with light controls. The need follows from Fig. 1's separate sampled photographs, not a result of the paper. [Q-001](Q-001.md)"
-      ]
+      ],
+      "additional_extractor": "coordinator",
+      "verification": {
+        "reviewer": "reviewer C",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-006.md",
+        "evidence_locations": [
+          "Native publisher Figs. 1–8 and full-resolution Fig. 3 inset, published reactor description and Results excerpts"
+        ]
+      }
     },
     {
       "id": "SRC-007",
       "candidate": "CAN-006",
-      "status": "pending",
+      "status": "partial",
       "related_publications": [],
       "citation": "Dos Santos Neto et al. (2023), *Strategy for the formation of microalgae-bacteria aggregates in high-rate algal ponds*. Environmental Technology 44, 1863–1876. [DOI 10.1080/09593330.2021.2014577](https://doi.org/10.1080/09593330.2021.2014577)",
       "canonical_url": "https://doi.org/10.1080/09593330.2021.2014577",
@@ -333159,7 +341075,19 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "**Persistence.** The operation spans roughly 69 days, with monitored bulk signals and endpoint images (S3, S5–S9). This is a population/pond history and does not show one entity persisting or performing function across phases.",
         "**Breakup.** No timed split, identified fragment or post-breakup function is visible in S2–S9. Evidence elsewhere in the inaccessible authorized main text remains unavailable, not explicitly absent.",
         "**Proposed discrimination.** Use screened/individually imaged parent fractions, measure early repeated aggregate-level activity and integrity after a bounded perturbation, and compare retained versus rearranged siblings under matched feed/light. Include free-cell controls and separate the change of operation mode from the time effect. This goes beyond the bulk endpoints and phase samples in S5–S9. [Q-001](Q-001.md)"
-      ]
+      ],
+      "verification": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-007.md",
+        "evidence_locations": [
+          "Supplement v3 Figs. S1–S9; morphology S9 and settling S6"
+        ],
+        "approved_series": [
+          "OBS-078",
+          "OBS-079"
+        ]
+      }
     },
     {
       "id": "SRC-008",
@@ -333289,9 +341217,39 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "SRC-012",
       "candidate": "CAN-2525",
-      "status": "pending",
-      "citation": "Takeuchi, Kohshima and Seko (2001). *Structure, Formation, and Darkening Process of Albedo-reducing Material (Cryoconite) on a Himalayan Glacier: A Granular Algal Mat Growing on the Glacier*, *Arctic, Antarctic, and Alpine Research* 33(2), 115–122, May 2001.",
-      "canonical_url": "https://doi.org/10.1080/15230430.2001.12003413"
+      "status": "partial",
+      "citation": "Takeuchi, N., Kohshima, S., and Seko, K. (2001). Structure, Formation, and Darkening Process of Albedo-reducing Material (Cryoconite) on a Himalayan Glacier: A Granular Algal Mat Growing on the Glacier. Arctic, Antarctic, and Alpine Research 33(2), 115–122.",
+      "canonical_url": "https://doi.org/10.1080/15230430.2001.12003413",
+      "related_publications": [],
+      "version": "Journal version of record in the May 2001 issue. Retrospective online posting in 2018.",
+      "peer_review": "peer-reviewed research article",
+      "language": "English",
+      "access": "Reviewer C read the journal PDF text and captions and checked them against the paginated coauthor-uploaded scan. Direct requests to the author copy and JSTOR returned HTTP 403 and 429 respectively. Native figure pixels, supplementary data and specimen-level records were unavailable.",
+      "data_reuse": "Publisher rights apply. No permission for redistribution of figures or raw data established.",
+      "extractor": "reviewer C",
+      "s1": [
+        "**Start.** Natural granules were already present in material collected at 5150 m on Yala Glacier, Nepal. Windblown particles from fresh snow provide a separate environmental comparison. The pot experiment began with mixed, ground cryoconite (pp. 116–117).",
+        "**Formation.** Layering and smaller inclusions in cross-sections support hypotheses about enlargement and fusion. No observed pair of bodies was followed through fusion. The controlled field endpoint was a bottom-attached sheet (pp. 118–120, Figs. 5, 8).",
+        "**Cohesion.** Granules retained shape in flowing water and could be crushed manually. Microscopy locates filamentous cells and mucus-like material. Their mechanical contributions were not measured separately (pp. 117–119, Figs. 3–7).",
+        "**Persistence.** The May-to-September pot interval bounds sheet formation. Natural outer-layer thickness resembles the experimental sheet thickness, but the tissue comparison cannot date individual granules or establish annual radial growth (pp. 118–120).",
+        "**Breakup.** Partial splits in larger field granules lack event timing and daughter identities. Grinding pooled the pot starting material, and handling fragmented the final control sheet. No fragment was followed for physiological function (pp. 116–120, Fig. 8 caption).",
+        "**Discriminating observation.** Track individually identified natural granules before a split and repeatedly measure matched retained and rearranged portions for structure and physiological activity. Such measurements would distinguish persistence of an identified fragment from assembly in pooled material. [Q-001](Q-001.md)"
+      ],
+      "verification": {
+        "reviewer": "reviewer B",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-012.md",
+        "evidence_locations": [
+          "Printed Methods and Results pp. 116–120, independently checked in publisher and author copies. Figure pixels unavailable."
+        ],
+        "approved_series": [
+          "OBS-270",
+          "OBS-271",
+          "OBS-273",
+          "OBS-274",
+          "OBS-276"
+        ]
+      }
     },
     {
       "id": "SRC-013",
@@ -333466,16 +341424,98 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "SRC-018",
       "candidate": "CAN-096",
-      "status": "pending",
-      "citation": "Shi et al. (2025), *Mechanistic insights into nitrogen source influence on microalgal-bacterial granular sludge: Community dynamics and metabolic functions*. Bioresource Technology 435, 132895.",
-      "canonical_url": "https://doi.org/10.1016/j.biortech.2025.132895"
+      "status": "approved",
+      "citation": "Shi Y, Zuo S, Zhang Z, Li A, Ji B (2025). Mechanistic insights into nitrogen source influence on microalgal-bacterial granular sludge: Community dynamics and metabolic functions. Bioresource Technology, 132895.",
+      "canonical_url": "https://doi.org/10.1016/j.biortech.2025.132895",
+      "related_publications": [
+        "SRC-019"
+      ],
+      "version": "Journal version of record.",
+      "first_public_publication_date_located": "2025-06-26",
+      "peer_review": "peer-reviewed research article",
+      "language": "English",
+      "pmid": "40581059",
+      "access": "Inspected main Figs. 1–5, supplementary legends and Table S1, and the original Fig. S2 image. Complete main Methods and underlying numerical records were only partially accessible.",
+      "data_reuse": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+      "extractor": "reviewer B",
+      "s1": [
+        "**Start.** The source compares sludge across four nitrogen feeds. Initial granule size, stock identity and individual histories are unresolved.",
+        "**Formation.** Endpoint images establish that bounded bodies occurred in every group. The observations begin too late to identify the assembly history of an individual granule.",
+        "**Cohesion.** The harvested granules retain visible boundaries and show filamentous material. Bulk extracellular polymer measurements and surface fields alone do not measure bond strength.",
+        "**Persistence.** Reactor pollutant removal is compared in two time windows. Endpoint structure and bulk composition cannot identify which granule persisted.",
+        "**Breakup.** The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "**Discrimination.** A linked parent, a dated split and function measured before and after separation in retained and rearranged material from that parent would discriminate inheritance from replacement."
+      ],
+      "verification": {
+        "reviewer": "reviewer A",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-018.md",
+        "evidence_locations": [
+          "Original Figs. 1–5, native supplementary figures and Table S1. See per-series verification."
+        ]
+      }
     },
     {
       "id": "SRC-019",
       "candidate": "CAN-098",
+      "status": "approved",
+      "citation": "Wang C, Ji B, Li A, Zhang X, Liu Y (2025). Shear-driven stirring optimization modulates microbial synergy for robust structural-metabolic performance in microalgal-bacterial granular sludge systems. Bioresource Technology, 132944.",
+      "canonical_url": "https://doi.org/10.1016/j.biortech.2025.132944",
+      "related_publications": [
+        "SRC-018"
+      ],
+      "version": "Journal version of record.",
+      "first_public_publication_date_located": "2025-07-07",
+      "peer_review": "peer-reviewed research article",
+      "language": "English",
+      "pmid": "40633698",
+      "access": "Inspected main Figs. 1–5, supplementary legends and Table S1, and the original Figs. S2–S4 images. Complete main Methods and underlying numerical records were only partially accessible.",
+      "data_reuse": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+      "extractor": "reviewer B",
+      "s1": [
+        "**Start.** Supplementary Fig. S3a shows a dish of existing granules, an enlarged example and a surface SEM field. Fig. 1a marks the initial size at 2.3 mm.",
+        "**Formation.** The starting material already contains discrete bodies. The unstirred endpoint shows irregular agglomerations, while the stirred endpoints show distinct particles of different sizes. The images do not link particular bodies between times.",
+        "**Cohesion.** The treatment applies reactor stirring. Table S1 calculates hydraulic shear for four stirred groups. Particle shape and size quantify the population response. No rupture force is measured for an individual granule.",
+        "**Persistence.** Initial and endpoint material share filamentous features in optical fields. Endpoint size near the initial reference in some treatments permits a population comparison only.",
+        "**Breakup.** The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "**Discrimination.** A linked parent, a dated split and function measured before and after separation in retained and rearranged material from that parent would discriminate inheritance from replacement."
+      ],
+      "verification": {
+        "reviewer": "reviewer A",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-019.md",
+        "evidence_locations": [
+          "Original Figs. 1–5, native supplementary figures and Table S1. See per-series verification."
+        ]
+      }
+    },
+    {
+      "id": "SRC-020",
+      "candidate": "CAN-100",
       "status": "pending",
-      "citation": "Wang et al. (2025), *Shear-driven stirring optimization modulates microbial synergy for robust structural-metabolic performance in microalgal-bacterial granular sludge systems*. Bioresource Technology 435, 132944.",
-      "canonical_url": "https://doi.org/10.1016/j.biortech.2025.132944"
+      "citation": "Chen et al. (2025), *Understanding diurnal variability in organic matter processing by microalgal-bacterial granular sludge in lake water remediation*. Bioresource Technology 433, 132717.",
+      "canonical_url": "https://doi.org/10.1016/j.biortech.2025.132717"
+    },
+    {
+      "id": "SRC-021",
+      "candidate": "CAN-101",
+      "status": "pending",
+      "citation": "Liu et al. (2025), *Response of extracellular polymeric substances in algal-bacterial granular sludge under salinity stress: Secretion behavior, structural properties, and protective roles*. Bioresource Technology 433, 132754.",
+      "canonical_url": "https://doi.org/10.1016/j.biortech.2025.132754"
+    },
+    {
+      "id": "SRC-022",
+      "candidate": "CAN-103",
+      "status": "pending",
+      "citation": "Yu et al. (2025), *Strategies for granule formation of mixed purple phototrophic bacteria culture in a photo-sequencing batch reactor*. Journal of Environmental Management 392, 126741.",
+      "canonical_url": "https://doi.org/10.1016/j.jenvman.2025.126741"
+    },
+    {
+      "id": "SRC-023",
+      "candidate": "CAN-104",
+      "status": "pending",
+      "citation": "Liu et al. (2025), *An artificial intelligence modeling framework based on microbial community structure prediction enhances the pollutant removal efficiency of the algae-bacteria granular sludge system*. Journal of Environmental Management 392, 126648.",
+      "canonical_url": "https://doi.org/10.1016/j.jenvman.2025.126648"
     }
   ],
   "studies": [
@@ -333804,6 +341844,68 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "stage": "v0.3",
       "additional_stages": [],
       "boundary_status": "The reported stages are sequential. We found no parallel late-stage comparison or matching of individual particles. Intervening bacterial growth makes the final granule a mixed system."
+    },
+    {
+      "id": "STU-054",
+      "publications": [
+        "SRC-018"
+      ],
+      "title": "Microalgal–bacterial granular sludge in a nitrogen-source comparison",
+      "system": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "One experimental comparison. The two experiments share investigators A. Li and B. Ji. They compare different interventions and display different groups. A stock identifier, linked culture dates or a run manifest would resolve whether they drew on common starting granules. Treat upstream stock independence as unresolved."
+    },
+    {
+      "id": "STU-056",
+      "publications": [
+        "SRC-019"
+      ],
+      "title": "Microalgal–bacterial granular sludge in a stirring comparison",
+      "system": "Microalgal–bacterial granular sludge in a stirring comparison.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "One experimental comparison. The two experiments share investigators A. Li and B. Ji. They compare different interventions and display different groups. A stock identifier, linked culture dates or a run manifest would resolve whether they drew on common starting granules. Treat upstream stock independence as unresolved."
+    },
+    {
+      "id": "STU-050",
+      "publications": [
+        "SRC-012"
+      ],
+      "title": "Natural granule structure",
+      "system": "Yala Glacier ablation-zone cryoconite collected during the 1994 and 1996 field campaigns.",
+      "stage": "v0.3",
+      "boundary_status": "Morphology, sectioning and disrupted-sample microscopy of natural material. Sample identities across assays are unavailable."
+    },
+    {
+      "id": "STU-051",
+      "publications": [
+        "SRC-012"
+      ],
+      "title": "Field-pot sheet formation",
+      "system": "Two pots of mixed ground cryoconite exposed on Yala Glacier in 1996.",
+      "stage": "v0.3.1",
+      "boundary_status": "One pot per condition in one experiment. The attached sheet is a separate endpoint from the natural discrete bodies."
+    },
+    {
+      "id": "STU-052",
+      "publications": [
+        "SRC-012"
+      ],
+      "title": "Bulk cryoconite chemistry and filter spectra",
+      "system": "Cryoconite, windblown material and mineral fractions from the same field investigation.",
+      "stage": "v0.3",
+      "boundary_status": "Companion bulk material assays. Spectral and compositional measurements may share input material. Individual granules lack identifiers."
+    },
+    {
+      "id": "STU-053",
+      "publications": [
+        "SRC-012"
+      ],
+      "title": "Ice surface spectral albedo",
+      "system": "Cryoconite-covered and manually cleared ice at 5220 m, Yala Glacier.",
+      "stage": "v0.3",
+      "boundary_status": "Field surfaces rather than filter deposits or individual granules. This is one field campaign shared with the pot and material assays."
     }
   ],
   "observations": [
@@ -337973,7 +346075,7 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "id": "OBS-076",
       "study": "STU-020",
       "publication": "SRC-006",
-      "status": "pending",
+      "status": "contextual",
       "stage": "v0.3.2",
       "system": {
         "value": "Natural sunlight photo-SBR, existing aerobic bacterial seeds and later phototrophic granules",
@@ -338023,13 +346125,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "location": "Fig. 1A–B/a–b; publisher Morphological appearances preview"
       },
       "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Limited original figure/supplement verification; publication access remains partial. Not approved as comprehensive evidence."
+      "correction_status": "Limited original figure/supplement verification; publication access remains partial. Not approved as comprehensive evidence.",
+      "scope_reason": "Pre-existing nonphototrophic seed is the baseline comparator."
     },
     {
       "id": "OBS-077",
       "study": "STU-020",
       "publication": "SRC-006",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Natural sunlight photo-SBR, existing aerobic bacterial seeds and later phototrophic granules",
@@ -338078,14 +346181,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "value": "Photo scale bars are not particle-size distributions. Opened excerpts do not establish loading, fracture or persistence of a named body.",
         "location": "Fig. 1C–G/c–g; publisher Morphological appearances and Conclusions preview"
       },
-      "verification_record": "research/verification-batch-002.md",
+      "verification_record": "research/verification/verification-SRC-006.md",
       "correction_status": "Limited original figure/supplement verification; publication access remains partial. Not approved as comprehensive evidence."
     },
     {
       "id": "OBS-078",
       "study": "STU-021",
       "publication": "SRC-007",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Two high-rate algal ponds with separate settlers and return, monitored through two batch regimes and continuous operation",
@@ -338133,14 +346236,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "value": "Multiple sampled fields show physical aggregates, not sequences of one particle.",
         "location": "Official SI S2 and S9 A–C"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Limited original figure/supplement verification; publication access remains partial. Not approved as comprehensive evidence."
+      "verification_record": "research/verification/verification-SRC-007.md",
+      "correction_status": "Version 3 supplementary panels independently rechecked on 2 December 2026."
     },
     {
       "id": "OBS-079",
       "study": "STU-021",
       "publication": "SRC-007",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
         "value": "Two high-rate algal ponds with separate settlers and return, monitored through two batch regimes and continuous operation",
@@ -338188,14 +346291,14 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "value": "Bulk settleability, not particle strength.",
         "location": "Official SI S6"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Limited original figure/supplement verification; publication access remains partial. Not approved as comprehensive evidence."
+      "verification_record": "research/verification/verification-SRC-007.md",
+      "correction_status": "Version 3 supplementary panels independently rechecked on 2 December 2026."
     },
     {
       "id": "OBS-080",
       "study": "STU-021",
       "publication": "SRC-007",
-      "status": "pending",
+      "status": "contextual",
       "stage": "v0.3",
       "system": {
         "value": "Two high-rate algal ponds with separate settlers and return, monitored through two batch regimes and continuous operation",
@@ -338243,14 +346346,15 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "value": "Polymer content does not establish polymer-specific cohesion.",
         "location": "Official SI S5"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Limited original figure/supplement verification; publication access remains partial. Not approved as comprehensive evidence."
+      "verification_record": "research/verification/verification-SRC-007.md",
+      "correction_status": "Version 3 supplementary panels independently rechecked on 2 December 2026.",
+      "scope_reason": "The endpoint concerns phase-level biomass or water quality without an identified particle fraction."
     },
     {
       "id": "OBS-081",
       "study": "STU-021",
       "publication": "SRC-007",
-      "status": "pending",
+      "status": "contextual",
       "stage": "v0.3",
       "system": {
         "value": "Two high-rate algal ponds with separate settlers and return, monitored through two batch regimes and continuous operation",
@@ -338298,14 +346402,15 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "value": "Same sampling series as the protein assay, different endpoint.",
         "location": "Official SI S5"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Limited original figure/supplement verification; publication access remains partial. Not approved as comprehensive evidence."
+      "verification_record": "research/verification/verification-SRC-007.md",
+      "correction_status": "Version 3 supplementary panels independently rechecked on 2 December 2026.",
+      "scope_reason": "The endpoint concerns phase-level biomass or water quality without an identified particle fraction."
     },
     {
       "id": "OBS-082",
       "study": "STU-021",
       "publication": "SRC-007",
-      "status": "pending",
+      "status": "contextual",
       "stage": "v0.3",
       "system": {
         "value": "Two high-rate algal ponds with separate settlers and return, monitored through two batch regimes and continuous operation",
@@ -338353,8 +346458,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "value": "Pigment includes possible free cells and is not photosynthetic output.",
         "location": "Official SI S3"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Limited original figure/supplement verification; publication access remains partial. Not approved as comprehensive evidence."
+      "verification_record": "research/verification/verification-SRC-007.md",
+      "correction_status": "Version 3 supplementary panels independently rechecked on 2 December 2026.",
+      "scope_reason": "The endpoint concerns phase-level biomass or water quality without an identified particle fraction."
     },
     {
       "id": "OBS-083",
@@ -338408,8 +346514,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "value": "Treatment chemistry in mixed biomass, not particle-specific nitrogen processing.",
         "location": "Official SI S7A–C"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "scope_reason": "Bulk liquid chemistry without partitioned aggregate attribution; retained as context only."
+      "verification_record": "research/verification/verification-SRC-007.md",
+      "scope_reason": "The endpoint concerns phase-level biomass or water quality without an identified particle fraction.",
+      "correction_status": "Version 3 supplementary panels independently rechecked on 2 December 2026."
     },
     {
       "id": "OBS-084",
@@ -338463,8 +346570,9 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
         "value": "Reflects system chemistry rather than aggregate-specific respiration.",
         "location": "Official SI S8A–C"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "scope_reason": "Bulk liquid chemistry without partitioned aggregate attribution; retained as context only."
+      "verification_record": "research/verification/verification-SRC-007.md",
+      "scope_reason": "The endpoint concerns phase-level biomass or water quality without an identified particle fraction.",
+      "correction_status": "Version 3 supplementary panels independently rechecked on 2 December 2026."
     },
     {
       "id": "OBS-085",
@@ -343585,6 +351693,1951 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       },
       "verification_record": "research/verification/verification-SRC-017.md",
       "scope_reason": "The sampling method does not establish a separately measured granule fraction."
+    },
+    {
+      "id": "OBS-335",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Mixed liquor",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Suspended and volatile solids concentrations (mg/L) decline by day 7. The figure's ratio legend and right-hand axis invert the numerator and denominator.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Days 1, 3 and 7",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The plotted comparison is recoverable at the sampled population level. Sparse sampling limits temporal resolution.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "Bulk solids. Leave the conflicting ratio labels unresolved.",
+        "location": "Fig. 2A; publisher abstract and reactor description"
+      },
+      "scope_reason": "Bulk solids. Leave the conflicting ratio labels unresolved."
+    },
+    {
+      "id": "OBS-336",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Mixed sample, mg pigment/L",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Chlorophyll a, b and total chlorophyll concentrations differ across the three samples. Total chlorophyll is higher at day 7 than day 1.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Days 1, 3 and 7",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The plotted comparison is recoverable at the sampled population level. Sparse sampling limits temporal resolution.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "Pigment concentration per volume does not resolve oxygen production or a single granule.",
+        "location": "Fig. 2B; publisher abstract and reactor description"
+      },
+      "scope_reason": "Pigment concentration per volume does not resolve oxygen production or a single granule."
+    },
+    {
+      "id": "OBS-337",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Frequency distribution of sampled particle diameters (mm). The number of independent particles or reactors is unavailable.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Diameter histograms and fitted distributions shift toward smaller particles. Fitted means printed in the inset are 1.77, 1.39 and 1.27 mm.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Days 1, 3 and 7",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The plotted comparison is recoverable at the sampled population level. Sparse sampling limits temporal resolution.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "A shift in a distribution does not identify a split or match later particles to their parents.",
+        "location": "Fig. 3; publisher abstract and reactor description"
+      },
+      "verification_record": "research/verification/verification-SRC-006.md"
+    },
+    {
+      "id": "OBS-338",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Settling volume index at five minutes (mL/g) for the granular suspension",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "The index is higher at days 3 and 7 than day 1.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Days 1, 3 and 7",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The plotted comparison is recoverable at the sampled population level. Sparse sampling limits temporal resolution.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "Settling volume describes a suspension. It does not measure force at breakup.",
+        "location": "Fig. 4, left axis; publisher abstract and reactor description"
+      },
+      "verification_record": "research/verification/verification-SRC-006.md"
+    },
+    {
+      "id": "OBS-339",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Specific oxygen uptake per volatile suspended solids, mg O₂/(g MLVSS·h)",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Oxygen uptake increases across the sampled dates.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Days 1, 3 and 7",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The plotted comparison is recoverable at the sampled population level. Sparse sampling limits temporal resolution.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "The sampled biomass is the denominator. The displayed assay does not isolate a particular granule's respiration or photosynthesis.",
+        "location": "Fig. 4, right axis; publisher abstract and reactor description"
+      },
+      "scope_reason": "The sampled biomass is the denominator. The displayed assay does not isolate a particular granule's respiration or photosynthesis."
+    },
+    {
+      "id": "OBS-340",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Extracted polymer fractions in mg/g MLVSS",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Reported polysaccharide content is higher on days 3 and 7 than at baseline. The plotted protein-to-polysaccharide ratio falls.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Days 1, 3 and 7",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The plotted comparison is recoverable at the sampled population level. Sparse sampling limits temporal resolution.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "Extraction describes the sampled biomass. The plotted ratio cannot measure adhesive force.",
+        "location": "Fig. 5; publisher abstract and reactor description"
+      },
+      "scope_reason": "Extraction describes the sampled biomass. The plotted ratio cannot measure adhesive force."
+    },
+    {
+      "id": "OBS-341",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Three sample maps. Preparation and sampling dates need the primary caption or Methods.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Three fluorescence maps show spectral intensity versus excitation and emission wavelength (nm). The first panel uses a different colour scale.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Three panels. The image does not label their sampling days.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The displayed panels lack a verified date crosswalk.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "Panel brightness cannot quantify a change across different colour scales. Sample-specific attribution needs the full caption and Methods.",
+        "location": "Fig. 6A–C; publisher abstract and reactor description"
+      },
+      "scope_reason": "Panel brightness cannot quantify a change across different colour scales. Sample-specific attribution needs the full caption and Methods."
+    },
+    {
+      "id": "OBS-342",
+      "study": "STU-020",
+      "publication": "SRC-006",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "A photo-sequencing batch reactor seeded with aerobic bacterial granules and exposed to natural light.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "unit": {
+        "value": "Relative community abundance (%) in successive samples",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "parent_tracking": {
+        "value": "The series compares sampled material from the run without an individual parent identifier.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Bacterial profiles and the algal class composition are shown for days 3 and 7. The dominant algal class changes from Diatomea to Chlorophyceae.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "timing": {
+        "value": "Days 3 and 7",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "comparator": {
+        "value": "Successive sampling points in the same cultivation experiment; reactor replication and error-bar definitions unavailable.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "data": {
+        "value": "Published figure available as an image. Underlying measurements, sample crosswalk and redistribution terms for the values were not located.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "time_series": {
+        "value": "The plotted comparison is recoverable at the sampled population level. Sparse sampling limits temporal resolution.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material from an identified parent.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "interpretation_limit": {
+        "value": "Relative abundance has no absolute cell-count or individual-particle denominator.",
+        "location": "Fig. 7A–C; publisher abstract and reactor description"
+      },
+      "scope_reason": "Relative abundance has no absolute cell-count or individual-particle denominator."
+    },
+    {
+      "id": "OBS-295",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "Treatment-level summary of measured particles. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 2b, left axis"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Granule size in mm across four treatment summaries.",
+        "location": "Fig. 2b, left axis"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Fig. 2b, left axis"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 2b, left axis"
+      },
+      "time_series": {
+        "value": "Endpoint group comparison.",
+        "location": "Fig. 2b, left axis"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 2b, left axis"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md"
+    },
+    {
+      "id": "OBS-296",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "One displayed dish per treatment, containing multiple specimens. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Supplementary Fig. S2a1–a4"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Four dishes contain discrete dark bodies, with 10 mm scale bars.",
+        "location": "Supplementary Fig. S2a1–a4"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Supplementary Fig. S2a1–a4"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Supplementary Fig. S2a1–a4"
+      },
+      "time_series": {
+        "value": "Endpoint group comparison.",
+        "location": "Supplementary Fig. S2a1–a4"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Supplementary Fig. S2a1–a4"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md"
+    },
+    {
+      "id": "OBS-297",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "Selected fields at two imaging scales per treatment. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Supplementary Fig. S2b1–b4 and c1–c4"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Filaments in optical fields (50 µm bars) and textured surfaces in SEM fields (2 µm bars).",
+        "location": "Supplementary Fig. S2b1–b4 and c1–c4"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Supplementary Fig. S2b1–b4 and c1–c4"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Supplementary Fig. S2b1–b4 and c1–c4"
+      },
+      "time_series": {
+        "value": "Endpoint group comparison.",
+        "location": "Supplementary Fig. S2b1–b4 and c1–c4"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Supplementary Fig. S2b1–b4 and c1–c4"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md"
+    },
+    {
+      "id": "OBS-298",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "Settling measurement on a sludge sample. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 2b, right axis"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Five-minute sludge volume index in mL/g.",
+        "location": "Fig. 2b, right axis"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Fig. 2b, right axis"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 2b, right axis"
+      },
+      "time_series": {
+        "value": "Endpoint group comparison.",
+        "location": "Fig. 2b, right axis"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 2b, right axis"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-299",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "Treatment sludge per unit VSS. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 2a"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Protein and polysaccharide contents reported in mg/g volatile suspended solids (VSS).",
+        "location": "Fig. 2a"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Fig. 2a"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 2a"
+      },
+      "time_series": {
+        "value": "Endpoint group comparison.",
+        "location": "Fig. 2a"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 2a"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-300",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "Treatment sludge per unit VSS. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 2c–d"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Chlorophyll a and b and glycogen are reported in mg/g VSS.",
+        "location": "Fig. 2c–d"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Fig. 2c–d"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 2c–d"
+      },
+      "time_series": {
+        "value": "Endpoint group comparison.",
+        "location": "Fig. 2c–d"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 2c–d"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-301",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "Reactor influent/effluent and reactor chemistry. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 1a–d and supplementary Fig. S1"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "COD, ammonium-N, total nitrogen and phosphate-P removal efficiencies (%) in two operating windows. Supplementary Fig. S1 also shows reactor dissolved oxygen and pH.",
+        "location": "Fig. 1a–d and supplementary Fig. S1"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Fig. 1a–d and supplementary Fig. S1"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 1a–d and supplementary Fig. S1"
+      },
+      "time_series": {
+        "value": "Operating windows of days 1–7 and 8–21. Numerical source time series unavailable.",
+        "location": "Fig. 1a–d and supplementary Fig. S1"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 1a–d and supplementary Fig. S1"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-302",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "Sampled sludge community per treatment. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Figs. 3–5, supplementary Figs. S3–S4 and Table S1"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Taxon abundances, functional-gene representation and alpha diversity characterize treatment-level microbial communities.",
+        "location": "Figs. 3–5, supplementary Figs. S3–S4 and Table S1"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Figs. 3–5, supplementary Figs. S3–S4 and Table S1"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Figs. 3–5, supplementary Figs. S3–S4 and Table S1"
+      },
+      "time_series": {
+        "value": "Endpoint group comparison.",
+        "location": "Figs. 3–5, supplementary Figs. S3–S4 and Table S1"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Figs. 3–5, supplementary Figs. S3–S4 and Table S1"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-315",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "Treatment summary of sampled particles. Fig. 5b recaps the same experiment. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 1a and Fig. 5b"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "Initial 2.3 mm reference. Fig. 5b labels stirred endpoint sizes of 7.5, 5.4, 2.3 and 2.2 mm in order of increasing stirring speed. The unstirred material is labelled as agglomerated.",
+        "location": "Fig. 1a and Fig. 5b"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Fig. 1a and Fig. 5b"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 1a and Fig. 5b"
+      },
+      "time_series": {
+        "value": "Initial and endpoint samples are linked by treatment only.",
+        "location": "Fig. 1a and Fig. 5b"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 1a and Fig. 5b"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md"
+    },
+    {
+      "id": "OBS-316",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "Size and outline distribution of sampled particles per treatment. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 1b,d"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "Granule roundness and non-uniformity coefficient are unitless group summaries.",
+        "location": "Fig. 1b,d"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Fig. 1b,d"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 1b,d"
+      },
+      "time_series": {
+        "value": "Initial and endpoint samples are linked by treatment only.",
+        "location": "Fig. 1b,d"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 1b,d"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md"
+    },
+    {
+      "id": "OBS-317",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "One displayed set for initial material and one per endpoint group, with selected specimens and fields. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Supplementary Fig. S3a–f"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "Dishes of particles (20 mm bars), enlarged specimens (2 mm bars) and SEM fields (20 µm bars). The unstirred group has visibly agglomerated material.",
+        "location": "Supplementary Fig. S3a–f"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Supplementary Fig. S3a–f"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Supplementary Fig. S3a–f"
+      },
+      "time_series": {
+        "value": "Initial and endpoint samples are linked by treatment only.",
+        "location": "Supplementary Fig. S3a–f"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Supplementary Fig. S3a–f"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md"
+    },
+    {
+      "id": "OBS-318",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "Displayed fields from initial material and five treatment endpoints. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Supplementary Fig. S2a–f"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "Paired optical and red fluorescence fields with 50 µm bars show filaments in initial and endpoint samples.",
+        "location": "Supplementary Fig. S2a–f"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Supplementary Fig. S2a–f"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Supplementary Fig. S2a–f"
+      },
+      "time_series": {
+        "value": "Initial and endpoint samples are linked by treatment only.",
+        "location": "Supplementary Fig. S2a–f"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Supplementary Fig. S2a–f"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md"
+    },
+    {
+      "id": "OBS-319",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "Settling measurement on a sludge sample. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 1a, right axis"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "Five-minute sludge volume index. The published axis reads mg/L. Its dimensional meaning is unresolved.",
+        "location": "Fig. 1a, right axis"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Fig. 1a, right axis"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 1a, right axis"
+      },
+      "time_series": {
+        "value": "Initial and endpoint samples are linked by treatment only.",
+        "location": "Fig. 1a, right axis"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body. The right axis is labelled mg/L. Dimensional interpretation of SVI5 and comparison with mL/g are unresolved.",
+        "location": "Fig. 1a, right axis"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-320",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "Treatment-level sludge composition and derived ratios. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 1c and supplementary Fig. S4a–d"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "Chlorophyll, extracellular protein/polysaccharide and glycogen in mg/g VSS. Relative microalgal and bacterial content in percent. Fig. 1c reports pigment and microalgae-to-bacteria ratios.",
+        "location": "Fig. 1c and supplementary Fig. S4a–d"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Fig. 1c and supplementary Fig. S4a–d"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 1c and supplementary Fig. S4a–d"
+      },
+      "time_series": {
+        "value": "Initial and endpoint samples are linked by treatment only.",
+        "location": "Fig. 1c and supplementary Fig. S4a–d"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 1c and supplementary Fig. S4a–d"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-321",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "Reactor chemistry across five groups. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 2a–b"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "COD, ammonium-N and phosphate-P removal efficiencies (%) and pairwise treatment comparisons.",
+        "location": "Fig. 2a–b"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Fig. 2a–b"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 2a–b"
+      },
+      "time_series": {
+        "value": "Treatment distributions are displayed without identified parent-level timelines.",
+        "location": "Fig. 2a–b"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 2a–b"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-322",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "Community profile of initial or treatment sludge. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Figs. 3–5"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "Community taxon and gene abundance, with correlations and schematic interpretation.",
+        "location": "Figs. 3–5"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Figs. 3–5"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Figs. 3–5"
+      },
+      "time_series": {
+        "value": "Initial and endpoint samples are linked by treatment only.",
+        "location": "Figs. 3–5"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Figs. 3–5"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-270",
+      "study": "STU-050",
+      "publication": "SRC-012",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "Abundance and diameter",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "unit": {
+        "value": "Cryoconite volume fractions and a set of granule diameters",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Granules occupied 50–60% by volume. Diameters ranged from 0.1 to 3.0 mm, with mean 0.5 mm and SD 0.2 mm.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "comparator": {
+        "value": "Windblown material sampled from new snow lacked visible granules.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "interpretation_limit": {
+        "value": "The diameter denominator is unspecified. A cross-sectional size range cannot date formation.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md"
+    },
+    {
+      "id": "OBS-271",
+      "study": "STU-050",
+      "publication": "SRC-012",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "Resistance to disruption",
+        "location": "Results p. 117"
+      },
+      "unit": {
+        "value": "Field-collected granules",
+        "location": "Results p. 117"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Results p. 117"
+      },
+      "breakup": {
+        "value": "Manual crushing is described without a force or timing measurement.",
+        "location": "Results p. 117"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragment.",
+        "location": "Results p. 117"
+      },
+      "function": {
+        "value": "Shape persisted in rapidly flowing water. Finger pressure crushed the bodies.",
+        "location": "Results p. 117"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Results p. 117"
+      },
+      "comparator": {
+        "value": "Qualitative water movement versus manual compression.",
+        "location": "Results p. 117"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Results p. 117"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Results p. 117"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Results p. 117"
+      },
+      "interpretation_limit": {
+        "value": "No force, flow rate, exposure time or matched-specimen comparison.",
+        "location": "Results p. 117"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md"
+    },
+    {
+      "id": "OBS-272",
+      "study": "STU-050",
+      "publication": "SRC-012",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Pigment distribution",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "unit": {
+        "value": "Granule surface and cross-section",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Filament-associated fluorescence concentrated in a 30–100 µm peripheral band.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "comparator": {
+        "value": "Surface and interior of sections.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "interpretation_limit": {
+        "value": "Autofluorescence alone does not establish viability, an oxygen gradient or metabolic activity.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md"
+    },
+    {
+      "id": "OBS-273",
+      "study": "STU-050",
+      "publication": "SRC-012",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "Layer frequency and thickness",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "unit": {
+        "value": "Forty sectioned granules examined for layering",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Thirty sections showed layering. The reported outer-layer thickness was 406 ± 32 µm (SE).",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "comparator": {
+        "value": "Authors compared natural layers with the independently grown pot sheet.",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "interpretation_limit": {
+        "value": "Number of thickness readings is unspecified. The authors inferred annual accretion from the comparison.",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md"
+    },
+    {
+      "id": "OBS-274",
+      "study": "STU-050",
+      "publication": "SRC-012",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "Inclusions and partial splits",
+        "location": "Results p. 119"
+      },
+      "unit": {
+        "value": "Cross-sections of large granules and observed shapes of 2–3 mm granules",
+        "location": "Results p. 119"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Results p. 119"
+      },
+      "breakup": {
+        "value": "Partial splits observed at inspection. No complete event sequence.",
+        "location": "Results p. 119"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragment.",
+        "location": "Results p. 119"
+      },
+      "function": {
+        "value": "Some bodies above 1.5 mm enclosed smaller bodies. Partially split forms occurred in the 2–3 mm class.",
+        "location": "Results p. 119"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Results p. 119"
+      },
+      "comparator": {
+        "value": "Size classes, without per-class counts.",
+        "location": "Results p. 119"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Results p. 119"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Results p. 119"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Results p. 119"
+      },
+      "interpretation_limit": {
+        "value": "Fusion and a maximum size are interpretations. The paper does not identify a split time or tracked offspring.",
+        "location": "Results p. 119"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md"
+    },
+    {
+      "id": "OBS-275",
+      "study": "STU-050",
+      "publication": "SRC-012",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Microscopy of microbiota",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "unit": {
+        "value": "Ultrasonicated material and separately prepared SEM specimens",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "breakup": {
+        "value": "Ultrasonication disrupted material before fluorescent microscopy.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragment.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "function": {
+        "value": "Filaments carried associated bacteria. The authors described mucus-like surface material.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "comparator": {
+        "value": "Fluorescent and electron microscopy with different preparations.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "interpretation_limit": {
+        "value": "Microscopy identifies association. Sample preparation precludes attribution of maintained function to a particular fragment.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md"
+    },
+    {
+      "id": "OBS-276",
+      "study": "STU-051",
+      "publication": "SRC-012",
+      "status": "approved",
+      "stage": "v0.3.1",
+      "system": {
+        "value": "Pot sheet formation and thickness",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "unit": {
+        "value": "One untreated pot and one copper-inhibited pot. The control sheet supplied 39 thickness measurements.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "parent_tracking": {
+        "value": "Mixed ground starting material has no granule or fragment identifiers.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "breakup": {
+        "value": "Ground mixed starting material. The final control sheet broke during handling (Fig. 8 caption).",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragment.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "function": {
+        "value": "A sheet attached to the untreated pot bottom and had a filament-rich surface. Its thickness was 430 ± 69 µm (SE). The inhibited pot retained loose material.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "timing": {
+        "value": "25 May to 30 September 1996. End-of-season inspection.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "comparator": {
+        "value": "Concurrent inhibited pot.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "time_series": {
+        "value": "One endpoint per treatment.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "interpretation_limit": {
+        "value": "The 39 readings do not replicate the pot treatment. Attached growth from a ground mixture cannot establish recovery of a granule fragment.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md"
+    },
+    {
+      "id": "OBS-277",
+      "study": "STU-052",
+      "publication": "SRC-012",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "Bulk organic matter and elemental composition",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "unit": {
+        "value": "Bulk dry material from cryoconite and windblown deposits",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Organic matter averaged 7.8% in cryoconite against 1.8% in windblown material. Their respective C/N ratios by mass were 10.0 and 14.5.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "comparator": {
+        "value": "Windblown material from new snow.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "interpretation_limit": {
+        "value": "The C/N uncertainty (SE 0.1, n = 3) pertains to cryoconite. Bulk composition is indirect evidence about decomposition.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md",
+      "scope_reason": "Verified as a reported bulk material, filter or ice-surface comparison. The measured unit is external to the granule-level series."
+    },
+    {
+      "id": "OBS-278",
+      "study": "STU-052",
+      "publication": "SRC-012",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "Humic fraction",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "unit": {
+        "value": "Bulk cryoconite extract",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Humic acid corresponded to approximately 11% of total cryoconite carbon.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "comparator": {
+        "value": "No experimentally matched granule or surface treatment.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "interpretation_limit": {
+        "value": "Endpoint chemistry does not identify when or where the compounds formed.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md",
+      "scope_reason": "Verified as a reported bulk material, filter or ice-surface comparison. The measured unit is external to the granule-level series."
+    },
+    {
+      "id": "OBS-279",
+      "study": "STU-052",
+      "publication": "SRC-012",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "Filter spectral albedo",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "unit": {
+        "value": "Ground cryoconite and comparison material on filters",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "breakup": {
+        "value": "Grinding prepared materials for filter measurements.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragment.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "function": {
+        "value": "Mean reflectance across 350–950 nm was 6.5% for cryoconite, 22.3% for its mineral fraction and 15.8% for windblown material.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "comparator": {
+        "value": "Oxidized mineral fraction and windblown deposit.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "interpretation_limit": {
+        "value": "Ground filter deposits remove the original spatial arrangement. Wavelength is the horizontal dimension.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md",
+      "scope_reason": "Verified as a reported bulk material, filter or ice-surface comparison. The measured unit is external to the granule-level series."
+    },
+    {
+      "id": "OBS-280",
+      "study": "STU-053",
+      "publication": "SRC-012",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "Field ice spectral albedo",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "unit": {
+        "value": "Means over five ice surfaces, with and without cryoconite",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "The authors describe ice bearing cryoconite as having approximately 20–40% lower albedo than cleared ice.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "timing": {
+        "value": "30 September 1996.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "comparator": {
+        "value": "Ice cleared of cryoconite on the glacier.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "interpretation_limit": {
+        "value": "The report does not establish paired surface identities. The earlier threefold melt-rate comparison is attributed to a 1993 publication.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md",
+      "scope_reason": "Verified as a reported bulk material, filter or ice-surface comparison. The measured unit is external to the granule-level series."
     }
   ],
   "import_log": [

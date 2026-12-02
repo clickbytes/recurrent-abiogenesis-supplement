@@ -1,0 +1,505 @@
+{
+  "publications": [
+    {
+      "id": "SRC-019",
+      "candidate": "CAN-098",
+      "status": "approved",
+      "related_publications": [
+        "SRC-018"
+      ],
+      "citation": "Wang C, Ji B, Li A, Zhang X, Liu Y (2025). Shear-driven stirring optimization modulates microbial synergy for robust structural-metabolic performance in microalgal-bacterial granular sludge systems. Bioresource Technology, 132944.",
+      "canonical_url": "https://doi.org/10.1016/j.biortech.2025.132944",
+      "version": "Journal version of record.",
+      "first_public_publication_date_located": "2025-07-07",
+      "peer_review": "peer-reviewed research article",
+      "language": "English",
+      "pmid": "40633698",
+      "access": "Inspected main Figs. 1–5, supplementary legends and Table S1, and the original Figs. S2–S4 images. Complete main Methods and underlying numerical records were only partially accessible.",
+      "data_reuse": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+      "extractor": "reviewer B",
+      "s1": [
+        "**Start.** Supplementary Fig. S3a shows a dish of existing granules, an enlarged example and a surface SEM field. Fig. 1a marks the initial size at 2.3 mm.",
+        "**Formation.** The starting material already contains discrete bodies. The unstirred endpoint shows irregular agglomerations, while the stirred endpoints show distinct particles of different sizes. The images do not link particular bodies between times.",
+        "**Cohesion.** The treatment applies reactor stirring. Table S1 calculates hydraulic shear for four stirred groups. Particle shape and size quantify the population response. No rupture force is measured for an individual granule.",
+        "**Persistence.** Initial and endpoint material share filamentous features in optical fields. Endpoint size near the initial reference in some treatments permits a population comparison only.",
+        "**Breakup.** The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "**Discrimination.** A linked parent, a dated split and function measured before and after separation in retained and rearranged material from that parent would discriminate inheritance from replacement."
+      ],
+      "verification": {
+        "reviewer": "reviewer A",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-019.md",
+        "evidence_locations": [
+          "Original Figs. 1–5, native supplementary figures and Table S1. See per-series verification."
+        ]
+      }
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-056",
+      "publications": [
+        "SRC-019"
+      ],
+      "title": "Microalgal–bacterial granular sludge in a stirring comparison",
+      "system": "Microalgal–bacterial granular sludge in a stirring comparison.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "One experimental comparison. The two experiments share investigators A. Li and B. Ji. They compare different interventions and display different groups. A stock identifier, linked culture dates or a run manifest would resolve whether they drew on common starting granules. Treat upstream stock independence as unresolved."
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-315",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "Treatment summary of sampled particles. Fig. 5b recaps the same experiment. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 1a and Fig. 5b"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "Initial 2.3 mm reference. Fig. 5b labels stirred endpoint sizes of 7.5, 5.4, 2.3 and 2.2 mm in order of increasing stirring speed. The unstirred material is labelled as agglomerated.",
+        "location": "Fig. 1a and Fig. 5b"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Fig. 1a and Fig. 5b"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 1a and Fig. 5b"
+      },
+      "time_series": {
+        "value": "Initial and endpoint samples are linked by treatment only.",
+        "location": "Fig. 1a and Fig. 5b"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 1a and Fig. 5b"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md"
+    },
+    {
+      "id": "OBS-316",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "Size and outline distribution of sampled particles per treatment. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 1b,d"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "Granule roundness and non-uniformity coefficient are unitless group summaries.",
+        "location": "Fig. 1b,d"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Fig. 1b,d"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 1b,d"
+      },
+      "time_series": {
+        "value": "Initial and endpoint samples are linked by treatment only.",
+        "location": "Fig. 1b,d"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 1b,d"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md"
+    },
+    {
+      "id": "OBS-317",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "One displayed set for initial material and one per endpoint group, with selected specimens and fields. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Supplementary Fig. S3a–f"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "Dishes of particles (20 mm bars), enlarged specimens (2 mm bars) and SEM fields (20 µm bars). The unstirred group has visibly agglomerated material.",
+        "location": "Supplementary Fig. S3a–f"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Supplementary Fig. S3a–f"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Supplementary Fig. S3a–f"
+      },
+      "time_series": {
+        "value": "Initial and endpoint samples are linked by treatment only.",
+        "location": "Supplementary Fig. S3a–f"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Supplementary Fig. S3a–f"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md"
+    },
+    {
+      "id": "OBS-318",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "Displayed fields from initial material and five treatment endpoints. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Supplementary Fig. S2a–f"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "Paired optical and red fluorescence fields with 50 µm bars show filaments in initial and endpoint samples.",
+        "location": "Supplementary Fig. S2a–f"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Supplementary Fig. S2a–f"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Supplementary Fig. S2a–f"
+      },
+      "time_series": {
+        "value": "Initial and endpoint samples are linked by treatment only.",
+        "location": "Supplementary Fig. S2a–f"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Supplementary Fig. S2a–f"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md"
+    },
+    {
+      "id": "OBS-319",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "Settling measurement on a sludge sample. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 1a, right axis"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "Five-minute sludge volume index. The published axis reads mg/L. Its dimensional meaning is unresolved.",
+        "location": "Fig. 1a, right axis"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Fig. 1a, right axis"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 1a, right axis"
+      },
+      "time_series": {
+        "value": "Initial and endpoint samples are linked by treatment only.",
+        "location": "Fig. 1a, right axis"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body. The right axis is labelled mg/L. Dimensional interpretation of SVI5 and comparison with mL/g are unresolved.",
+        "location": "Fig. 1a, right axis"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-320",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "Treatment-level sludge composition and derived ratios. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 1c and supplementary Fig. S4a–d"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "Chlorophyll, extracellular protein/polysaccharide and glycogen in mg/g VSS. Relative microalgal and bacterial content in percent. Fig. 1c reports pigment and microalgae-to-bacteria ratios.",
+        "location": "Fig. 1c and supplementary Fig. S4a–d"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Fig. 1c and supplementary Fig. S4a–d"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 1c and supplementary Fig. S4a–d"
+      },
+      "time_series": {
+        "value": "Initial and endpoint samples are linked by treatment only.",
+        "location": "Fig. 1c and supplementary Fig. S4a–d"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 1c and supplementary Fig. S4a–d"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-321",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "Reactor chemistry across five groups. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 2a–b"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "COD, ammonium-N and phosphate-P removal efficiencies (%) and pairwise treatment comparisons.",
+        "location": "Fig. 2a–b"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Fig. 2a–b"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 2a–b"
+      },
+      "time_series": {
+        "value": "Treatment distributions are displayed without identified parent-level timelines.",
+        "location": "Fig. 2a–b"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 2a–b"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-322",
+      "study": "STU-056",
+      "publication": "SRC-019",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a stirring comparison.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "unit": {
+        "value": "Community profile of initial or treatment sludge. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Figs. 3–5"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "breakup": {
+        "value": "The smallest stirred endpoint classes are compatible with several histories, including size selection and breakup. No panel records a split in an identified parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "function": {
+        "value": "Community taxon and gene abundance, with correlations and schematic interpretation.",
+        "location": "Figs. 3–5"
+      },
+      "timing": {
+        "value": "Initial material and treatment endpoints in supplementary Figs. S2–S3. Elapsed time for the endpoint was unresolved in the accessible material.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "comparator": {
+        "value": "Unstirred and four stirred groups (0, 130, 170, 210 and 250 rpm).",
+        "location": "Figs. 3–5"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies reactor-level calculated shear values in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Figs. 3–5"
+      },
+      "time_series": {
+        "value": "Initial and endpoint samples are linked by treatment only.",
+        "location": "Figs. 3–5"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 1 and supplementary Figs. S2–S3"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Figs. 3–5"
+      },
+      "verification_record": "research/verification/verification-SRC-019.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    }
+  ]
+}

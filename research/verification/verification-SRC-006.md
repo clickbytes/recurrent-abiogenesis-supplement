@@ -1,0 +1,17 @@
+# SRC-006 · Independent figure verification
+
+Reviewer C, 2 December 2026. I opened the publisher's article excerpts for the reactor, morphology and conclusions, checked the authors’ abstract, and downloaded and visually inspected Elsevier's native Figs. 1–8. I also checked the inset of the publisher's full-resolution Fig. 3. STU-020 comprises one reactor investigation. [Article](https://www.sciencedirect.com/science/article/pii/S0304389418305818) · [Access recheck](../access-recheck-006-008.md)
+
+| Rows | Primary evidence and independent determination |
+| --- | --- |
+| OBS-076–077 | Fig. 1 identifies days 1, 3 and 7. A–B/a–b show the seed, C–D/c–d the intervening sample and E–G/e–g the final sample. Day 1 is the v0.3.2 comparator; days 3 and 7 support v0.3 morphology. The continuous trajectory of a particular granule is unknown. [Fig. 1](https://ars.els-cdn.com/content/image/1-s2.0-S0304389418305818-gr1.jpg) |
+| OBS-335–336 | Both mixed-liquor solids measures decline by day 7. In Fig. 2A the legend reads MLSS/MLVSS and the right axis reads MLVSS/MLSS (%). Withhold numerical interpretation of that ratio. Panel B identifies chlorophyll a, b and total concentrations, with higher total pigment on day 7 than day 1. [Fig. 2](https://ars.els-cdn.com/content/image/1-s2.0-S0304389418305818-gr2.jpg) |
+| OBS-337 | The printed model inset gives means of 1.77, 1.39 and 1.27 mm for days 1, 3 and 7 respectively. The SD row reads 0.47, 0.38 and 0.35. The fitted size distributions supply neither event rates nor particle lineage. [Full-resolution Fig. 3](https://ars.els-cdn.com/content/image/1-s2.0-S0304389418305818-gr3_lrg.jpg) |
+| OBS-338–339 | SVI₅ (mL/g) is higher on days 3 and 7 than at baseline. Specific oxygen uptake, normalised by MLVSS and time, increases over the three dates. Each measurement applies to sampled biomass. [Fig. 4](https://ars.els-cdn.com/content/image/1-s2.0-S0304389418305818-gr4.jpg) |
+| OBS-340 | Polysaccharides increase after day 1, while the ratio of protein to polysaccharide decreases. These are composition measurements. [Fig. 5](https://ars.els-cdn.com/content/image/1-s2.0-S0304389418305818-gr5.jpg) |
+| OBS-341 | Panels A–C contain excitation/emission maps. A has a scale maximum of 8000, B and C of 120000. Only the presence of the maps, axes and differing scales is verified. Dates, extraction procedure, panel-to-sample mapping and fluorophore identity require a complete caption or methods. [Fig. 6](https://ars.els-cdn.com/content/image/1-s2.0-S0304389418305818-gr6.jpg) |
+| OBS-342 | Panels A–C show community fractions for days 3 and 7. Panel C shifts from Diatomea predominance to Chlorophyceae predominance, consistent with the authors’ abstract. Replicate and absolute-abundance data were unavailable. [Fig. 7](https://ars.els-cdn.com/content/image/1-s2.0-S0304389418305818-gr7.jpg) |
+
+Fig. 8 illustrates a proposed sequence. Its arrows do not document tracking, a rupture or a post-breakup function. [Fig. 8](https://ars.els-cdn.com/content/image/1-s2.0-S0304389418305818-gr8.jpg)
+
+I approve the ten observation rows within these limits, with OBS-076 retained as a contextual baseline. For OBS-341 use “three sample maps” in the unit field until the extraction procedure is verified. The source access statement and the fourth S1 answer should record that the primary oxygen-uptake plot was recovered and visually checked. The main article methods, raw measurements, replicate structure and underlying sample identities remain incompletely accessible.

@@ -1,0 +1,506 @@
+{
+  "publications": [
+    {
+      "id": "SRC-018",
+      "candidate": "CAN-096",
+      "status": "approved",
+      "related_publications": [
+        "SRC-019"
+      ],
+      "citation": "Shi Y, Zuo S, Zhang Z, Li A, Ji B (2025). Mechanistic insights into nitrogen source influence on microalgal-bacterial granular sludge: Community dynamics and metabolic functions. Bioresource Technology, 132895.",
+      "canonical_url": "https://doi.org/10.1016/j.biortech.2025.132895",
+      "version": "Journal version of record.",
+      "first_public_publication_date_located": "2025-06-26",
+      "peer_review": "peer-reviewed research article",
+      "language": "English",
+      "pmid": "40581059",
+      "access": "Inspected main Figs. 1–5, supplementary legends and Table S1, and the original Fig. S2 image. Complete main Methods and underlying numerical records were only partially accessible.",
+      "data_reuse": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+      "extractor": "reviewer B",
+      "s1": [
+        "**Start.** The source compares sludge across four nitrogen feeds. Initial granule size, stock identity and individual histories are unresolved.",
+        "**Formation.** Endpoint images establish that bounded bodies occurred in every group. The observations begin too late to identify the assembly history of an individual granule.",
+        "**Cohesion.** The harvested granules retain visible boundaries and show filamentous material. Bulk extracellular polymer measurements and surface fields alone do not measure bond strength.",
+        "**Persistence.** Reactor pollutant removal is compared in two time windows. Endpoint structure and bulk composition cannot identify which granule persisted.",
+        "**Breakup.** The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "**Discrimination.** A linked parent, a dated split and function measured before and after separation in retained and rearranged material from that parent would discriminate inheritance from replacement."
+      ],
+      "verification": {
+        "reviewer": "reviewer A",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-018.md",
+        "evidence_locations": [
+          "Original Figs. 1–5, native supplementary figures and Table S1. See per-series verification."
+        ]
+      }
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-054",
+      "publications": [
+        "SRC-018"
+      ],
+      "title": "Microalgal–bacterial granular sludge in a nitrogen-source comparison",
+      "system": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "One experimental comparison. The two experiments share investigators A. Li and B. Ji. They compare different interventions and display different groups. A stock identifier, linked culture dates or a run manifest would resolve whether they drew on common starting granules. Treat upstream stock independence as unresolved."
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-295",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "Treatment-level summary of measured particles. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 2b, left axis"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Granule size in mm across four treatment summaries.",
+        "location": "Fig. 2b, left axis"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Fig. 2b, left axis"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 2b, left axis"
+      },
+      "time_series": {
+        "value": "Endpoint group comparison.",
+        "location": "Fig. 2b, left axis"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 2b, left axis"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md"
+    },
+    {
+      "id": "OBS-296",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "One displayed dish per treatment, containing multiple specimens. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Supplementary Fig. S2a1–a4"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Four dishes contain discrete dark bodies, with 10 mm scale bars.",
+        "location": "Supplementary Fig. S2a1–a4"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Supplementary Fig. S2a1–a4"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Supplementary Fig. S2a1–a4"
+      },
+      "time_series": {
+        "value": "Endpoint group comparison.",
+        "location": "Supplementary Fig. S2a1–a4"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Supplementary Fig. S2a1–a4"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md"
+    },
+    {
+      "id": "OBS-297",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "Selected fields at two imaging scales per treatment. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Supplementary Fig. S2b1–b4 and c1–c4"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Filaments in optical fields (50 µm bars) and textured surfaces in SEM fields (2 µm bars).",
+        "location": "Supplementary Fig. S2b1–b4 and c1–c4"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Supplementary Fig. S2b1–b4 and c1–c4"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Supplementary Fig. S2b1–b4 and c1–c4"
+      },
+      "time_series": {
+        "value": "Endpoint group comparison.",
+        "location": "Supplementary Fig. S2b1–b4 and c1–c4"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Supplementary Fig. S2b1–b4 and c1–c4"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md"
+    },
+    {
+      "id": "OBS-298",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "Settling measurement on a sludge sample. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 2b, right axis"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Five-minute sludge volume index in mL/g.",
+        "location": "Fig. 2b, right axis"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Fig. 2b, right axis"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 2b, right axis"
+      },
+      "time_series": {
+        "value": "Endpoint group comparison.",
+        "location": "Fig. 2b, right axis"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 2b, right axis"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-299",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "Treatment sludge per unit VSS. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 2a"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Protein and polysaccharide contents reported in mg/g volatile suspended solids (VSS).",
+        "location": "Fig. 2a"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Fig. 2a"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 2a"
+      },
+      "time_series": {
+        "value": "Endpoint group comparison.",
+        "location": "Fig. 2a"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 2a"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-300",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "Treatment sludge per unit VSS. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 2c–d"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Chlorophyll a and b and glycogen are reported in mg/g VSS.",
+        "location": "Fig. 2c–d"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Fig. 2c–d"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 2c–d"
+      },
+      "time_series": {
+        "value": "Endpoint group comparison.",
+        "location": "Fig. 2c–d"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 2c–d"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-301",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "Reactor influent/effluent and reactor chemistry. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Fig. 1a–d and supplementary Fig. S1"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "COD, ammonium-N, total nitrogen and phosphate-P removal efficiencies (%) in two operating windows. Supplementary Fig. S1 also shows reactor dissolved oxygen and pH.",
+        "location": "Fig. 1a–d and supplementary Fig. S1"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Fig. 1a–d and supplementary Fig. S1"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Fig. 1a–d and supplementary Fig. S1"
+      },
+      "time_series": {
+        "value": "Operating windows of days 1–7 and 8–21. Numerical source time series unavailable.",
+        "location": "Fig. 1a–d and supplementary Fig. S1"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Fig. 1a–d and supplementary Fig. S1"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    },
+    {
+      "id": "OBS-302",
+      "study": "STU-054",
+      "publication": "SRC-018",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge in a nitrogen-source comparison.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "unit": {
+        "value": "Sampled sludge community per treatment. Independent reactor replication and specimen-to-reactor mapping are unresolved.",
+        "location": "Figs. 3–5, supplementary Figs. S3–S4 and Table S1"
+      },
+      "parent_tracking": {
+        "value": "No individual body linked across sampling times.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "The published panels do not identify a parent, a split time or the fate of a daughter body.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "fragment_identity": {
+        "value": "No fragment-to-parent map.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Taxon abundances, functional-gene representation and alpha diversity characterize treatment-level microbial communities.",
+        "location": "Figs. 3–5, supplementary Figs. S3–S4 and Table S1"
+      },
+      "timing": {
+        "value": "End of the 21-day experiment for sampled granules. Fig. 1 splits the reactor chemistry into days 1–7 and 8–21.",
+        "location": "Fig. 2 and supplementary Fig. S2 and Fig. 1"
+      },
+      "comparator": {
+        "value": "Organic nitrogen (ON), IN/ON ratios of 2.5 and 3.5, and inorganic nitrogen (IN).",
+        "location": "Figs. 3–5, supplementary Figs. S3–S4 and Table S1"
+      },
+      "data": {
+        "value": "Public figure panels and the journal supplement are accessible. The supplement supplies four endpoint alpha-diversity index values per index in Table S1. Raw particle measurements, source time-series files, a sample manifest and a data-reuse licence were not located. A public release or author-on-request statement for the underlying data was not verified.",
+        "location": "Journal supplement and Figs. 3–5, supplementary Figs. S3–S4 and Table S1"
+      },
+      "time_series": {
+        "value": "Endpoint group comparison.",
+        "location": "Figs. 3–5, supplementary Figs. S3–S4 and Table S1"
+      },
+      "within_parent": {
+        "value": "No paired assessment of retained and rearranged material from one parent.",
+        "location": "Fig. 2 and supplementary Fig. S2"
+      },
+      "interpretation_limit": {
+        "value": "The measurements support treatment-level comparisons. Reactor performance, bulk chemistry and community profiles cannot establish functional activity in any individual photographed body.",
+        "location": "Figs. 3–5, supplementary Figs. S3–S4 and Table S1"
+      },
+      "verification_record": "research/verification/verification-SRC-018.md",
+      "scope_reason": "Sludge- or reactor-level comparison. Particle-specific attribution is unresolved."
+    }
+  ]
+}

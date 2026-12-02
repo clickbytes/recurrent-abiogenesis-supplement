@@ -1,0 +1,693 @@
+{
+  "publications": [
+    {
+      "id": "SRC-012",
+      "candidate": "CAN-2525",
+      "status": "partial",
+      "citation": "Takeuchi, N., Kohshima, S., and Seko, K. (2001). Structure, Formation, and Darkening Process of Albedo-reducing Material (Cryoconite) on a Himalayan Glacier: A Granular Algal Mat Growing on the Glacier. Arctic, Antarctic, and Alpine Research 33(2), 115–122.",
+      "canonical_url": "https://doi.org/10.1080/15230430.2001.12003413",
+      "related_publications": [],
+      "version": "Journal version of record in the May 2001 issue. Retrospective online posting in 2018.",
+      "peer_review": "peer-reviewed research article",
+      "language": "English",
+      "access": "Reviewer C read the journal PDF text and captions and checked them against the paginated coauthor-uploaded scan. Direct requests to the author copy and JSTOR returned HTTP 403 and 429 respectively. Native figure pixels, supplementary data and specimen-level records were unavailable.",
+      "data_reuse": "Publisher rights apply. No permission for redistribution of figures or raw data established.",
+      "extractor": "reviewer C",
+      "s1": [
+        "**Start.** Natural granules were already present in material collected at 5150 m on Yala Glacier, Nepal. Windblown particles from fresh snow provide a separate environmental comparison. The pot experiment began with mixed, ground cryoconite (pp. 116–117).",
+        "**Formation.** Layering and smaller inclusions in cross-sections support hypotheses about enlargement and fusion. No observed pair of bodies was followed through fusion. The controlled field endpoint was a bottom-attached sheet (pp. 118–120, Figs. 5, 8).",
+        "**Cohesion.** Granules retained shape in flowing water and could be crushed manually. Microscopy locates filamentous cells and mucus-like material. Their mechanical contributions were not measured separately (pp. 117–119, Figs. 3–7).",
+        "**Persistence.** The May-to-September pot interval bounds sheet formation. Natural outer-layer thickness resembles the experimental sheet thickness, but the tissue comparison cannot date individual granules or establish annual radial growth (pp. 118–120).",
+        "**Breakup.** Partial splits in larger field granules lack event timing and daughter identities. Grinding pooled the pot starting material, and handling fragmented the final control sheet. No fragment was followed for physiological function (pp. 116–120, Fig. 8 caption).",
+        "**Discriminating observation.** Track individually identified natural granules before a split and repeatedly measure matched retained and rearranged portions for structure and physiological activity. Such measurements would distinguish persistence of an identified fragment from assembly in pooled material. [Q-001](Q-001.md)"
+      ],
+      "verification": {
+        "reviewer": "reviewer B",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-012.md",
+        "evidence_locations": [
+          "Printed Methods and Results pp. 116–120, independently checked in publisher and author copies. Figure pixels unavailable."
+        ],
+        "approved_series": [
+          "OBS-270",
+          "OBS-271",
+          "OBS-273",
+          "OBS-274",
+          "OBS-276"
+        ]
+      }
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-050",
+      "publications": [
+        "SRC-012"
+      ],
+      "title": "Natural granule structure",
+      "system": "Yala Glacier ablation-zone cryoconite collected during the 1994 and 1996 field campaigns.",
+      "stage": "v0.3",
+      "boundary_status": "Morphology, sectioning and disrupted-sample microscopy of natural material. Sample identities across assays are unavailable."
+    },
+    {
+      "id": "STU-051",
+      "publications": [
+        "SRC-012"
+      ],
+      "title": "Field-pot sheet formation",
+      "system": "Two pots of mixed ground cryoconite exposed on Yala Glacier in 1996.",
+      "stage": "v0.3.1",
+      "boundary_status": "One pot per condition in one experiment. The attached sheet is a separate endpoint from the natural discrete bodies."
+    },
+    {
+      "id": "STU-052",
+      "publications": [
+        "SRC-012"
+      ],
+      "title": "Bulk cryoconite chemistry and filter spectra",
+      "system": "Cryoconite, windblown material and mineral fractions from the same field investigation.",
+      "stage": "v0.3",
+      "boundary_status": "Companion bulk material assays. Spectral and compositional measurements may share input material. Individual granules lack identifiers."
+    },
+    {
+      "id": "STU-053",
+      "publications": [
+        "SRC-012"
+      ],
+      "title": "Ice surface spectral albedo",
+      "system": "Cryoconite-covered and manually cleared ice at 5220 m, Yala Glacier.",
+      "stage": "v0.3",
+      "boundary_status": "Field surfaces rather than filter deposits or individual granules. This is one field campaign shared with the pot and material assays."
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-270",
+      "study": "STU-050",
+      "publication": "SRC-012",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "Abundance and diameter",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "unit": {
+        "value": "Cryoconite volume fractions and a set of granule diameters",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Granules occupied 50–60% by volume. Diameters ranged from 0.1 to 3.0 mm, with mean 0.5 mm and SD 0.2 mm.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "comparator": {
+        "value": "Windblown material sampled from new snow lacked visible granules.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "interpretation_limit": {
+        "value": "The diameter denominator is unspecified. A cross-sectional size range cannot date formation.",
+        "location": "Fig. 3 and Results p. 117"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md"
+    },
+    {
+      "id": "OBS-271",
+      "study": "STU-050",
+      "publication": "SRC-012",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "Resistance to disruption",
+        "location": "Results p. 117"
+      },
+      "unit": {
+        "value": "Field-collected granules",
+        "location": "Results p. 117"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Results p. 117"
+      },
+      "breakup": {
+        "value": "Manual crushing is described without a force or timing measurement.",
+        "location": "Results p. 117"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragment.",
+        "location": "Results p. 117"
+      },
+      "function": {
+        "value": "Shape persisted in rapidly flowing water. Finger pressure crushed the bodies.",
+        "location": "Results p. 117"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Results p. 117"
+      },
+      "comparator": {
+        "value": "Qualitative water movement versus manual compression.",
+        "location": "Results p. 117"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Results p. 117"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Results p. 117"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Results p. 117"
+      },
+      "interpretation_limit": {
+        "value": "No force, flow rate, exposure time or matched-specimen comparison.",
+        "location": "Results p. 117"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md"
+    },
+    {
+      "id": "OBS-272",
+      "study": "STU-050",
+      "publication": "SRC-012",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Pigment distribution",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "unit": {
+        "value": "Granule surface and cross-section",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Filament-associated fluorescence concentrated in a 30–100 µm peripheral band.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "comparator": {
+        "value": "Surface and interior of sections.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "interpretation_limit": {
+        "value": "Autofluorescence alone does not establish viability, an oxygen gradient or metabolic activity.",
+        "location": "Fig. 4a–b p. 118 and Results p. 117"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md"
+    },
+    {
+      "id": "OBS-273",
+      "study": "STU-050",
+      "publication": "SRC-012",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "Layer frequency and thickness",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "unit": {
+        "value": "Forty sectioned granules examined for layering",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Thirty sections showed layering. The reported outer-layer thickness was 406 ± 32 µm (SE).",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "comparator": {
+        "value": "Authors compared natural layers with the independently grown pot sheet.",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "interpretation_limit": {
+        "value": "Number of thickness readings is unspecified. The authors inferred annual accretion from the comparison.",
+        "location": "Fig. 5 p. 118 and Results p. 119"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md"
+    },
+    {
+      "id": "OBS-274",
+      "study": "STU-050",
+      "publication": "SRC-012",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "Inclusions and partial splits",
+        "location": "Results p. 119"
+      },
+      "unit": {
+        "value": "Cross-sections of large granules and observed shapes of 2–3 mm granules",
+        "location": "Results p. 119"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Results p. 119"
+      },
+      "breakup": {
+        "value": "Partial splits observed at inspection. No complete event sequence.",
+        "location": "Results p. 119"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragment.",
+        "location": "Results p. 119"
+      },
+      "function": {
+        "value": "Some bodies above 1.5 mm enclosed smaller bodies. Partially split forms occurred in the 2–3 mm class.",
+        "location": "Results p. 119"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Results p. 119"
+      },
+      "comparator": {
+        "value": "Size classes, without per-class counts.",
+        "location": "Results p. 119"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Results p. 119"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Results p. 119"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Results p. 119"
+      },
+      "interpretation_limit": {
+        "value": "Fusion and a maximum size are interpretations. The paper does not identify a split time or tracked offspring.",
+        "location": "Results p. 119"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md"
+    },
+    {
+      "id": "OBS-275",
+      "study": "STU-050",
+      "publication": "SRC-012",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Microscopy of microbiota",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "unit": {
+        "value": "Ultrasonicated material and separately prepared SEM specimens",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "breakup": {
+        "value": "Ultrasonication disrupted material before fluorescent microscopy.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragment.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "function": {
+        "value": "Filaments carried associated bacteria. The authors described mucus-like surface material.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "comparator": {
+        "value": "Fluorescent and electron microscopy with different preparations.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "interpretation_limit": {
+        "value": "Microscopy identifies association. Sample preparation precludes attribution of maintained function to a particular fragment.",
+        "location": "Figs. 6–7 pp. 118–119 and Results p. 117"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md"
+    },
+    {
+      "id": "OBS-276",
+      "study": "STU-051",
+      "publication": "SRC-012",
+      "status": "approved",
+      "stage": "v0.3.1",
+      "system": {
+        "value": "Pot sheet formation and thickness",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "unit": {
+        "value": "One untreated pot and one copper-inhibited pot. The control sheet supplied 39 thickness measurements.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "parent_tracking": {
+        "value": "Mixed ground starting material has no granule or fragment identifiers.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "breakup": {
+        "value": "Ground mixed starting material. The final control sheet broke during handling (Fig. 8 caption).",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragment.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "function": {
+        "value": "A sheet attached to the untreated pot bottom and had a filament-rich surface. Its thickness was 430 ± 69 µm (SE). The inhibited pot retained loose material.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "timing": {
+        "value": "25 May to 30 September 1996. End-of-season inspection.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "comparator": {
+        "value": "Concurrent inhibited pot.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "time_series": {
+        "value": "One endpoint per treatment.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "interpretation_limit": {
+        "value": "The 39 readings do not replicate the pot treatment. Attached growth from a ground mixture cannot establish recovery of a granule fragment.",
+        "location": "Methods pp. 116–117, Results pp. 118–119, Fig. 8a–b p. 120"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md"
+    },
+    {
+      "id": "OBS-277",
+      "study": "STU-052",
+      "publication": "SRC-012",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "Bulk organic matter and elemental composition",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "unit": {
+        "value": "Bulk dry material from cryoconite and windblown deposits",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Organic matter averaged 7.8% in cryoconite against 1.8% in windblown material. Their respective C/N ratios by mass were 10.0 and 14.5.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "comparator": {
+        "value": "Windblown material from new snow.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "interpretation_limit": {
+        "value": "The C/N uncertainty (SE 0.1, n = 3) pertains to cryoconite. Bulk composition is indirect evidence about decomposition.",
+        "location": "Methods pp. 116–117 and Results pp. 117, 120"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md",
+      "scope_reason": "Verified as a reported bulk material, filter or ice-surface comparison. The measured unit is external to the granule-level series."
+    },
+    {
+      "id": "OBS-278",
+      "study": "STU-052",
+      "publication": "SRC-012",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "Humic fraction",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "unit": {
+        "value": "Bulk cryoconite extract",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Humic acid corresponded to approximately 11% of total cryoconite carbon.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "comparator": {
+        "value": "No experimentally matched granule or surface treatment.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "interpretation_limit": {
+        "value": "Endpoint chemistry does not identify when or where the compounds formed.",
+        "location": "Methods p. 117 and Results p. 120"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md",
+      "scope_reason": "Verified as a reported bulk material, filter or ice-surface comparison. The measured unit is external to the granule-level series."
+    },
+    {
+      "id": "OBS-279",
+      "study": "STU-052",
+      "publication": "SRC-012",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "Filter spectral albedo",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "unit": {
+        "value": "Ground cryoconite and comparison material on filters",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "breakup": {
+        "value": "Grinding prepared materials for filter measurements.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragment.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "function": {
+        "value": "Mean reflectance across 350–950 nm was 6.5% for cryoconite, 22.3% for its mineral fraction and 15.8% for windblown material.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "timing": {
+        "value": "Cross-sectional field collection or subsequent material assay. Exact specimen-level timing unavailable.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "comparator": {
+        "value": "Oxidized mineral fraction and windblown deposit.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "interpretation_limit": {
+        "value": "Ground filter deposits remove the original spatial arrangement. Wavelength is the horizontal dimension.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9a p. 121"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md",
+      "scope_reason": "Verified as a reported bulk material, filter or ice-surface comparison. The measured unit is external to the granule-level series."
+    },
+    {
+      "id": "OBS-280",
+      "study": "STU-053",
+      "publication": "SRC-012",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "Field ice spectral albedo",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "unit": {
+        "value": "Means over five ice surfaces, with and without cryoconite",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "parent_tracking": {
+        "value": "Sample or specimen group is identifiable, but the paper supplies no longitudinal identifier for an individual parent.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "The authors describe ice bearing cryoconite as having approximately 20–40% lower albedo than cleared ice.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "timing": {
+        "value": "30 September 1996.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "comparator": {
+        "value": "Ice cleared of cryoconite on the glacier.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "data": {
+        "value": "Published descriptive results and caption where cited. Individual measurements unavailable.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "time_series": {
+        "value": "No repeated temporal sequence for an identified unit.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portion comparison.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "interpretation_limit": {
+        "value": "The report does not establish paired surface identities. The earlier threefold melt-rate comparison is attributed to a 1993 publication.",
+        "location": "Methods p. 117, Results p. 119, Fig. 9b p. 121"
+      },
+      "verification_record": "research/verification/verification-SRC-012.md",
+      "scope_reason": "Verified as a reported bulk material, filter or ice-surface comparison. The measured unit is external to the granule-level series."
+    }
+  ]
+}
