@@ -1,0 +1,447 @@
+{
+  "publications": [
+    {
+      "id": "SRC-017",
+      "candidate": "CAN-095",
+      "status": "approved",
+      "related_publications": [],
+      "citation": "Chen, J., Zhang, B., Yang, X., Liu, Y., Zhang, Z., Huang, W., and Zhao, Z. (2025). Feasibility of ferrous iron addition to promote the pure Chlorella sp. granulation for mariculture wastewater treatment. Bioresource Technology Reports 30, 102129.",
+      "canonical_url": "https://doi.org/10.1016/j.biteb.2025.102129",
+      "version": "Published article in the June 2025 issue. OpenAlex reports 1 May 2025 as the publication date. Crossref confirms the title, DOI and June issue.",
+      "first_public_publication_date_located": "2025-05-01",
+      "peer_review": "peer-reviewed research article",
+      "language": "English",
+      "access": "I opened native main Figs. 1–4, the original DOCX supplement with Fig. S1 and its caption, and the publication metadata and abstract. The direct main PDF returned HTTP 403. The day and staining identities of all individual Fig. 1 panels require a complete caption before quantitative extraction.",
+      "data_reuse": "The original figure images and SEM supplement were available. Values can be read qualitatively at the displayed time points. No measurement-level file, per-granule identifiers or figure reuse licence was established.",
+      "extractor": "reviewer A",
+      "s1": [
+        "**Start.** Chlorella was the algal inoculum. Fig. 1a depicts small green cells in a field. Bacterial and eukaryotic profiles subsequently show that the granule system was mixed (Fig. 4).",
+        "**Formation.** Dark bounded bodies appear among suspended material and a magnified green body is shown in Fig. 1d–h. The SEM supplement resolves aggregate surfaces at the stage boundary and final endpoint (Fig. S1a–d).",
+        "**Cohesion.** Loosely and tightly bound extracellular polymers vary during the two stages (Fig. 2c). SEM images show spatial association of cells and material. A direct cohesion or failure-force measurement was unavailable.",
+        "**Persistence.** The system contains aggregate specimens at days 90 and 120. Fig. S1 shows separate preparations, and no particle identity spans the interval. Stage-level removal performance cannot establish persistence of a particular aggregate (Figs. 2–3).",
+        "**Breakup.** No linked parent–fragment event or recovery trajectory appears in the inspected images and graphs. The SEM samples were prepared for imaging (Fig. S1).",
+        "**Discrimination.** Following labelled parents through breakup and comparing both structure and local function of their retained and rearranged portions would distinguish the mechanisms of interest. The before/after stage comparison also leaves cultivation age and iron addition confounded."
+      ],
+      "verification": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-017.md",
+        "evidence_locations": [
+          "Publisher Figs. 1–4 and native supplementary Fig. S1 panels a–d with caption"
+        ]
+      }
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-048",
+      "publications": [
+        "SRC-017"
+      ],
+      "title": "Two successive stages of Chlorella granulation in mariculture wastewater",
+      "system": "A culture started with Chlorella and followed over 120 days. The authors compare an initial stage with the final 30-day stage with added ferrous iron.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "The reported stages are sequential. We found no parallel late-stage comparison or matching of individual particles. Intervening bacterial growth makes the final granule a mixed system."
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-250",
+      "publication": "SRC-017",
+      "study": "STU-048",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "A culture started with Chlorella and followed over 120 days. The authors compare an initial stage with the final 30-day stage with added ferrous iron.",
+        "location": "Publisher abstract and Figs. 1–2"
+      },
+      "unit": {
+        "value": "Optical fields containing distinct particles, with separate magnifications. Independent reactor, field-of-view and specimen counts and error-bar definitions were not established from the available material.",
+        "location": "Fig. 1a–h"
+      },
+      "parent_tracking": {
+        "value": "The first-stage and second-stage specimens belong to the same reported programme. Individual granules are not identified across sampling occasions.",
+        "location": "Fig. 1a–h"
+      },
+      "breakup": {
+        "value": "No before-and-after breakup series with a known parent is reported.",
+        "location": "Fig. 1a–h"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 1a–h"
+      },
+      "function": {
+        "value": "Optical morphology. The image series spans dispersed green cells and dark, rounded bodies in mixed material. A magnified body has a green interior.",
+        "location": "Fig. 1a–h"
+      },
+      "timing": {
+        "value": "Stage I spans days 0–90 and stage II days 90–120. Do not assign exact days to main Fig. 1a–j without the caption.",
+        "location": "Fig. 1a–h; Abstract, Fig. 2 and Fig. S1 caption"
+      },
+      "comparator": {
+        "value": "Contrasting imaged material across the same experimental programme.",
+        "location": "Fig. 1a–h"
+      },
+      "data": {
+        "value": "The original figure images and SEM supplement were available. Values can be read qualitatively at the displayed time points. No measurement-level file, per-granule identifiers or figure reuse licence was established.",
+        "location": "Fig. 1a–h"
+      },
+      "time_series": {
+        "value": "Images show stages or endpoints of the campaign. Fig. 1 lacked an accessible complete caption assigning every panel to a specific day.",
+        "location": "Fig. 1a–h"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 1a–h"
+      },
+      "interpretation_limit": {
+        "value": "Different fields and magnifications do not establish growth of one particle. Exact figure-to-day mapping is unresolved.",
+        "location": "Fig. 1a–h"
+      },
+      "verification_record": "research/verification/verification-SRC-017.md"
+    },
+    {
+      "id": "OBS-251",
+      "publication": "SRC-017",
+      "study": "STU-048",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "A culture started with Chlorella and followed over 120 days. The authors compare an initial stage with the final 30-day stage with added ferrous iron.",
+        "location": "Publisher abstract and Figs. 1–2"
+      },
+      "unit": {
+        "value": "Two magnifications for each sampling day. The higher magnification does not add a replicate. Independent reactor, field-of-view and specimen counts and error-bar definitions were not established from the available material.",
+        "location": "Supplementary Fig. S1a–d"
+      },
+      "parent_tracking": {
+        "value": "The first-stage and second-stage specimens belong to the same reported programme. Individual granules are not identified across sampling occasions.",
+        "location": "Supplementary Fig. S1a–d"
+      },
+      "breakup": {
+        "value": "No before-and-after breakup series with a known parent is reported.",
+        "location": "Supplementary Fig. S1a–d"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Supplementary Fig. S1a–d"
+      },
+      "function": {
+        "value": "SEM structure. Specimens at both dates show associated cells and particulate material. Panels a/c use 100 µm bars and b/d use 10 µm bars.",
+        "location": "Supplementary Fig. S1a–d"
+      },
+      "timing": {
+        "value": "SEM samples on days 90 and 120.",
+        "location": "Supplementary Fig. S1a–d; Abstract, Fig. 2 and Fig. S1 caption"
+      },
+      "comparator": {
+        "value": "Day 90 and day 120 samples, shown at two magnifications each.",
+        "location": "Supplementary Fig. S1a–d"
+      },
+      "data": {
+        "value": "The original figure images and SEM supplement were available. Values can be read qualitatively at the displayed time points. No measurement-level file, per-granule identifiers or figure reuse licence was established.",
+        "location": "Supplementary Fig. S1a–d"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Supplementary Fig. S1a–d"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Supplementary Fig. S1a–d"
+      },
+      "interpretation_limit": {
+        "value": "The images do not establish that the elongated final structure is descended from the imaged day-90 specimen.",
+        "location": "Supplementary Fig. S1a–d"
+      },
+      "verification_record": "research/verification/verification-SRC-017.md"
+    },
+    {
+      "id": "OBS-252",
+      "publication": "SRC-017",
+      "study": "STU-048",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A culture started with Chlorella and followed over 120 days. The authors compare an initial stage with the final 30-day stage with added ferrous iron.",
+        "location": "Publisher abstract and Figs. 1–2"
+      },
+      "unit": {
+        "value": "Bulk mixed-liquor sample. Independent reactor, field-of-view and specimen counts and error-bar definitions were not established from the available material.",
+        "location": "Fig. 2a"
+      },
+      "parent_tracking": {
+        "value": "The first-stage and second-stage specimens belong to the same reported programme. Individual granules are not identified across sampling occasions.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "No before-and-after breakup series with a known parent is reported.",
+        "location": "Fig. 2a"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Suspended biomass. Mixed-liquor suspended solids and volatile suspended solids (g/L) change during the run, with a separate volatile-to-total ratio.",
+        "location": "Fig. 2a"
+      },
+      "timing": {
+        "value": "Day labels 0, 30, 60, 90, 100, 110 and 120. Stage II starts at the day-90 boundary.",
+        "location": "Fig. 2a; Abstract, Fig. 2 and Fig. S1 caption"
+      },
+      "comparator": {
+        "value": "Time points before, at and after introduction of the stage-II condition.",
+        "location": "Fig. 2a"
+      },
+      "data": {
+        "value": "The original figure images and SEM supplement were available. Values can be read qualitatively at the displayed time points. No measurement-level file, per-granule identifiers or figure reuse licence was established.",
+        "location": "Fig. 2a"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 2a"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 2a"
+      },
+      "interpretation_limit": {
+        "value": "Total biomass concentration and volatile fraction do not isolate the amount or growth of material in individual granules.",
+        "location": "Fig. 2a"
+      },
+      "verification_record": "research/verification/verification-SRC-017.md",
+      "scope_reason": "The sampling method does not establish a separately measured granule fraction."
+    },
+    {
+      "id": "OBS-253",
+      "publication": "SRC-017",
+      "study": "STU-048",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A culture started with Chlorella and followed over 120 days. The authors compare an initial stage with the final 30-day stage with added ferrous iron.",
+        "location": "Publisher abstract and Figs. 1–2"
+      },
+      "unit": {
+        "value": "Phase biomass sample normalised by VSS. Independent reactor, field-of-view and specimen counts and error-bar definitions were not established from the available material.",
+        "location": "Fig. 2b"
+      },
+      "parent_tracking": {
+        "value": "The first-stage and second-stage specimens belong to the same reported programme. Individual granules are not identified across sampling occasions.",
+        "location": "Fig. 2b"
+      },
+      "breakup": {
+        "value": "No before-and-after breakup series with a known parent is reported.",
+        "location": "Fig. 2b"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 2b"
+      },
+      "function": {
+        "value": "Chlorophyll content. Chlorophyll a normalised by volatile suspended solids (mg/g VSS) rises to day 90 and is lower at each of the three subsequent points.",
+        "location": "Fig. 2b"
+      },
+      "timing": {
+        "value": "Day labels 0, 30, 60, 90, 100, 110 and 120. Stage II starts at the day-90 boundary.",
+        "location": "Fig. 2b; Abstract, Fig. 2 and Fig. S1 caption"
+      },
+      "comparator": {
+        "value": "Time points before, at and after introduction of the stage-II condition.",
+        "location": "Fig. 2b"
+      },
+      "data": {
+        "value": "The original figure images and SEM supplement were available. Values can be read qualitatively at the displayed time points. No measurement-level file, per-granule identifiers or figure reuse licence was established.",
+        "location": "Fig. 2b"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 2b"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 2b"
+      },
+      "interpretation_limit": {
+        "value": "This pigment measure cannot establish photosynthetic flux per granule or loss of activity in a persistent body.",
+        "location": "Fig. 2b"
+      },
+      "verification_record": "research/verification/verification-SRC-017.md",
+      "scope_reason": "The sampling method does not establish a separately measured granule fraction."
+    },
+    {
+      "id": "OBS-254",
+      "publication": "SRC-017",
+      "study": "STU-048",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A culture started with Chlorella and followed over 120 days. The authors compare an initial stage with the final 30-day stage with added ferrous iron.",
+        "location": "Publisher abstract and Figs. 1–2"
+      },
+      "unit": {
+        "value": "Polymer extracts from phase biomass. Independent reactor, field-of-view and specimen counts and error-bar definitions were not established from the available material.",
+        "location": "Fig. 2c"
+      },
+      "parent_tracking": {
+        "value": "The first-stage and second-stage specimens belong to the same reported programme. Individual granules are not identified across sampling occasions.",
+        "location": "Fig. 2c"
+      },
+      "breakup": {
+        "value": "No before-and-after breakup series with a known parent is reported.",
+        "location": "Fig. 2c"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 2c"
+      },
+      "function": {
+        "value": "Extracellular polymer composition. Loosely and tightly bound proteins and polysaccharides are shown in mg/g VSS, alongside the protein-to-polysaccharide ratio. Both fraction amounts and the ratio vary during the run.",
+        "location": "Fig. 2c"
+      },
+      "timing": {
+        "value": "Day labels 0, 30, 60, 90, 100, 110 and 120. Stage II starts at the day-90 boundary.",
+        "location": "Fig. 2c; Abstract, Fig. 2 and Fig. S1 caption"
+      },
+      "comparator": {
+        "value": "Time points before, at and after introduction of the stage-II condition.",
+        "location": "Fig. 2c"
+      },
+      "data": {
+        "value": "The original figure images and SEM supplement were available. Values can be read qualitatively at the displayed time points. No measurement-level file, per-granule identifiers or figure reuse licence was established.",
+        "location": "Fig. 2c"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 2c"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 2c"
+      },
+      "interpretation_limit": {
+        "value": "Bulk extraction and the ratio do not measure bond strength or individual particle composition. The seven sampling points show nonmonotone variation.",
+        "location": "Fig. 2c"
+      },
+      "verification_record": "research/verification/verification-SRC-017.md",
+      "scope_reason": "The sampling method does not establish a separately measured granule fraction."
+    },
+    {
+      "id": "OBS-255",
+      "publication": "SRC-017",
+      "study": "STU-048",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A culture started with Chlorella and followed over 120 days. The authors compare an initial stage with the final 30-day stage with added ferrous iron.",
+        "location": "Publisher abstract and Figs. 1–2"
+      },
+      "unit": {
+        "value": "Sample-level taxonomic profiles. Independent reactor, field-of-view and specimen counts and error-bar definitions were not established from the available material.",
+        "location": "Fig. 4a–b"
+      },
+      "parent_tracking": {
+        "value": "The first-stage and second-stage specimens belong to the same reported programme. Individual granules are not identified across sampling occasions.",
+        "location": "Fig. 4a–b"
+      },
+      "breakup": {
+        "value": "No before-and-after breakup series with a known parent is reported.",
+        "location": "Fig. 4a–b"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 4a–b"
+      },
+      "function": {
+        "value": "Bacterial community composition. Relative abundance (%) changes between the three dates at phylum and finer taxonomic levels. Proteobacteria is the largest plotted phylum throughout.",
+        "location": "Fig. 4a–b"
+      },
+      "timing": {
+        "value": "Day labels 90, 105 and 120.",
+        "location": "Fig. 4a–b; Abstract, Fig. 2 and Fig. S1 caption"
+      },
+      "comparator": {
+        "value": "Community profiles at three successive sampling dates.",
+        "location": "Fig. 4a–b"
+      },
+      "data": {
+        "value": "The original figure images and SEM supplement were available. Values can be read qualitatively at the displayed time points. No measurement-level file, per-granule identifiers or figure reuse licence was established.",
+        "location": "Fig. 4a–b"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 4a–b"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 4a–b"
+      },
+      "interpretation_limit": {
+        "value": "Percentages describe composition. Taxonomic labels cannot demonstrate activity, physical symbiosis or location within a particular granule.",
+        "location": "Fig. 4a–b"
+      },
+      "verification_record": "research/verification/verification-SRC-017.md",
+      "scope_reason": "The sampling method does not establish a separately measured granule fraction."
+    },
+    {
+      "id": "OBS-256",
+      "publication": "SRC-017",
+      "study": "STU-048",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A culture started with Chlorella and followed over 120 days. The authors compare an initial stage with the final 30-day stage with added ferrous iron.",
+        "location": "Publisher abstract and Figs. 1–2"
+      },
+      "unit": {
+        "value": "Sample-level eukaryotic profiles. Independent reactor, field-of-view and specimen counts and error-bar definitions were not established from the available material.",
+        "location": "Fig. 4c–d"
+      },
+      "parent_tracking": {
+        "value": "The first-stage and second-stage specimens belong to the same reported programme. Individual granules are not identified across sampling occasions.",
+        "location": "Fig. 4c–d"
+      },
+      "breakup": {
+        "value": "No before-and-after breakup series with a known parent is reported.",
+        "location": "Fig. 4c–d"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 4c–d"
+      },
+      "function": {
+        "value": "Eukaryotic community composition. Relative abundance (%) differs among the three profiles. Chlorella is present at all three dates, while its relative share differs across time.",
+        "location": "Fig. 4c–d"
+      },
+      "timing": {
+        "value": "Day labels 90, 105 and 120.",
+        "location": "Fig. 4c–d; Abstract, Fig. 2 and Fig. S1 caption"
+      },
+      "comparator": {
+        "value": "Community profiles at three successive sampling dates.",
+        "location": "Fig. 4c–d"
+      },
+      "data": {
+        "value": "The original figure images and SEM supplement were available. Values can be read qualitatively at the displayed time points. No measurement-level file, per-granule identifiers or figure reuse licence was established.",
+        "location": "Fig. 4c–d"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 4c–d"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 4c–d"
+      },
+      "interpretation_limit": {
+        "value": "Changes in relative shares do not establish absolute gains or losses in abundance.",
+        "location": "Fig. 4c–d"
+      },
+      "verification_record": "research/verification/verification-SRC-017.md",
+      "scope_reason": "The sampling method does not establish a separately measured granule fraction."
+    }
+  ]
+}

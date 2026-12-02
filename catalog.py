@@ -204,6 +204,8 @@ def citation_key(row):
     lookup = [row["seed"], row["direction"], row["service"], location]
     if row.get("seed_route") or row.get("seed_doi"):
         lookup.extend([row.get("seed_route"), row.get("seed_doi")])
+    if "citation_occurrence" in row:
+        lookup.append({"bibliography_position": row["citation_occurrence"]})
     return hashlib.sha256(literature.json_text(lookup).encode("utf-8")).hexdigest()
 
 
@@ -241,6 +243,9 @@ def read_citations(path, stage=None):
                 fail(f"{location}: invalid citation field {field!r}")
         if row.get("source_id") and not row.get("source"):
             fail(f"{location}: citation source ID requires a source namespace")
+        if "citation_occurrence" in row and (direction != "backward"
+                or type(row["citation_occurrence"]) is not int or row["citation_occurrence"] < 1):
+            fail(f"{location}: expected a positive bibliography position on a backward citation")
         retrieved = row.get("retrieved_utc")
         if (not isinstance(retrieved, str) or "T" not in retrieved
                 or datetime.fromisoformat(retrieved).utcoffset() != timedelta(0)):
@@ -500,7 +505,8 @@ def propose(base, bundles, citation_bundles=()):
         for edge, (line, row) in sorted(bundle.edges.items()):
             cid = root_to_candidate[groups.root(("citation", edge))]
             fields = ("seed", "direction", "service", "retrieved_utc", "source", "source_id",
-                      "local_raw", "entry", "title", "year", "date_state", "seed_route", "seed_doi")
+                      "local_raw", "entry", "title", "year", "date_state", "seed_route", "seed_doi",
+                      "citation_occurrence")
             source = {"method": "citation traversal", "edge_sha256": edge, "publication_cutoff": bundle.cutoff,
                       "identifiers": citation_identifiers(row), "input_sha256": bundle.digest,
                       "input_row": line, **{key: row[key] for key in fields if row.get(key) is not None}}

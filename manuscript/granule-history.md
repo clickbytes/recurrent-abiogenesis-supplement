@@ -16,6 +16,8 @@ A static-cultivation study adds qualitative resistance to three manual shakes, w
 
 ## Working hypothesis
 
+A 12-week cryoconite culture sequence shows mineral-containing granules changing shape in a treatment well. Some frames show multiple bodies and the field of view changes. These images establish a history for the treatment. Testing recovery in a fragment would require a continuous identity across the split and repeated measurements of that fragment's function. [SRC-014, Fig. 4](../research/SRC-014.md)
+
 The staged review has an explicit [protocol](../research/PROTO-001.md) and [evidence supplement](supplements/S2.md). Independent calibration and core-query retrieval are complete; selection and citation follow-up continue. The present verified batch remains a starting point until corpus closure; its limits must not be generalized to the wider literature.
 
 After breakup, a fragment that retains the parent's spatial organisation recovers oxygen production sooner than rearranged material from the same parent with comparable biomass, composition and initial activity. Define recovery in advance as the first sustained return to a specified fraction of the parent's biomass-normalised production under matched conditions. If the fragment already exceeds that threshold immediately after breakup, score it as retained activity and analyse it separately.

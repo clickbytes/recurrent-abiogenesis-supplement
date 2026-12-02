@@ -1,0 +1,846 @@
+{
+  "publications": [
+    {
+      "id": "SRC-016",
+      "candidate": "CAN-092",
+      "status": "approved",
+      "related_publications": [],
+      "citation": "Hou, X., Chen, D., Li, Y., Zhang, X., Ge, S., Jiang, X., and Shen, J. (2025). Self-assembly of algal-bacterial granules induced by bacterial N-acyl-homoserine lactone variation in response to high-strength pyridine. Journal of Hazardous Materials 489, 137593.",
+      "canonical_url": "https://doi.org/10.1016/j.jhazmat.2025.137593",
+      "version": "Published journal article, reported online in February 2025 and assigned to volume 489 in June.",
+      "first_public_publication_date_located": "2025-02-12",
+      "peer_review": "peer-reviewed research article",
+      "language": "English",
+      "pmid": "39954438",
+      "access": "I visually inspected main Figs. 1–7 and all six supplementary figures, read supplementary Texts S1–S4 and Tables S1–S8, and consulted the indexed publisher report. The main PDF returned HTTP 403. The links provide publisher originals.",
+      "data_reuse": "The original figure images and supplementary document are accessible. Tables S2, S7 and S8 contain numerical entries. A machine-readable per-sample measurement table, specimen crosswalk and permission to redistribute figures were not established.",
+      "extractor": "reviewer A",
+      "s1": [
+        "**Start.** Phase I contains dispersed cells in the photographed culture. The size spectrum includes a small submicrometre component and a larger micrometre-scale component (Fig. 1b, Fig. S3).",
+        "**Formation.** Large visible granules and a web-like matrix appear in the final-phase specimen. The 20-minute settling comparison and flocculation percentage change across phases (Fig. 1b, Table S2).",
+        "**Cohesion.** EPS composition, contact angles and zeta potential change between phases. The adhesion energies are model calculations from measured properties. Tensile or breakup strength was not measured (Figs. 3–5, Texts S1–S3).",
+        "**Persistence.** The 110-day run follows the community. The images correspond to successive samples, and the short settling assay does not give a single granule lifespan (Fig. 1).",
+        "**Breakup.** No parent was deliberately split and its daughters identified. The spectra of extracted EPS reflect sample preparation (Fig. 5, Text S3).",
+        "**Discrimination.** A parent-specific baseline and paired measurements on retained and rearranged material after separation would be needed to distinguish functional carryover from reassembly. The phase assays cannot supply this comparison (Figs. 1–2)."
+      ],
+      "verification": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-016.md",
+        "evidence_locations": [
+          "Main Figs. 1–7; supplementary Figs. S1–S6, phase schedule and phase-level comparison tables"
+        ]
+      }
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-046",
+      "publications": [
+        "SRC-016"
+      ],
+      "title": "Successive granulation phases in an algal–bacterial wastewater culture",
+      "system": "A Chlorella-containing algal–bacterial culture was sampled over five consecutive phases as influent composition changed.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "Phase-level measurements and assays of removed samples belong to one experimental programme. The separate single-organism comparisons in Figs. S1, S2 and S5 describe comparator cultures."
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-230",
+      "publication": "SRC-016",
+      "study": "STU-046",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "A Chlorella-containing algal–bacterial culture was sampled over five consecutive phases as influent composition changed.",
+        "location": "Main Fig. 1a–b, Tables S2 and S7"
+      },
+      "unit": {
+        "value": "A dish sample and displayed micrograph per phase. The number of independently operated reactors and the number of granules represented per sample remain unresolved.",
+        "location": "Fig. 1b"
+      },
+      "parent_tracking": {
+        "value": "The five phases follow the system over time. Individual cells or granules were not matched across the phase samples.",
+        "location": "Fig. 1b"
+      },
+      "breakup": {
+        "value": "Settling, EPS fractionation and sample preparation provide no timed physical breakup of an identified parent.",
+        "location": "Fig. 1b"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 1b"
+      },
+      "function": {
+        "value": "Aggregate morphology. Dishes and 5 µm-scale microscopy fields progress from dispersed cells to visible granules and interconnected matrix in phase V.",
+        "location": "Fig. 1b"
+      },
+      "timing": {
+        "value": "Phases I–V cover days 0–18, 19–40, 41–61, 62–88 and 89–110, respectively. Within-phase sample days were not established.",
+        "location": "Fig. 1b; Table S2"
+      },
+      "comparator": {
+        "value": "Successive phases of the same experimental programme.",
+        "location": "Fig. 1b"
+      },
+      "data": {
+        "value": "The original figure images and supplementary document are accessible. Tables S2, S7 and S8 contain numerical entries. A machine-readable per-sample measurement table, specimen crosswalk and permission to redistribute figures were not established.",
+        "location": "Fig. 1b"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 1b"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 1b"
+      },
+      "interpretation_limit": {
+        "value": "Each field is a snapshot. No parent-specific duration or count is available.",
+        "location": "Fig. 1b"
+      },
+      "verification_record": "research/verification/verification-SRC-016.md"
+    },
+    {
+      "id": "OBS-231",
+      "publication": "SRC-016",
+      "study": "STU-046",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "A Chlorella-containing algal–bacterial culture was sampled over five consecutive phases as influent composition changed.",
+        "location": "Main Fig. 1a–b, Tables S2 and S7"
+      },
+      "unit": {
+        "value": "A suspension settling test per displayed phase. The number of independently operated reactors and the number of granules represented per sample remain unresolved.",
+        "location": "Fig. 1b"
+      },
+      "parent_tracking": {
+        "value": "The five phases follow the system over time. Individual cells or granules were not matched across the phase samples.",
+        "location": "Fig. 1b"
+      },
+      "breakup": {
+        "value": "Settling, EPS fractionation and sample preparation provide no timed physical breakup of an identified parent.",
+        "location": "Fig. 1b"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 1b"
+      },
+      "function": {
+        "value": "Settling and flocculation. The fraction settling rises sharply in phase V. The plot labels the endpoint flocculation efficiency (%) and the abstract reports 82% settleability.",
+        "location": "Fig. 1b"
+      },
+      "timing": {
+        "value": "Each phase has vessel images at 0 and 20 min of settling, with phase windows specified in Table S2.",
+        "location": "Fig. 1b; Table S2"
+      },
+      "comparator": {
+        "value": "The settling interval is shown in each of five consecutive operating phases.",
+        "location": "Fig. 1b"
+      },
+      "data": {
+        "value": "The original figure images and supplementary document are accessible. Tables S2, S7 and S8 contain numerical entries. A machine-readable per-sample measurement table, specimen crosswalk and permission to redistribute figures were not established.",
+        "location": "Fig. 1b"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 1b"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 1b"
+      },
+      "interpretation_limit": {
+        "value": "Keep the plot label and the authors’ abstract wording distinct. Settling is not mechanical cohesive strength.",
+        "location": "Fig. 1b"
+      },
+      "verification_record": "research/verification/verification-SRC-016.md"
+    },
+    {
+      "id": "OBS-232",
+      "publication": "SRC-016",
+      "study": "STU-046",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "A Chlorella-containing algal–bacterial culture was sampled over five consecutive phases as influent composition changed.",
+        "location": "Main Fig. 1a–b, Tables S2 and S7"
+      },
+      "unit": {
+        "value": "A pooled phase-I particle distribution. The number of independently operated reactors and the number of granules represented per sample remain unresolved.",
+        "location": "Fig. S3"
+      },
+      "parent_tracking": {
+        "value": "The five phases follow the system over time. Individual cells or granules were not matched across the phase samples.",
+        "location": "Fig. S3"
+      },
+      "breakup": {
+        "value": "Settling, EPS fractionation and sample preparation provide no timed physical breakup of an identified parent.",
+        "location": "Fig. S3"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. S3"
+      },
+      "function": {
+        "value": "Initial particle size. Volume percentage by particle diameter (µm) shows a smaller peak below 1 µm and a dominant peak between 1 and 10 µm.",
+        "location": "Fig. S3"
+      },
+      "timing": {
+        "value": "Phase I only, days 0–18.",
+        "location": "Fig. S3; Table S2"
+      },
+      "comparator": {
+        "value": "Initial particle distribution provides a descriptive reference.",
+        "location": "Fig. S3"
+      },
+      "data": {
+        "value": "The original figure images and supplementary document are accessible. Tables S2, S7 and S8 contain numerical entries. A machine-readable per-sample measurement table, specimen crosswalk and permission to redistribute figures were not established.",
+        "location": "Fig. S3"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. S3"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. S3"
+      },
+      "interpretation_limit": {
+        "value": "It characterises the starting material, with no resolved fate of individual particles.",
+        "location": "Fig. S3"
+      },
+      "verification_record": "research/verification/verification-SRC-016.md"
+    },
+    {
+      "id": "OBS-233",
+      "publication": "SRC-016",
+      "study": "STU-046",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A Chlorella-containing algal–bacterial culture was sampled over five consecutive phases as influent composition changed.",
+        "location": "Main Fig. 1a–b, Tables S2 and S7"
+      },
+      "unit": {
+        "value": "Sample-level fluorescence-derived indices. The number of independently operated reactors and the number of granules represented per sample remain unresolved.",
+        "location": "Fig. 2a"
+      },
+      "parent_tracking": {
+        "value": "The five phases follow the system over time. Individual cells or granules were not matched across the phase samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Settling, EPS fractionation and sample preparation provide no timed physical breakup of an identified parent.",
+        "location": "Fig. 2a"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Photophysiology. Fv/Fm, Y(II) and the displayed α index are higher in later phase samples.",
+        "location": "Fig. 2a"
+      },
+      "timing": {
+        "value": "Phases I–V cover days 0–18, 19–40, 41–61, 62–88 and 89–110, respectively. Within-phase sample days were not established.",
+        "location": "Fig. 2a; Table S2"
+      },
+      "comparator": {
+        "value": "Successive phases of the same experimental programme.",
+        "location": "Fig. 2a"
+      },
+      "data": {
+        "value": "The original figure images and supplementary document are accessible. Tables S2, S7 and S8 contain numerical entries. A machine-readable per-sample measurement table, specimen crosswalk and permission to redistribute figures were not established.",
+        "location": "Fig. 2a"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 2a"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 2a"
+      },
+      "interpretation_limit": {
+        "value": "These are population optical signals. Oxygen production per granule was not measured.",
+        "location": "Fig. 2a"
+      },
+      "verification_record": "research/verification/verification-SRC-016.md",
+      "scope_reason": "Phase-level endpoints lack a crosswalk to the isolated aggregate fraction. Retained as context for formation."
+    },
+    {
+      "id": "OBS-234",
+      "publication": "SRC-016",
+      "study": "STU-046",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A Chlorella-containing algal–bacterial culture was sampled over five consecutive phases as influent composition changed.",
+        "location": "Main Fig. 1a–b, Tables S2 and S7"
+      },
+      "unit": {
+        "value": "Culture sample and biomass-normalised pigment quantities. The number of independently operated reactors and the number of granules represented per sample remain unresolved.",
+        "location": "Fig. 2b"
+      },
+      "parent_tracking": {
+        "value": "The five phases follow the system over time. Individual cells or granules were not matched across the phase samples.",
+        "location": "Fig. 2b"
+      },
+      "breakup": {
+        "value": "Settling, EPS fractionation and sample preparation provide no timed physical breakup of an identified parent.",
+        "location": "Fig. 2b"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 2b"
+      },
+      "function": {
+        "value": "Pigments. Chlorophyll a, chlorophyll b and carotenoids in mg/L rise across phases. Separate dry-biomass-normalised markers are displayed.",
+        "location": "Fig. 2b"
+      },
+      "timing": {
+        "value": "Phases I–V cover days 0–18, 19–40, 41–61, 62–88 and 89–110, respectively. Within-phase sample days were not established.",
+        "location": "Fig. 2b; Table S2"
+      },
+      "comparator": {
+        "value": "Successive phases of the same experimental programme.",
+        "location": "Fig. 2b"
+      },
+      "data": {
+        "value": "The original figure images and supplementary document are accessible. Tables S2, S7 and S8 contain numerical entries. A machine-readable per-sample measurement table, specimen crosswalk and permission to redistribute figures were not established.",
+        "location": "Fig. 2b"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 2b"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 2b"
+      },
+      "interpretation_limit": {
+        "value": "Biomass concentration and pigment content both influence the volumetric values.",
+        "location": "Fig. 2b"
+      },
+      "verification_record": "research/verification/verification-SRC-016.md",
+      "scope_reason": "Phase-level endpoints lack a crosswalk to the isolated aggregate fraction. Retained as context for formation."
+    },
+    {
+      "id": "OBS-235",
+      "publication": "SRC-016",
+      "study": "STU-046",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A Chlorella-containing algal–bacterial culture was sampled over five consecutive phases as influent composition changed.",
+        "location": "Main Fig. 1a–b, Tables S2 and S7"
+      },
+      "unit": {
+        "value": "Suspension measurement. Text S1 states at least ten repeat determinations in its surface-characterisation methods. The number of independently operated reactors and the number of granules represented per sample remain unresolved.",
+        "location": "Fig. 3a and Text S1"
+      },
+      "parent_tracking": {
+        "value": "The five phases follow the system over time. Individual cells or granules were not matched across the phase samples.",
+        "location": "Fig. 3a and Text S1"
+      },
+      "breakup": {
+        "value": "Settling, EPS fractionation and sample preparation provide no timed physical breakup of an identified parent.",
+        "location": "Fig. 3a and Text S1"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 3a and Text S1"
+      },
+      "function": {
+        "value": "Surface charge. Zeta potential (mV) is more negative in phase V.",
+        "location": "Fig. 3a and Text S1"
+      },
+      "timing": {
+        "value": "Phases I and V, spanning days 0–18 and 89–110. The specific assay days were not established.",
+        "location": "Fig. 3a and Text S1; Table S2"
+      },
+      "comparator": {
+        "value": "Phase I material compared with phase V material. Time and influent composition vary together.",
+        "location": "Fig. 3a and Text S1"
+      },
+      "data": {
+        "value": "The original figure images and supplementary document are accessible. Tables S2, S7 and S8 contain numerical entries. A machine-readable per-sample measurement table, specimen crosswalk and permission to redistribute figures were not established.",
+        "location": "Fig. 3a and Text S1"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 3a and Text S1"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 3a and Text S1"
+      },
+      "interpretation_limit": {
+        "value": "Repeat readings do not establish independent culture replication.",
+        "location": "Fig. 3a and Text S1"
+      },
+      "verification_record": "research/verification/verification-SRC-016.md",
+      "scope_reason": "Phase-level endpoints lack a crosswalk to the isolated aggregate fraction. Retained as context for formation."
+    },
+    {
+      "id": "OBS-236",
+      "publication": "SRC-016",
+      "study": "STU-046",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A Chlorella-containing algal–bacterial culture was sampled over five consecutive phases as influent composition changed.",
+        "location": "Main Fig. 1a–b, Tables S2 and S7"
+      },
+      "unit": {
+        "value": "Droplets on air-dried specimen layers. Text S1 reports at least ten repeats. The number of independently operated reactors and the number of granules represented per sample remain unresolved.",
+        "location": "Fig. 3b and Text S1"
+      },
+      "parent_tracking": {
+        "value": "The five phases follow the system over time. Individual cells or granules were not matched across the phase samples.",
+        "location": "Fig. 3b and Text S1"
+      },
+      "breakup": {
+        "value": "Settling, EPS fractionation and sample preparation provide no timed physical breakup of an identified parent.",
+        "location": "Fig. 3b and Text S1"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 3b and Text S1"
+      },
+      "function": {
+        "value": "Surface wettability. Contact angles in degrees are larger for all three probe liquids in phase V.",
+        "location": "Fig. 3b and Text S1"
+      },
+      "timing": {
+        "value": "Phases I and V, spanning days 0–18 and 89–110. The specific assay days were not established.",
+        "location": "Fig. 3b and Text S1; Table S2"
+      },
+      "comparator": {
+        "value": "Phase I material compared with phase V material. Time and influent composition vary together.",
+        "location": "Fig. 3b and Text S1"
+      },
+      "data": {
+        "value": "The original figure images and supplementary document are accessible. Tables S2, S7 and S8 contain numerical entries. A machine-readable per-sample measurement table, specimen crosswalk and permission to redistribute figures were not established.",
+        "location": "Fig. 3b and Text S1"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 3b and Text S1"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 3b and Text S1"
+      },
+      "interpretation_limit": {
+        "value": "Preparation and probe liquid affect the measured angle. It does not measure hydrodynamic breakup.",
+        "location": "Fig. 3b and Text S1"
+      },
+      "verification_record": "research/verification/verification-SRC-016.md",
+      "scope_reason": "Phase-level endpoints lack a crosswalk to the isolated aggregate fraction. Retained as context for formation."
+    },
+    {
+      "id": "OBS-237",
+      "publication": "SRC-016",
+      "study": "STU-046",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A Chlorella-containing algal–bacterial culture was sampled over five consecutive phases as influent composition changed.",
+        "location": "Main Fig. 1a–b, Tables S2 and S7"
+      },
+      "unit": {
+        "value": "Two parameter sets for modeled interactions. The number of independently operated reactors and the number of granules represented per sample remain unresolved.",
+        "location": "Fig. 3c–g and Text S2"
+      },
+      "parent_tracking": {
+        "value": "The five phases follow the system over time. Individual cells or granules were not matched across the phase samples.",
+        "location": "Fig. 3c–g and Text S2"
+      },
+      "breakup": {
+        "value": "Settling, EPS fractionation and sample preparation provide no timed physical breakup of an identified parent.",
+        "location": "Fig. 3c–g and Text S2"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 3c–g and Text S2"
+      },
+      "function": {
+        "value": "Calculated adhesion energetics. Surface-energy terms (mJ/m²) and energy-versus-separation curves are estimated from material measurements.",
+        "location": "Fig. 3c–g and Text S2"
+      },
+      "timing": {
+        "value": "Phases I and V, spanning days 0–18 and 89–110. The specific assay days were not established.",
+        "location": "Fig. 3c–g and Text S2; Table S2"
+      },
+      "comparator": {
+        "value": "Phase I material compared with phase V material. Time and influent composition vary together.",
+        "location": "Fig. 3c–g and Text S2"
+      },
+      "data": {
+        "value": "The original figure images and supplementary document are accessible. Tables S2, S7 and S8 contain numerical entries. A machine-readable per-sample measurement table, specimen crosswalk and permission to redistribute figures were not established.",
+        "location": "Fig. 3c–g and Text S2"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 3c–g and Text S2"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 3c–g and Text S2"
+      },
+      "interpretation_limit": {
+        "value": "The derived barrier is conditional on the adopted interaction model.",
+        "location": "Fig. 3c–g and Text S2"
+      },
+      "verification_record": "research/verification/verification-SRC-016.md",
+      "scope_reason": "Phase-level endpoints lack a crosswalk to the isolated aggregate fraction. Retained as context for formation."
+    },
+    {
+      "id": "OBS-238",
+      "publication": "SRC-016",
+      "study": "STU-046",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A Chlorella-containing algal–bacterial culture was sampled over five consecutive phases as influent composition changed.",
+        "location": "Main Fig. 1a–b, Tables S2 and S7"
+      },
+      "unit": {
+        "value": "Biomass-associated sample for chemical quantification. The number of independently operated reactors and the number of granules represented per sample remain unresolved.",
+        "location": "Fig. 4a, Tables S3–S4"
+      },
+      "parent_tracking": {
+        "value": "The five phases follow the system over time. Individual cells or granules were not matched across the phase samples.",
+        "location": "Fig. 4a, Tables S3–S4"
+      },
+      "breakup": {
+        "value": "Settling, EPS fractionation and sample preparation provide no timed physical breakup of an identified parent.",
+        "location": "Fig. 4a, Tables S3–S4"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 4a, Tables S3–S4"
+      },
+      "function": {
+        "value": "Signalling compounds. Phase-specific AHL concentrations (ng/g) include four analytes, with 3-oxo-C14-HSL dominating both profiles.",
+        "location": "Fig. 4a, Tables S3–S4"
+      },
+      "timing": {
+        "value": "Phases I and V, spanning days 0–18 and 89–110. The specific assay days were not established.",
+        "location": "Fig. 4a, Tables S3–S4; Table S2"
+      },
+      "comparator": {
+        "value": "Phase I material compared with phase V material. Time and influent composition vary together.",
+        "location": "Fig. 4a, Tables S3–S4"
+      },
+      "data": {
+        "value": "The original figure images and supplementary document are accessible. Tables S2, S7 and S8 contain numerical entries. A machine-readable per-sample measurement table, specimen crosswalk and permission to redistribute figures were not established.",
+        "location": "Fig. 4a, Tables S3–S4"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 4a, Tables S3–S4"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 4a, Tables S3–S4"
+      },
+      "interpretation_limit": {
+        "value": "The phase contrast alone does not demonstrate a causal effect on adhesion.",
+        "location": "Fig. 4a, Tables S3–S4"
+      },
+      "verification_record": "research/verification/verification-SRC-016.md",
+      "scope_reason": "Phase-level endpoints lack a crosswalk to the isolated aggregate fraction. Retained as context for formation."
+    },
+    {
+      "id": "OBS-239",
+      "publication": "SRC-016",
+      "study": "STU-046",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A Chlorella-containing algal–bacterial culture was sampled over five consecutive phases as influent composition changed.",
+        "location": "Main Fig. 1a–b, Tables S2 and S7"
+      },
+      "unit": {
+        "value": "Separated EPS fractions from phase samples. The number of independently operated reactors and the number of granules represented per sample remain unresolved.",
+        "location": "Fig. 4b–c and Text S3"
+      },
+      "parent_tracking": {
+        "value": "The five phases follow the system over time. Individual cells or granules were not matched across the phase samples.",
+        "location": "Fig. 4b–c and Text S3"
+      },
+      "breakup": {
+        "value": "Settling, EPS fractionation and sample preparation provide no timed physical breakup of an identified parent.",
+        "location": "Fig. 4b–c and Text S3"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 4b–c and Text S3"
+      },
+      "function": {
+        "value": "Extracellular polymers. Loosely and tightly bound fractions have different protein and polysaccharide contents (mg/g) and excitation/emission spectra. Both fractions have more protein in phase V.",
+        "location": "Fig. 4b–c and Text S3"
+      },
+      "timing": {
+        "value": "Phases I and V, spanning days 0–18 and 89–110. The specific assay days were not established.",
+        "location": "Fig. 4b–c and Text S3; Table S2"
+      },
+      "comparator": {
+        "value": "Phase I material compared with phase V material. Time and influent composition vary together.",
+        "location": "Fig. 4b–c and Text S3"
+      },
+      "data": {
+        "value": "The original figure images and supplementary document are accessible. Tables S2, S7 and S8 contain numerical entries. A machine-readable per-sample measurement table, specimen crosswalk and permission to redistribute figures were not established.",
+        "location": "Fig. 4b–c and Text S3"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 4b–c and Text S3"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 4b–c and Text S3"
+      },
+      "interpretation_limit": {
+        "value": "The spectra and ratios do not specify physical bond strength or where each polymer was located within a granule.",
+        "location": "Fig. 4b–c and Text S3"
+      },
+      "verification_record": "research/verification/verification-SRC-016.md",
+      "scope_reason": "Phase-level endpoints lack a crosswalk to the isolated aggregate fraction. Retained as context for formation."
+    },
+    {
+      "id": "OBS-240",
+      "publication": "SRC-016",
+      "study": "STU-046",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A Chlorella-containing algal–bacterial culture was sampled over five consecutive phases as influent composition changed.",
+        "location": "Main Fig. 1a–b, Tables S2 and S7"
+      },
+      "unit": {
+        "value": "Spectra of extracted and dried EPS fractions. The number of independently operated reactors and the number of granules represented per sample remain unresolved.",
+        "location": "Fig. 5a–b, Fig. S4 and Text S3"
+      },
+      "parent_tracking": {
+        "value": "The five phases follow the system over time. Individual cells or granules were not matched across the phase samples.",
+        "location": "Fig. 5a–b, Fig. S4 and Text S3"
+      },
+      "breakup": {
+        "value": "Settling, EPS fractionation and sample preparation provide no timed physical breakup of an identified parent.",
+        "location": "Fig. 5a–b, Fig. S4 and Text S3"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 5a–b, Fig. S4 and Text S3"
+      },
+      "function": {
+        "value": "Protein secondary structure. Fitted amide-I components differ by fraction. The α-helix share rises in tightly bound EPS but falls in loosely bound EPS.",
+        "location": "Fig. 5a–b, Fig. S4 and Text S3"
+      },
+      "timing": {
+        "value": "Phases I and V, spanning days 0–18 and 89–110. The specific assay days were not established.",
+        "location": "Fig. 5a–b, Fig. S4 and Text S3; Table S2"
+      },
+      "comparator": {
+        "value": "Phase I material compared with phase V material. Time and influent composition vary together.",
+        "location": "Fig. 5a–b, Fig. S4 and Text S3"
+      },
+      "data": {
+        "value": "The original figure images and supplementary document are accessible. Tables S2, S7 and S8 contain numerical entries. A machine-readable per-sample measurement table, specimen crosswalk and permission to redistribute figures were not established.",
+        "location": "Fig. 5a–b, Fig. S4 and Text S3"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 5a–b, Fig. S4 and Text S3"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 5a–b, Fig. S4 and Text S3"
+      },
+      "interpretation_limit": {
+        "value": "Peak deconvolution gives relative fitted components. The same direction does not hold for every fraction.",
+        "location": "Fig. 5a–b, Fig. S4 and Text S3"
+      },
+      "verification_record": "research/verification/verification-SRC-016.md",
+      "scope_reason": "Phase-level endpoints lack a crosswalk to the isolated aggregate fraction. Retained as context for formation."
+    },
+    {
+      "id": "OBS-241",
+      "publication": "SRC-016",
+      "study": "STU-046",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A Chlorella-containing algal–bacterial culture was sampled over five consecutive phases as influent composition changed.",
+        "location": "Main Fig. 1a–b, Tables S2 and S7"
+      },
+      "unit": {
+        "value": "Phase-level taxonomic profiles. The number of independently operated reactors and the number of granules represented per sample remain unresolved.",
+        "location": "Table S7"
+      },
+      "parent_tracking": {
+        "value": "The five phases follow the system over time. Individual cells or granules were not matched across the phase samples.",
+        "location": "Table S7"
+      },
+      "breakup": {
+        "value": "Settling, EPS fractionation and sample preparation provide no timed physical breakup of an identified parent.",
+        "location": "Table S7"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Table S7"
+      },
+      "function": {
+        "value": "Community composition. Chlorella has the highest listed relative proportion in both phase profiles. Other listed genera differ between phases.",
+        "location": "Table S7"
+      },
+      "timing": {
+        "value": "Phases I and V, spanning days 0–18 and 89–110. The specific assay days were not established.",
+        "location": "Table S7; Table S2"
+      },
+      "comparator": {
+        "value": "Phase I material compared with phase V material. Time and influent composition vary together.",
+        "location": "Table S7"
+      },
+      "data": {
+        "value": "The original figure images and supplementary document are accessible. Tables S2, S7 and S8 contain numerical entries. A machine-readable per-sample measurement table, specimen crosswalk and permission to redistribute figures were not established.",
+        "location": "Table S7"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Table S7"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Table S7"
+      },
+      "interpretation_limit": {
+        "value": "Community changes do not identify the organisms in each photographed body.",
+        "location": "Table S7"
+      },
+      "verification_record": "research/verification/verification-SRC-016.md",
+      "scope_reason": "Phase-level endpoints lack a crosswalk to the isolated aggregate fraction. Retained as context for formation."
+    },
+    {
+      "id": "OBS-242",
+      "publication": "SRC-016",
+      "study": "STU-046",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A Chlorella-containing algal–bacterial culture was sampled over five consecutive phases as influent composition changed.",
+        "location": "Main Fig. 1a–b, Tables S2 and S7"
+      },
+      "unit": {
+        "value": "RNA extracted from sampled phase biomass. The number of independently operated reactors and the number of granules represented per sample remain unresolved.",
+        "location": "Fig. 6a–b, Text S4 and Table S8"
+      },
+      "parent_tracking": {
+        "value": "The five phases follow the system over time. Individual cells or granules were not matched across the phase samples.",
+        "location": "Fig. 6a–b, Text S4 and Table S8"
+      },
+      "breakup": {
+        "value": "Settling, EPS fractionation and sample preparation provide no timed physical breakup of an identified parent.",
+        "location": "Fig. 6a–b, Text S4 and Table S8"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. 6a–b, Text S4 and Table S8"
+      },
+      "function": {
+        "value": "Transcript profiles. Phase samples differ in transcripts assigned to amino-acid synthesis, secretion, cell contact and related processes. Table S8 provides expression entries.",
+        "location": "Fig. 6a–b, Text S4 and Table S8"
+      },
+      "timing": {
+        "value": "Phases I and V, spanning days 0–18 and 89–110. The specific assay days were not established.",
+        "location": "Fig. 6a–b, Text S4 and Table S8; Table S2"
+      },
+      "comparator": {
+        "value": "Phase I material compared with phase V material. Time and influent composition vary together.",
+        "location": "Fig. 6a–b, Text S4 and Table S8"
+      },
+      "data": {
+        "value": "The original figure images and supplementary document are accessible. Tables S2, S7 and S8 contain numerical entries. A machine-readable per-sample measurement table, specimen crosswalk and permission to redistribute figures were not established.",
+        "location": "Fig. 6a–b, Text S4 and Table S8"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. 6a–b, Text S4 and Table S8"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. 6a–b, Text S4 and Table S8"
+      },
+      "interpretation_limit": {
+        "value": "Annotations and relative expression do not directly measure enzyme flux or contact between specific partners.",
+        "location": "Fig. 6a–b, Text S4 and Table S8"
+      },
+      "verification_record": "research/verification/verification-SRC-016.md",
+      "scope_reason": "Phase-level endpoints lack a crosswalk to the isolated aggregate fraction. Retained as context for formation."
+    },
+    {
+      "id": "OBS-243",
+      "publication": "SRC-016",
+      "study": "STU-046",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "A Chlorella-containing algal–bacterial culture was sampled over five consecutive phases as influent composition changed.",
+        "location": "Main Fig. 1a–b, Tables S2 and S7"
+      },
+      "unit": {
+        "value": "Sampled biomass normalised to chlorophyll a. The number of independently operated reactors and the number of granules represented per sample remain unresolved.",
+        "location": "Fig. S6"
+      },
+      "parent_tracking": {
+        "value": "The five phases follow the system over time. Individual cells or granules were not matched across the phase samples.",
+        "location": "Fig. S6"
+      },
+      "breakup": {
+        "value": "Settling, EPS fractionation and sample preparation provide no timed physical breakup of an identified parent.",
+        "location": "Fig. S6"
+      },
+      "fragment_identity": {
+        "value": "No separately identified fragment or parent–daughter link was reported.",
+        "location": "Fig. S6"
+      },
+      "function": {
+        "value": "GOGAT activity. Chlorophyll-a-normalised activity is higher in the final phase on the reported activity scale. The full assay unit is unresolved.",
+        "location": "Fig. S6"
+      },
+      "timing": {
+        "value": "Phases I and V, spanning days 0–18 and 89–110. The specific assay days were not established.",
+        "location": "Fig. S6; Table S2"
+      },
+      "comparator": {
+        "value": "Phase I material compared with phase V material. Time and influent composition vary together.",
+        "location": "Fig. S6"
+      },
+      "data": {
+        "value": "The original figure images and supplementary document are accessible. Tables S2, S7 and S8 contain numerical entries. A machine-readable per-sample measurement table, specimen crosswalk and permission to redistribute figures were not established.",
+        "location": "Fig. S6"
+      },
+      "time_series": {
+        "value": "Cohort-level endpoints at the stated sampling windows. Source arrays and sample-specific replication remain unresolved.",
+        "location": "Fig. S6"
+      },
+      "within_parent": {
+        "value": "No experimentally paired retained and rearranged material from a common identified parent.",
+        "location": "Fig. S6"
+      },
+      "interpretation_limit": {
+        "value": "The activity is attributable to the sample. No particle-resolved activity measurements were reported.",
+        "location": "Fig. S6"
+      },
+      "verification_record": "research/verification/verification-SRC-016.md",
+      "scope_reason": "Phase-level endpoints lack a crosswalk to the isolated aggregate fraction. Retained as context for formation."
+    }
+  ]
+}

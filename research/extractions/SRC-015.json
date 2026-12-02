@@ -1,0 +1,387 @@
+{
+  "publications": [
+    {
+      "id": "SRC-015",
+      "candidate": "CAN-089",
+      "status": "approved",
+      "related_publications": [],
+      "citation": "Ma, Y., Chen, Z., Gao, D., Wang, R., Zhang, J., and Deng, J. (2025). Biotic factors shape the structure and dynamics of denitrifying communities within cyanobacterial aggregates. Environmental Research 268, 120754.",
+      "canonical_url": "https://doi.org/10.1016/j.envres.2025.120754",
+      "version": "Version of record. First publication date from Europe PMC MED:39755200. March 2025 issue.",
+      "first_public_publication_date_located": "2025-01-02",
+      "peer_review": "peer-reviewed research article",
+      "language": "English",
+      "pmid": "39755200",
+      "access": "Reviewer B inspected the publisher-indexed field collection Methods, native main Figures 1–5 and every page of the supplementary PDF (Table S1 and Figures S1–S7). Access to the complete main article text was partial. Gao et al. Methods, Data availability and native Figure 1B were inspected for sample overlap.",
+      "data_reuse": "Sample labels, measurement scales and the published figure images were accessible. No numerical Ma marker table, library-to-aliquot key or reuse licence for those measurements was established. Gao et al. deposit OEP003624 is assigned to their study. Its relation to Ma marker libraries requires a sample manifest.",
+      "extractor": "reviewer B",
+      "s1": [
+        "**Start.** Existing bloom aggregates were collected at Shazhu, Lake Taihu, in 2019 with a 200-mesh plankton net and rinsed with deionized water. Their age and material history before collection are unknown.",
+        "**Formation.** Taxonomic profiles describe the material present on each visit. The field series begins after the bodies formed.",
+        "**Cohesion.** Net retention and rinsing select the sampled fraction. The study provides no mechanical measurement of cohesion. Edges in the co-occurrence network quantify statistical associations.",
+        "**Persistence.** The marker-defined populations recur across the season. Their proportions vary among collection dates. The persistence of an individual particle or its activity cannot be inferred.",
+        "**Breakup.** No sampled parent was identified through a breakup event. The removal of nodes in Figure 4 is a computational analysis.",
+        "**Discrimination.** Individually identified bodies would need a directly measured functional baseline, a dated separation event and paired follow-up of retained and rearranged material from the same parent. The field observations do not supply that comparison."
+      ],
+      "verification": {
+        "reviewer": "reviewer A",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-015.md",
+        "evidence_locations": [
+          "Ma Fig. 1 and supplementary Fig. S1, Table S1 and supplementary Figs. S2–S7; Gao Fig. 1B and Methods"
+        ]
+      }
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-044",
+      "publications": [
+        "SRC-015"
+      ],
+      "title": "Seasonal sampling of the Shazhu cyanobacterial aggregate fraction",
+      "system": "Rinsed cyanobacterial aggregate fraction collected at Shazhu, Lake Taihu, in 2019.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "One field campaign with 17 visits. Gao et al. (CAN-1386) Figure 1B shares all 17 collection dates with Ma Figure 1. Treat the field campaign as shared for counting. Individual aliquots, nucleic-acid extracts and marker libraries have no confirmed crosswalk."
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-216",
+      "study": "STU-044",
+      "publication": "SRC-015",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Rinsed cyanobacterial aggregate fraction collected at Shazhu, Lake Taihu, in 2019.",
+        "location": "Site description and sample collection"
+      },
+      "unit": {
+        "value": "One taxonomic profile per collection date and marker across 17 visits. Independent particle counts, field subsamples and replicate libraries per visit are unresolved.",
+        "location": "Fig. 1A and Fig. 2B sample labels and ordination"
+      },
+      "parent_tracking": {
+        "value": "Successive visits collect new aggregate fractions. Individual bodies carry no persistent labels.",
+        "location": "Site description and sample collection and Fig. 1 sample labels"
+      },
+      "breakup": {
+        "value": "The collection and rinsing procedure supplies no dated breakup observation.",
+        "location": "Site description and sample collection"
+      },
+      "fragment_identity": {
+        "value": "No fragment identity or linked parent was reported for these samples.",
+        "location": "Site description and sample collection"
+      },
+      "function": {
+        "value": "Taxon proportions within the nirK marker-defined assemblage (unitless fractions, 0 to 1). The early/late ordination for this same marker reports R² = 0.08, P = 0.432.",
+        "location": "Fig. 1A and Fig. 2B sample labels and ordination"
+      },
+      "timing": {
+        "value": "May 29, June 24 and 28, July 2, 7, 15 and 21, August 6, 13, 21 and 31, September 8, 18 and 25, October 12 and 29, and November 24, 2019",
+        "location": "Fig. 1A and Fig. 2B sample labels and ordination"
+      },
+      "comparator": {
+        "value": "The seasonal contrast groups May–July samples and August–November samples.",
+        "location": "Figs. 1 and 2 and supplementary Fig. S2 caption"
+      },
+      "data": {
+        "value": "Sample labels, measurement scales and the published figure images were accessible. No numerical Ma marker table, library-to-aliquot key or reuse licence for those measurements was established. Gao et al. deposit OEP003624 is assigned to their study. Its relation to Ma marker libraries requires a sample manifest.",
+        "location": "Fig. 1A and Fig. 2B sample labels and ordination and Gao et al. Data availability"
+      },
+      "time_series": {
+        "value": "Plot and collection dates available for a cohort-level series. Exact source values were not located.",
+        "location": "Fig. 1A and Fig. 2B sample labels and ordination"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material was followed from a common parent.",
+        "location": "Site description and sample collection and Fig. 1A and Fig. 2B sample labels and ordination"
+      },
+      "interpretation_limit": {
+        "value": "The displayed fractions describe membership within a marker-defined assemblage and do not measure taxon biomass or nitrogen turnover. Seasonal comparisons use the same material as the plotted profiles.",
+        "location": "Fig. 1A and Fig. 2B sample labels and ordination"
+      },
+      "verification_record": "research/verification/verification-SRC-015.md"
+    },
+    {
+      "id": "OBS-217",
+      "study": "STU-044",
+      "publication": "SRC-015",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Rinsed cyanobacterial aggregate fraction collected at Shazhu, Lake Taihu, in 2019.",
+        "location": "Site description and sample collection"
+      },
+      "unit": {
+        "value": "One taxonomic profile per collection date and marker across 17 visits. Independent particle counts, field subsamples and replicate libraries per visit are unresolved.",
+        "location": "Fig. 1B and Fig. 2C sample labels and ordination"
+      },
+      "parent_tracking": {
+        "value": "Successive visits collect new aggregate fractions. Individual bodies carry no persistent labels.",
+        "location": "Site description and sample collection and Fig. 1 sample labels"
+      },
+      "breakup": {
+        "value": "The collection and rinsing procedure supplies no dated breakup observation.",
+        "location": "Site description and sample collection"
+      },
+      "fragment_identity": {
+        "value": "No fragment identity or linked parent was reported for these samples.",
+        "location": "Site description and sample collection"
+      },
+      "function": {
+        "value": "Taxon proportions within the nirS marker-defined assemblage (unitless fractions, 0 to 1). The early/late ordination for this same marker reports R² = 0.16, P = 0.018.",
+        "location": "Fig. 1B and Fig. 2C sample labels and ordination"
+      },
+      "timing": {
+        "value": "May 29, June 24 and 28, July 2, 7, 15 and 21, August 6, 13, 21 and 31, September 8, 18 and 25, October 12 and 29, and November 24, 2019",
+        "location": "Fig. 1B and Fig. 2C sample labels and ordination"
+      },
+      "comparator": {
+        "value": "The seasonal contrast groups May–July samples and August–November samples.",
+        "location": "Figs. 1 and 2 and supplementary Fig. S2 caption"
+      },
+      "data": {
+        "value": "Sample labels, measurement scales and the published figure images were accessible. No numerical Ma marker table, library-to-aliquot key or reuse licence for those measurements was established. Gao et al. deposit OEP003624 is assigned to their study. Its relation to Ma marker libraries requires a sample manifest.",
+        "location": "Fig. 1B and Fig. 2C sample labels and ordination and Gao et al. Data availability"
+      },
+      "time_series": {
+        "value": "Plot and collection dates available for a cohort-level series. Exact source values were not located.",
+        "location": "Fig. 1B and Fig. 2C sample labels and ordination"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material was followed from a common parent.",
+        "location": "Site description and sample collection and Fig. 1B and Fig. 2C sample labels and ordination"
+      },
+      "interpretation_limit": {
+        "value": "The displayed fractions describe membership within a marker-defined assemblage and do not measure taxon biomass or nitrogen turnover. Seasonal comparisons use the same material as the plotted profiles.",
+        "location": "Fig. 1B and Fig. 2C sample labels and ordination"
+      },
+      "verification_record": "research/verification/verification-SRC-015.md"
+    },
+    {
+      "id": "OBS-218",
+      "study": "STU-044",
+      "publication": "SRC-015",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Rinsed cyanobacterial aggregate fraction collected at Shazhu, Lake Taihu, in 2019.",
+        "location": "Site description and sample collection"
+      },
+      "unit": {
+        "value": "One taxonomic profile per collection date and marker across 17 visits. Independent particle counts, field subsamples and replicate libraries per visit are unresolved.",
+        "location": "Fig. 1C and Fig. 2D sample labels and ordination"
+      },
+      "parent_tracking": {
+        "value": "Successive visits collect new aggregate fractions. Individual bodies carry no persistent labels.",
+        "location": "Site description and sample collection and Fig. 1 sample labels"
+      },
+      "breakup": {
+        "value": "The collection and rinsing procedure supplies no dated breakup observation.",
+        "location": "Site description and sample collection"
+      },
+      "fragment_identity": {
+        "value": "No fragment identity or linked parent was reported for these samples.",
+        "location": "Site description and sample collection"
+      },
+      "function": {
+        "value": "Taxon proportions within the nosZ marker-defined assemblage (unitless fractions, 0 to 1). The early/late ordination for this same marker reports R² = 0.16, P = 0.011.",
+        "location": "Fig. 1C and Fig. 2D sample labels and ordination"
+      },
+      "timing": {
+        "value": "May 29, June 24 and 28, July 2, 7, 15 and 21, August 6, 13, 21 and 31, September 8, 18 and 25, October 12 and 29, and November 24, 2019",
+        "location": "Fig. 1C and Fig. 2D sample labels and ordination"
+      },
+      "comparator": {
+        "value": "The seasonal contrast groups May–July samples and August–November samples.",
+        "location": "Figs. 1 and 2 and supplementary Fig. S2 caption"
+      },
+      "data": {
+        "value": "Sample labels, measurement scales and the published figure images were accessible. No numerical Ma marker table, library-to-aliquot key or reuse licence for those measurements was established. Gao et al. deposit OEP003624 is assigned to their study. Its relation to Ma marker libraries requires a sample manifest.",
+        "location": "Fig. 1C and Fig. 2D sample labels and ordination and Gao et al. Data availability"
+      },
+      "time_series": {
+        "value": "Plot and collection dates available for a cohort-level series. Exact source values were not located.",
+        "location": "Fig. 1C and Fig. 2D sample labels and ordination"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material was followed from a common parent.",
+        "location": "Site description and sample collection and Fig. 1C and Fig. 2D sample labels and ordination"
+      },
+      "interpretation_limit": {
+        "value": "The displayed fractions describe membership within a marker-defined assemblage and do not measure taxon biomass or nitrogen turnover. Seasonal comparisons use the same material as the plotted profiles.",
+        "location": "Fig. 1C and Fig. 2D sample labels and ordination"
+      },
+      "verification_record": "research/verification/verification-SRC-015.md"
+    },
+    {
+      "id": "OBS-219",
+      "study": "STU-044",
+      "publication": "SRC-015",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Rinsed cyanobacterial aggregate fraction collected at Shazhu, Lake Taihu, in 2019.",
+        "location": "Site description and sample collection"
+      },
+      "unit": {
+        "value": "One reported ratio per marker and collection date in a six-visit subset. The number of aggregates, field subsamples and technical replicates per value is unresolved.",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "parent_tracking": {
+        "value": "Successive visits collect new aggregate fractions. Individual bodies carry no persistent labels.",
+        "location": "Site description and sample collection and Fig. 1 sample labels"
+      },
+      "breakup": {
+        "value": "The collection and rinsing procedure supplies no dated breakup observation.",
+        "location": "Site description and sample collection"
+      },
+      "fragment_identity": {
+        "value": "No fragment identity or linked parent was reported for these samples.",
+        "location": "Site description and sample collection"
+      },
+      "function": {
+        "value": "Relative abundance of the nirK-encoding community in total aggregate-associated communities, as labeled by the authors for the qRT-PCR assay (unitless relative abundance).",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "timing": {
+        "value": "June 24, July 15, August 21, September 25, October 29 and November 24, 2019",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "comparator": {
+        "value": "Compare the six sampled dates in the same field campaign.",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "data": {
+        "value": "Sample labels, measurement scales and the published figure images were accessible. No numerical Ma marker table, library-to-aliquot key or reuse licence for those measurements was established. Gao et al. deposit OEP003624 is assigned to their study. Its relation to Ma marker libraries requires a sample manifest.",
+        "location": "Supplementary Fig. S1 and caption, p. 1 and Gao et al. Data availability"
+      },
+      "time_series": {
+        "value": "Plot and collection dates available for a cohort-level series. Exact source values were not located.",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material was followed from a common parent.",
+        "location": "Site description and sample collection and Supplementary Fig. S1 and caption, p. 1"
+      },
+      "interpretation_limit": {
+        "value": "The six stacked bars show relative assay signals. The calibration, denominator calculation and absolute copies per unit biomass are unresolved. No direct process-rate assay is shown.",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "verification_record": "research/verification/verification-SRC-015.md"
+    },
+    {
+      "id": "OBS-220",
+      "study": "STU-044",
+      "publication": "SRC-015",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Rinsed cyanobacterial aggregate fraction collected at Shazhu, Lake Taihu, in 2019.",
+        "location": "Site description and sample collection"
+      },
+      "unit": {
+        "value": "One reported ratio per marker and collection date in a six-visit subset. The number of aggregates, field subsamples and technical replicates per value is unresolved.",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "parent_tracking": {
+        "value": "Successive visits collect new aggregate fractions. Individual bodies carry no persistent labels.",
+        "location": "Site description and sample collection and Fig. 1 sample labels"
+      },
+      "breakup": {
+        "value": "The collection and rinsing procedure supplies no dated breakup observation.",
+        "location": "Site description and sample collection"
+      },
+      "fragment_identity": {
+        "value": "No fragment identity or linked parent was reported for these samples.",
+        "location": "Site description and sample collection"
+      },
+      "function": {
+        "value": "Relative abundance of the nirS-encoding community in total aggregate-associated communities, as labeled by the authors for the qRT-PCR assay (unitless relative abundance).",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "timing": {
+        "value": "June 24, July 15, August 21, September 25, October 29 and November 24, 2019",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "comparator": {
+        "value": "Compare the six sampled dates in the same field campaign.",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "data": {
+        "value": "Sample labels, measurement scales and the published figure images were accessible. No numerical Ma marker table, library-to-aliquot key or reuse licence for those measurements was established. Gao et al. deposit OEP003624 is assigned to their study. Its relation to Ma marker libraries requires a sample manifest.",
+        "location": "Supplementary Fig. S1 and caption, p. 1 and Gao et al. Data availability"
+      },
+      "time_series": {
+        "value": "Plot and collection dates available for a cohort-level series. Exact source values were not located.",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material was followed from a common parent.",
+        "location": "Site description and sample collection and Supplementary Fig. S1 and caption, p. 1"
+      },
+      "interpretation_limit": {
+        "value": "The six stacked bars show relative assay signals. The calibration, denominator calculation and absolute copies per unit biomass are unresolved. No direct process-rate assay is shown.",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "verification_record": "research/verification/verification-SRC-015.md"
+    },
+    {
+      "id": "OBS-221",
+      "study": "STU-044",
+      "publication": "SRC-015",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Rinsed cyanobacterial aggregate fraction collected at Shazhu, Lake Taihu, in 2019.",
+        "location": "Site description and sample collection"
+      },
+      "unit": {
+        "value": "One reported ratio per marker and collection date in a six-visit subset. The number of aggregates, field subsamples and technical replicates per value is unresolved.",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "parent_tracking": {
+        "value": "Successive visits collect new aggregate fractions. Individual bodies carry no persistent labels.",
+        "location": "Site description and sample collection and Fig. 1 sample labels"
+      },
+      "breakup": {
+        "value": "The collection and rinsing procedure supplies no dated breakup observation.",
+        "location": "Site description and sample collection"
+      },
+      "fragment_identity": {
+        "value": "No fragment identity or linked parent was reported for these samples.",
+        "location": "Site description and sample collection"
+      },
+      "function": {
+        "value": "Relative abundance of the nosZ-encoding community in total aggregate-associated communities, as labeled by the authors for the qRT-PCR assay (unitless relative abundance).",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "timing": {
+        "value": "June 24, July 15, August 21, September 25, October 29 and November 24, 2019",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "comparator": {
+        "value": "Compare the six sampled dates in the same field campaign.",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "data": {
+        "value": "Sample labels, measurement scales and the published figure images were accessible. No numerical Ma marker table, library-to-aliquot key or reuse licence for those measurements was established. Gao et al. deposit OEP003624 is assigned to their study. Its relation to Ma marker libraries requires a sample manifest.",
+        "location": "Supplementary Fig. S1 and caption, p. 1 and Gao et al. Data availability"
+      },
+      "time_series": {
+        "value": "Plot and collection dates available for a cohort-level series. Exact source values were not located.",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "within_parent": {
+        "value": "No paired retained and rearranged material was followed from a common parent.",
+        "location": "Site description and sample collection and Supplementary Fig. S1 and caption, p. 1"
+      },
+      "interpretation_limit": {
+        "value": "The six stacked bars show relative assay signals. The calibration, denominator calculation and absolute copies per unit biomass are unresolved. No direct process-rate assay is shown.",
+        "location": "Supplementary Fig. S1 and caption, p. 1"
+      },
+      "verification_record": "research/verification/verification-SRC-015.md"
+    }
+  ]
+}

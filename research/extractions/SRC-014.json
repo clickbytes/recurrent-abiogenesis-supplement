@@ -1,0 +1,430 @@
+{
+  "publications": [
+    {
+      "id": "SRC-014",
+      "candidate": "CAN-076",
+      "status": "approved",
+      "related_publications": [],
+      "citation": "Wejnerowski et al. (2023), *Empirical testing of cryoconite granulation: Role of cyanobacteria in the formation of key biogenic structure darkening glaciers in polar regions*. Journal of Phycology 59, 939–949.",
+      "canonical_url": "https://doi.org/10.1111/jpy.13372",
+      "version": "Peer-reviewed version of record, compared against institutional accepted manuscript",
+      "first_public_publication_date_located": "2023-08-12",
+      "peer_review": "peer-reviewed research article",
+      "language": "English",
+      "access": "Reviewer C inspected the institutional accepted manuscript and final version of record, visually opening final Figs. 1–6, accepted Figs. 2–6, and the 19-row table in Appendix S2 p. 1. Read the model code and output in Appendix S2 pp. 2–9. Appendix S4 images and the native input workbook were unavailable.",
+      "data_reuse": "Article and Appendix S2 publicly readable. Redistribution rights for primary figures, software and data were not established. Working copies are private.",
+      "extractor": "reviewer C",
+      "s1": [
+        "**Start.** Field cryoconite from four localities supplied isolated filaments for stock cultures. The experiment began with inocula from cultured strains. No natural parent granule was traced into a well (pp. 940–942, Fig. 1).",
+        "**Formation.** Wells developed discrete organomineral bodies and some developed mats. Weekly photographs show strain 102 with quartz during the last three months of incubation. Multiple bodies appear in some frames (pp. 942–945, Figs. 3–4, Appendix S2 p. 1).",
+        "**Cohesion.** Stained filament sheaths and material connecting filaments are visible. Light microscopy and SEM resolve filaments on a cemented surface. No detachment force or causal EPS-removal experiment was reported (pp. 942, 945–946, Figs. 2, 5–6).",
+        "**Persistence.** The 12 weekly panels document structural change within a treatment. The photographs supply neither continuous identities for the objects nor a time series of physiological function (p. 944, Fig. 4).",
+        "**Breakup.** Initial vortex separation provided isolates, and routine shaking disturbed incubations. Neither operation has a tracked parent, measured split, identified daughter, or post-breakup function (pp. 941–943).",
+        "**Discriminating observation.** Track individually identified granules before a timed split, then compare sustained function in matched retained and rearranged portions. The study has no such comparison. [Q-001](Q-001.md)"
+      ],
+      "verification": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-014.md",
+        "evidence_locations": [
+          "Journal PDF pp. 941–946, Figs. 1–6; Appendix S2 p. 1 counts and printed model code"
+        ]
+      }
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-041",
+      "publications": [
+        "SRC-014"
+      ],
+      "title": "Arctic cyanobacterial isolates in mineral-substrate wells",
+      "system": "Four cryoconite-derived strains and one mixed Greenland treatment in a single six-month well experiment.",
+      "stage": "v0.3",
+      "additional_stages": [
+        "v0.3.1"
+      ],
+      "boundary_status": "One experiment supplies both endpoints, the time-lapse example and microscopy. Images and Appendix S2 summarize overlapping material. Specific well/field correspondence is undocumented."
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-202",
+      "study": "STU-041",
+      "publication": "SRC-014",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "Granule formation across treatments in the Arctic-isolate experiment.",
+        "location": "Fig. 3a p. 943, Results p. 945, Appendix S2 pp. 1–3, 5–6, 8"
+      },
+      "unit": {
+        "value": "Group-level granule-positive counts from well scoring. Four wells per experimental group. Appendix S2 prints 19 rows, with ambiguous group labels. No independent replicate count for individual granules.",
+        "location": "Fig. 3a p. 943, Results p. 945, Appendix S2 pp. 1–3, 5–6, 8"
+      },
+      "parent_tracking": {
+        "value": "Cultured isolates were traced to field sites. No natural parent granule or individual daughter body was traced into this endpoint.",
+        "location": "Methods pp. 940–943, Fig. 3a p. 943, Results p. 945, Appendix S2 pp. 1–3, 5–6, 8"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Rounded body occurrence. The authors report a substrate-associated difference and no detectable single-versus-mixed strain effect. No measured physiological rate.",
+        "location": "Fig. 3a p. 943, Results p. 945, Appendix S2 pp. 1–3, 5–6, 8"
+      },
+      "timing": {
+        "value": "Six-month experiment. The counts have no weekly labels or event times.",
+        "location": "Fig. 3a p. 943, Results p. 945, Appendix S2 pp. 1–3, 5–6, 8"
+      },
+      "comparator": {
+        "value": "Water and mineral substrates, and one versus two strains. Ground rock was restricted to Greenland material.",
+        "location": "Fig. 3a p. 943, Results p. 945, Appendix S2 pp. 1–3, 5–6, 8"
+      },
+      "data": {
+        "value": "S2 provides grouped occurrence counts, code and estimates. The input workbook is referenced but absent from the repository deposit.",
+        "location": "Fig. 3a p. 943, Results p. 945, Appendix S2 pp. 1–3, 5–6, 8"
+      },
+      "time_series": {
+        "value": "Grouped endpoint only.",
+        "location": "Fig. 3a p. 943, Results p. 945, Appendix S2 pp. 1–3, 5–6, 8"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 3a p. 943, Results p. 945, Appendix S2 pp. 1–3, 5–6, 8"
+      },
+      "interpretation_limit": {
+        "value": "The final graph headers on p. 943 and Appendix S2 pp. 8–9 identify Fig. 3a as granules and 3b as mats. The Results on p. 945 reverses the letters. The manuscript figure has the same header order. In the native S2 table every Total is four. The printed binomial response pairs successes with Total, which R treats as failures, rather than pairing successes with the remaining wells. Read the fitted curves as reported model outputs. Raw well proportions require the printed counts. Rows GCEŁ and GCŁE have different codes but similar truncated descriptions and counts. GWE names Greenland in its description and Sweden in its strain field. Original workbook and well identifiers were unavailable. Strain 104 plus cryoconite is pictured as a granule in Fig. 6a, while the SLC row reports zero granules and four mats. The published material does not identify which table row or scoring time supplied that image.",
+        "location": "Fig. 3a p. 943, Results p. 945, Appendix S2 pp. 1–3, 5–6, 8"
+      },
+      "verification_record": "research/verification/verification-SRC-014.md"
+    },
+    {
+      "id": "OBS-203",
+      "study": "STU-041",
+      "publication": "SRC-014",
+      "status": "approved",
+      "stage": "v0.3.1",
+      "system": {
+        "value": "Mat formation across treatments in the Arctic-isolate experiment.",
+        "location": "Fig. 3b p. 943, Results p. 945, Appendix S2 pp. 1, 3–4, 6–7, 9"
+      },
+      "unit": {
+        "value": "Same treatment wells as the granule endpoint, scored separately for carpet-like growth. Four wells per group. No raw well IDs.",
+        "location": "Fig. 3b p. 943, Results p. 945, Appendix S2 pp. 1, 3–4, 6–7, 9"
+      },
+      "parent_tracking": {
+        "value": "Cultured isolates were traced to field sites. No natural parent granule or individual daughter body was traced into this endpoint.",
+        "location": "Methods pp. 940–943, Fig. 3b p. 943, Results p. 945, Appendix S2 pp. 1, 3–4, 6–7, 9"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Mat-positive wells per group. The authors report no detectable substrate effect or single-versus-mixed strain effect.",
+        "location": "Fig. 3b p. 943, Results p. 945, Appendix S2 pp. 1, 3–4, 6–7, 9"
+      },
+      "timing": {
+        "value": "Same six-month experiment. Each row aggregates wells across a treatment without a weekly index.",
+        "location": "Fig. 3b p. 943, Results p. 945, Appendix S2 pp. 1, 3–4, 6–7, 9"
+      },
+      "comparator": {
+        "value": "Water, mineral substrates and strain groups, with incomplete crossing of rock and strain.",
+        "location": "Fig. 3b p. 943, Results p. 945, Appendix S2 pp. 1, 3–4, 6–7, 9"
+      },
+      "data": {
+        "value": "Published S2 table and fitted output. Full workbook not located.",
+        "location": "Fig. 3b p. 943, Results p. 945, Appendix S2 pp. 1, 3–4, 6–7, 9"
+      },
+      "time_series": {
+        "value": "Endpoint counts only.",
+        "location": "Fig. 3b p. 943, Results p. 945, Appendix S2 pp. 1, 3–4, 6–7, 9"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 3b p. 943, Results p. 945, Appendix S2 pp. 1, 3–4, 6–7, 9"
+      },
+      "interpretation_limit": {
+        "value": "The final graph headers on p. 943 and Appendix S2 pp. 8–9 identify Fig. 3a as granules and 3b as mats. The Results on p. 945 reverses the letters. The manuscript figure has the same header order. In the native S2 table every Total is four. The printed binomial response pairs successes with Total, which R treats as failures, rather than pairing successes with the remaining wells. Read the fitted curves as reported model outputs. Raw well proportions require the printed counts. Rows GCEŁ and GCŁE have different codes but similar truncated descriptions and counts. GWE names Greenland in its description and Sweden in its strain field. Original workbook and well identifiers were unavailable. Strain 104 plus cryoconite is pictured as a granule in Fig. 6a, while the SLC row reports zero granules and four mats. The published material does not identify which table row or scoring time supplied that image.",
+        "location": "Fig. 3b p. 943, Results p. 945, Appendix S2 pp. 1, 3–4, 6–7, 9"
+      },
+      "verification_record": "research/verification/verification-SRC-014.md"
+    },
+    {
+      "id": "OBS-204",
+      "study": "STU-041",
+      "publication": "SRC-014",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "Weekly quartz-treatment images in the Arctic-isolate experiment.",
+        "location": "Fig. 4 p. 944, Fig. 1 p. 941, Experimental design pp. 942–943"
+      },
+      "unit": {
+        "value": "Twelve ordered images of strain 102 with quartz, some showing several bodies. Four replicates per group in the experiment. No specimen identifiers or replicate-resolved image archive.",
+        "location": "Fig. 4 p. 944, Fig. 1 p. 941, Experimental design pp. 942–943"
+      },
+      "parent_tracking": {
+        "value": "Cultured isolates were traced to field sites. No natural parent granule or individual daughter body was traced into this endpoint.",
+        "location": "Methods pp. 940–943, Fig. 4 p. 944, Fig. 1 p. 941, Experimental design pp. 942–943"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Visible shape, boundaries and distribution of material. Field and scale change across the series (2 or 5 mm bars). No scored physiological endpoint.",
+        "location": "Fig. 4 p. 944, Fig. 1 p. 941, Experimental design pp. 942–943"
+      },
+      "timing": {
+        "value": "Weekly during months 3–6. Frames numbered 1–12, without exact acquisition dates.",
+        "location": "Fig. 4 p. 944, Fig. 1 p. 941, Experimental design pp. 942–943"
+      },
+      "comparator": {
+        "value": "Successive weeks in the illustrated treatment. No matched rearrangement condition.",
+        "location": "Fig. 4 p. 944, Fig. 1 p. 941, Experimental design pp. 942–943"
+      },
+      "data": {
+        "value": "Published weekly composite. Raw fields and time stamps unavailable.",
+        "location": "Fig. 4 p. 944, Fig. 1 p. 941, Experimental design pp. 942–943"
+      },
+      "time_series": {
+        "value": "A weekly qualitative treatment sequence can be reconstructed. Object-level persistence and rates cannot be resolved.",
+        "location": "Fig. 4 p. 944, Fig. 1 p. 941, Experimental design pp. 942–943"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 4 p. 944, Fig. 1 p. 941, Experimental design pp. 942–943"
+      },
+      "interpretation_limit": {
+        "value": "Apparent changes in number or outline could reflect field selection, magnification or movement.",
+        "location": "Fig. 4 p. 944, Fig. 1 p. 941, Experimental design pp. 942–943"
+      },
+      "verification_record": "research/verification/verification-SRC-014.md"
+    },
+    {
+      "id": "OBS-205",
+      "study": "STU-041",
+      "publication": "SRC-014",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "Granule surface structure by light microscopy in the Arctic-isolate experiment.",
+        "location": "Fig. 5a–b p. 945, Results pp. 945–946"
+      },
+      "unit": {
+        "value": "Two illustrated fields from mixed 102/103 plus rock and strain 103 plus rock. Number of independent granules imaged is unspecified.",
+        "location": "Fig. 5a–b p. 945, Results pp. 945–946"
+      },
+      "parent_tracking": {
+        "value": "Cultured isolates were traced to field sites. No natural parent granule or individual daughter body was traced into this endpoint.",
+        "location": "Methods pp. 940–943, Fig. 5a–b p. 945, Results pp. 945–946"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "External filaments and a dense region visible at the boundary. The dotted boundary is in panel a. Core anoxia is inferred by authors without an oxygen measurement.",
+        "location": "Fig. 5a–b p. 945, Results pp. 945–946"
+      },
+      "timing": {
+        "value": "Images have no assigned sampling week.",
+        "location": "Fig. 5a–b p. 945, Results pp. 945–946"
+      },
+      "comparator": {
+        "value": "Illustrative different treatments. No matched or quantified contrast.",
+        "location": "Fig. 5a–b p. 945, Results pp. 945–946"
+      },
+      "data": {
+        "value": "Published panels. Native field archives and underlying measurements unavailable.",
+        "location": "Fig. 5a–b p. 945, Results pp. 945–946"
+      },
+      "time_series": {
+        "value": "No repeated object measurement.",
+        "location": "Fig. 5a–b p. 945, Results pp. 945–946"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 5a–b p. 945, Results pp. 945–946"
+      },
+      "interpretation_limit": {
+        "value": "Two fields describe organisation without estimating frequency or adhesive force.",
+        "location": "Fig. 5a–b p. 945, Results pp. 945–946"
+      },
+      "verification_record": "research/verification/verification-SRC-014.md"
+    },
+    {
+      "id": "OBS-206",
+      "study": "STU-041",
+      "publication": "SRC-014",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "Granule ultrastructure by SEM in the Arctic-isolate experiment.",
+        "location": "Fig. 6a,c p. 946, Results p. 945, Appendix S2 p. 1"
+      },
+      "unit": {
+        "value": "Two SEM fields of material labelled strain 104 plus treated cryoconite and mixed Greenland strains plus quartz. Number of independent granules unspecified.",
+        "location": "Fig. 6a,c p. 946, Results p. 945, Appendix S2 p. 1"
+      },
+      "parent_tracking": {
+        "value": "Cultured isolates were traced to field sites. No natural parent granule or individual daughter body was traced into this endpoint.",
+        "location": "Methods pp. 940–943, Fig. 6a,c p. 946, Results p. 945, Appendix S2 p. 1"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Protruding and surface-associated filaments on bounded material. A dense particle and surrounding strands are visible. EPS-mediated binding is an interpretation without a direct force test.",
+        "location": "Fig. 6a,c p. 946, Results p. 945, Appendix S2 p. 1"
+      },
+      "timing": {
+        "value": "Single SEM preparations with no week specified.",
+        "location": "Fig. 6a,c p. 946, Results p. 945, Appendix S2 p. 1"
+      },
+      "comparator": {
+        "value": "Two material examples under different treatments, with no matched structural comparator.",
+        "location": "Fig. 6a,c p. 946, Results p. 945, Appendix S2 p. 1"
+      },
+      "data": {
+        "value": "Published SEM panels only.",
+        "location": "Fig. 6a,c p. 946, Results p. 945, Appendix S2 p. 1"
+      },
+      "time_series": {
+        "value": "No trajectory.",
+        "location": "Fig. 6a,c p. 946, Results p. 945, Appendix S2 p. 1"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 6a,c p. 946, Results p. 945, Appendix S2 p. 1"
+      },
+      "interpretation_limit": {
+        "value": "The SLC row for the corresponding 104/cryoconite treatment records zero granule-positive wells. The image is a morphology observation without a resolved scoring-time or well ID.",
+        "location": "Fig. 6a,c p. 946, Results p. 945, Appendix S2 p. 1"
+      },
+      "verification_record": "research/verification/verification-SRC-014.md"
+    },
+    {
+      "id": "OBS-207",
+      "study": "STU-041",
+      "publication": "SRC-014",
+      "status": "approved",
+      "stage": "v0.3.1",
+      "system": {
+        "value": "Mat ultrastructure by SEM in the Arctic-isolate experiment.",
+        "location": "Fig. 6b and caption p. 946, Results p. 945"
+      },
+      "unit": {
+        "value": "One SEM field labelled a mat of strain 102. No well ID, clear substrate, or replicate count.",
+        "location": "Fig. 6b and caption p. 946, Results p. 945"
+      },
+      "parent_tracking": {
+        "value": "Cultured isolates were traced to field sites. No natural parent granule or individual daughter body was traced into this endpoint.",
+        "location": "Methods pp. 940–943, Fig. 6b and caption p. 946, Results p. 945"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Interconnected filament bundles and spaces visible in a single field. The caption identifies mat material. The adjacent prose describes a granule surface.",
+        "location": "Fig. 6b and caption p. 946, Results p. 945"
+      },
+      "timing": {
+        "value": "Single field with no assigned sampling week.",
+        "location": "Fig. 6b and caption p. 946, Results p. 945"
+      },
+      "comparator": {
+        "value": "The other panels depict material labelled as granules from other treatments.",
+        "location": "Fig. 6b and caption p. 946, Results p. 945"
+      },
+      "data": {
+        "value": "Published SEM panel only.",
+        "location": "Fig. 6b and caption p. 946, Results p. 945"
+      },
+      "time_series": {
+        "value": "No trajectory.",
+        "location": "Fig. 6b and caption p. 946, Results p. 945"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 6b and caption p. 946, Results p. 945"
+      },
+      "interpretation_limit": {
+        "value": "Retain as a mat endpoint per caption, pending clarification of mat versus granule surface in the prose.",
+        "location": "Fig. 6b and caption p. 946, Results p. 945"
+      },
+      "verification_record": "research/verification/verification-SRC-014.md"
+    },
+    {
+      "id": "OBS-208",
+      "study": "STU-041",
+      "publication": "SRC-014",
+      "status": "approved",
+      "stage": "v0.3.1",
+      "system": {
+        "value": "Sheaths of cultured filament isolates in the Arctic-isolate experiment.",
+        "location": "Fig. 2a–d p. 942, staining methods p. 943, Results pp. 944–945"
+      },
+      "unit": {
+        "value": "Paired illustrative prepared and stained views from four named isolates. Sampled cultures are distinct from tracked granules. No field or replicate denominator.",
+        "location": "Fig. 2a–d p. 942, staining methods p. 943, Results pp. 944–945"
+      },
+      "parent_tracking": {
+        "value": "Cultured isolates were traced to field sites. No natural parent granule or individual daughter body was traced into this endpoint.",
+        "location": "Methods pp. 940–943, Fig. 2a–d p. 942, staining methods p. 943, Results pp. 944–945"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Sheaths and stained material around isolated trichomes. Staining documents polysaccharide-associated material at the filament scale.",
+        "location": "Fig. 2a–d p. 942, staining methods p. 943, Results pp. 944–945"
+      },
+      "timing": {
+        "value": "Stock-culture endpoint without a reported sampling week.",
+        "location": "Fig. 2a–d p. 942, staining methods p. 943, Results pp. 944–945"
+      },
+      "comparator": {
+        "value": "Strain groups and preparation types. No manipulation of binding strength.",
+        "location": "Fig. 2a–d p. 942, staining methods p. 943, Results pp. 944–945"
+      },
+      "data": {
+        "value": "Published microscopy panels with scale bars.",
+        "location": "Fig. 2a–d p. 942, staining methods p. 943, Results pp. 944–945"
+      },
+      "time_series": {
+        "value": "Endpoint only.",
+        "location": "Fig. 2a–d p. 942, staining methods p. 943, Results pp. 944–945"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 2a–d p. 942, staining methods p. 943, Results pp. 944–945"
+      },
+      "interpretation_limit": {
+        "value": "The stain provides context for cohesion but supplies no aggregate-level experiment isolating the role of EPS.",
+        "location": "Fig. 2a–d p. 942, staining methods p. 943, Results pp. 944–945"
+      },
+      "verification_record": "research/verification/verification-SRC-014.md"
+    }
+  ]
+}

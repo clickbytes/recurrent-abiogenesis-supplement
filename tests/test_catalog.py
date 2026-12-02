@@ -255,6 +255,18 @@ class CatalogTests(unittest.TestCase):
                   for s in c["discovery"] if s.get("method") == "citation traversal"]
         self.assertCountEqual(routes, [(r["seed_route"], r["seed_doi"]) for r in rows])
 
+    def test_repeated_bibliography_positions_preserve_one_candidate(self):
+        target = citation(1, source_id="22", pmid="22", direction="backward")
+        rows = [dict(target, entry=i, citation_occurrence=i) for i in (50, 51)]
+        path = self.citations("positions.jsonl", rows)
+        bundle = catalog.read_citations(path)
+        result = catalog.propose(self.initial, [], [bundle])
+        log, = result["citation_import_log"]
+        self.assertEqual((log["unique_edge_count"], log["mapped_candidate_count"]), (2, 1))
+        positions = [s["citation_occurrence"] for c in result["candidates"]
+                     for s in c["discovery"] if s.get("method") == "citation traversal"]
+        self.assertCountEqual(positions, [50, 51])
+
     def test_citation_only_preserves_seed_stage_assessment_and_edge_provenance(self):
         rows = [
             citation(1, source_id="22", doi="https://doi.org/10.1000/A", pmid="22",

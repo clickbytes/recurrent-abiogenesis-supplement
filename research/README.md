@@ -10,6 +10,17 @@
 | [SRC-006](SRC-006.md) | Partial access: aerobic-seed conversion morphology; extraction pending |
 | [SRC-007](SRC-007.md) | Partial access: official supplement inspected; extraction pending |
 | [SRC-008](SRC-008.md) | Cryoconite extraction withheld pending original figure/supplement inspection |
+| [SRC-009](SRC-009.md) | Isotope incorporation in collected colonies |
+| [SRC-010](SRC-010.md) | Treatment effects on suspension transmittance in Table 1 |
+| [SRC-011](SRC-011.md) | Oxygen profiles in granular samples from reactors |
+| [SRC-012](SRC-012.md) | Cryoconite observations awaiting extraction |
+| [SRC-013](SRC-013.md) | Picocyanobacterial cluster in Tara Oceans imagery |
+| [SRC-014](SRC-014.md) | Granule and mat formation, weekly treatment photographs and filament microscopy |
+| [SRC-015](SRC-015.md) | Denitrifier marker composition in washed cyanobacterial aggregates |
+| [SRC-016](SRC-016.md) | Phase-specific morphology and settling of algal–bacterial granules |
+| [SRC-017](SRC-017.md) | Microscopy of Chlorella-containing granules |
+| [SRC-018](SRC-018.md) | Granule size and morphology across nitrogen sources |
+| [SRC-019](SRC-019.md) | Granule shape and size across stirring conditions |
 | [CLM-001](CLM-001.md) | Verdicts on shape, function and fragment recovery |
 | [Q-001](Q-001.md) | Missing parent–fragment comparison |
 | [DEC-001](DEC-001.md) | Pairing unit and recovery scoring |
@@ -18,4 +29,5 @@ For a contribution, add one source card and update the claim or question it info
 
 ## Review preparation
 
-Five cards have approved extractions under [PROTO-001](PROTO-001.md), supported by [batch 001 verification](verification-batch-001.md) and [batch 002 verification](verification-batch-002.md). Their 70 approved aggregate-series records cover 14 campaign/material families without asserting independent specimens. Three additional sources remain partial or pending. The whole register contains 19 families and 106 observation records, including seven contextual and 29 pending observations. Consult the [calibration](calibration.md), [uncertainties](uncertainties.md), [search snapshot](../data/search/v0.3/README.md), [citation traversal](citation-traversal.md) and [task ledger](tasks.md). The authoritative [Markdown register](records.md) distinguishes candidates, publications, studies and observation series; generated tables exclude pending and context-only observations. Templates are in `research/templates/`.
+The [task ledger](tasks.md) records current counts, open assignments and the last verified branch preview. The [evidence supplement](../manuscript/supplements/S2.md) derives its tables from the [review register](records.md), which distinguishes candidate records, publications, study designs and observation series. The [calibration](calibration.md), [uncertainty register](uncertainties.md) and [search snapshot](../data/search/v0.3/README.md) document how the evidence was selected.
+
