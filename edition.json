@@ -1,0 +1,7 @@
+{
+  "edition": "v0.2",
+  "reading_order": [
+    "manuscript/granule-history.md",
+    "manuscript/supplements/S1.md"
+  ]
+}
