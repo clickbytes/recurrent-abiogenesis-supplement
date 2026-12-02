@@ -53,6 +53,32 @@ class ReviewTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "reconcile"):
             review.validate(self.root)
 
+    def test_citation_import_reconciles_row_and_lookup(self):
+        lookup = {"seed": "SRC-001", "direction": "backward", "service": "Crossref REST"}
+        self.data["publication_cutoff"] = "2026-12-02"
+        self.data["candidates"][0]["discovery"] = [{
+            **lookup, "method": "citation traversal", "edge_sha256": "edge", "input_sha256": "bundle",
+            "publication_cutoff": "2026-12-02", "input_row": 1,
+        }]
+        row = {"edge_sha256": "edge", "input_row": 1, "candidate": "CAN-001"}
+        count = {**lookup, "edge_count": 1}
+        self.data["citation_import_log"] = [{
+            "input_sha256": "bundle", "candidate_stage": "v0.3", "publication_cutoff": "2026-12-02",
+            "edge_count": 1, "unique_edge_count": 1, "mapped_candidate_count": 1,
+            "edge_to_candidate": [row], "lookup_counts": [count],
+        }]
+        self.save()
+        review.validate(self.root)
+        row["input_row"] = 2
+        self.save()
+        with self.assertRaisesRegex(ValueError, "candidate provenance"):
+            review.validate(self.root)
+        row["input_row"] = 1
+        count["direction"] = "forward"
+        self.save()
+        with self.assertRaisesRegex(ValueError, "lookup counts"):
+            review.validate(self.root)
+
     def test_missingness_and_positive_locator(self):
         self.observation()
         self.save()

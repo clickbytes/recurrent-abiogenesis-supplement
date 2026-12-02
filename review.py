@@ -1,4 +1,5 @@
 """Validate the local Markdown review register and derive approved evidence tables."""
+from collections import Counter, defaultdict
 import csv
 import io
 import json
@@ -17,6 +18,43 @@ def load(root):
     if len(blocks) != 1:
         raise ValueError("Review register requires exactly one json review block")
     return json.loads(blocks[0])
+
+
+def validate_citation_imports(data, canonical):
+    discoveries = defaultdict(dict)
+    for candidate in data["candidates"]:
+        for source in candidate["discovery"]:
+            if source.get("method") != "citation traversal":
+                continue
+            edges = discoveries[source["input_sha256"]]
+            edge = source["edge_sha256"]
+            detail = (source["input_row"], canonical[candidate["id"]],
+                      source["seed"], source["direction"], source["service"])
+            if edges.setdefault(edge, detail) != detail:
+                raise ValueError("Citation edge has conflicting provenance or candidate")
+            if source["publication_cutoff"] != data["publication_cutoff"]:
+                raise ValueError("Citation discovery cutoff differs from review")
+
+    imports = data.get("citation_import_log", [])
+    if set(discoveries) - {entry["input_sha256"] for entry in imports}:
+        raise ValueError("Citation discoveries lack an import log")
+    for entry in imports:
+        rows = entry["edge_to_candidate"]
+        edges = discoveries[entry["input_sha256"]]
+        if (entry["publication_cutoff"] != data["publication_cutoff"]
+                or entry["candidate_stage"] not in STAGES
+                or len(rows) != entry["edge_count"] or len(edges) != entry["unique_edge_count"]
+                or len(rows) != len(edges) or {r["edge_sha256"] for r in rows} != set(edges)
+                or len({r["candidate"] for r in rows}) != entry["mapped_candidate_count"]):
+            raise ValueError("Citation import scope, mapping or counts do not reconcile")
+        for row in rows:
+            if edges[row["edge_sha256"]][:2] != (row["input_row"], canonical.get(row["candidate"])):
+                raise ValueError("Citation import row differs from candidate provenance")
+        expected = Counter(detail[2:] for detail in edges.values())
+        counts = entry["lookup_counts"]
+        reported = {(r["seed"], r["direction"], r["service"]): r["edge_count"] for r in counts}
+        if len(reported) != len(counts) or dict(expected) != reported:
+            raise ValueError("Citation lookup counts do not reconcile")
 
 
 def validate(root, release=False):
@@ -62,6 +100,7 @@ def validate(root, release=False):
                     or related['candidate'] == record['id']
                     or not related.get('relation') or not related.get('record')):
                 raise ValueError("Invalid related candidate relationship")
+    canonical = {}
     for candidate in data['candidates']:
         visited = set()
         current = candidate
@@ -70,6 +109,7 @@ def validate(root, release=False):
                 raise ValueError('Cyclic duplicate candidate relationship')
             visited.add(current['id'])
             current = groups['candidates'][current['duplicate_of']]
+        canonical[candidate["id"]] = current["id"]
     for record in data["publications"]:
         if not (root / "research" / (record["id"] + ".md")).is_file():
             raise ValueError("Missing source card")
@@ -135,6 +175,7 @@ def validate(root, release=False):
             raise ValueError("Import discovery counts or candidate relationships do not reconcile")
         if imported["protocol"] != data["protocol"] or imported["publication_cutoff"] != data["publication_cutoff"]:
             raise ValueError("Import protocol or publication cutoff differs from review")
+    validate_citation_imports(data, canonical)
     if release:
         edition = json.loads((root / "edition.json").read_text(encoding="utf-8"))["edition"]
         scope = data["stages"].get(edition, {})

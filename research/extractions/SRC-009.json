@@ -1,0 +1,919 @@
+{
+  "protocol": "PROTO-001",
+  "publications": [
+    {
+      "id": "SRC-009",
+      "candidate": "CAN-036",
+      "status": "pending",
+      "related_publications": [],
+      "citation": "Foster, Sztejrenszus and Kuypers (2013). *Measuring carbon and N₂ fixation in field populations of colonial and free-living unicellular cyanobacteria using nanometer-scale secondary ion mass spectrometry*, *Journal of Phycology* 49(3), 502–516.",
+      "canonical_url": "https://doi.org/10.1111/jpy.12057",
+      "version": "Publisher version of record dated 2013-03-25. Wiley article history dates first accepted-article publication 2013-02-18. June 2013 issue.",
+      "first_public_publication_date_located": "2013-02-18",
+      "version_of_record_date": "2013-03-25",
+      "peer_review": "peer-reviewed regular article",
+      "language": "English",
+      "pmid": "27007039",
+            "access": "Full primary 15-page Max Planck publisher PDF (item_2484493_2, file 3251109) and Wiley text/metadata inspected 2026-12-02 17:41:16 UTC. Original main Figs. 1–4 and Tables 1–3 viewed. Wiley lists native Table S1 (DOCX), Figs. S1 and S2 (TIFF), but files unavailable on attempted links.",
+      "data_reuse": "PDF and Wiley HTML are publicly readable; Crossref VoR link points to Wiley terms, not an explicit permissive licence. Native figure reuse rights, raw NanoSIMS/ROI, count and EA-IRMS data availability not established. Do not redistribute article and graphical assets based on readability alone.",
+      "extractor": "reviewer A",
+      "s1": [
+        "**Start.** Existing bounded field colonies and free cells were already distinguishable around the experiment (Fig. 1a–b, Methods p. 504). Table 1 at 0 h reports 3–50 cells per colony (mean 17 ± 6.8 SE). It does not show naïve starting material or the first assembly event.",
+        "**Formation.** Table 1 describes separate specimens at 0, 3.8, 12.3 and 18.3 h. The middle sample has a wider distribution of cells per colony, but different colonies, cell proliferation, handling and sampling are not distinguished. No individually observed formation path is documented.",
+        "**Cohesion.** Fig. 3b,d most clearly shows an intercellular matrix distinguishable from cell ROIs, with comparatively high carbon label and low nitrogen label. The authors report a higher sulfur-to-carbon signal in the matrix (Results p. 506, Fig. S1 unavailable). Location and isotope enrichment support structured association, not a measured force, mechanical failure threshold or causally tested adhesive function.",
+        "**Persistence.** Separate colonies remain observable through 18.3 h (Table 1). Figs. 2–4 and Table 2 show isotope assimilation over intervals ending at 3.8, 12.3 and 18.3 h. They do not measure continuously on the same colonies or establish retained function through loss of structure. Daytime cellular nitrogen labelling could include uptake of label fixed and released by other organisms (Discussion pp. 512–513).",
+        "**Breakup.** No intentionally timed split, identified released fragment, or post-breakup function was tracked in the inspected design. Mixing, filtration and fixation are sample preparation and might alter apparent colonies, not observed breakup events (Methods pp. 503–504).",
+        "**Proposed discrimination.** Record baseline geometry and function in identifiable wet colonies, then link material through a timed split and compare matched retained-architecture and rearranged portions with the same light and media history. Follow early and later functional measurements and separate incorporation of labelled dissolved nitrogen from direct fixation if using this endpoint. This is a proposed design addressing gaps in Figs. 1–4, not a result or prerequisite for study eligibility. [Q-001](Q-001.md)"
+      ]
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-030",
+      "publications": [
+        "SRC-009"
+      ],
+      "title": "Station ALOHA pelagic field phenotypes and parallel destructive dual-isotope bottle series",
+      "system": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
+      "stage": "v0.3",
+      "boundary_status": "Proposed one field collection/experiment family. Fig. 1 field exemplars and parallel microscopy/NanoSIMS and EA-IRMS endpoints do not establish independently sampled cruises or replicate treatments. The described schedule assigns one bottle per destructive analytical route/time point from 12 total bottles. Additional bottle allocation is not reported.",
+      "related_studies": [
+        "STU-031"
+      ]
+    },
+    {
+      "id": "STU-031",
+      "publications": [
+        "SRC-009"
+      ],
+      "title": "Linear phenotype observed within the Station ALOHA incubation family",
+      "system": "Connected linear group phenotype of Crocosphaera watsonii-like cells, provisionally v0.3.1. Same ALOHA field sample and incubation experiment as STU-030. Not a tracked fragment or independently assigned experimental cohort.",
+      "stage": "v0.3.1",
+      "boundary_status": "Proposed observation stratum in the same experiment and bottles as STU-030. No statistical independence or separate field collection is implied.",
+      "related_studies": [
+        "STU-030"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-150",
+      "study": "STU-030",
+      "publication": "SRC-009",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
+        "location": "Fig. 1; Methods pp. 503–504"
+      },
+      "unit": {
+        "value": "One representative field view pictured per phenotype. Number of colonies photographed or independently selected field images not reported.",
+        "location": "Fig. 1a–b, p. 506; Methods p. 504, Microscopic identification; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No linked field objects or event history in the displayed figures.",
+        "location": "Fig. 1a–b caption and Results p. 505"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Direct blue-excitation epifluorescence views of field free cells and groups held in a matrix; scale 5 µm. Colony classification is ≥3 cells in matrix, not a measured force.",
+        "location": "Fig. 1a–b, p. 506; Methods p. 504, Microscopic identification"
+      },
+      "timing": {
+        "value": "Field during the study, before the deck incubation according to Results p. 505. Image times within the cruise and elapsed time between views are not reported.",
+        "location": "Fig. 1a–b caption and Results p. 505"
+      },
+      "comparator": {
+        "value": "Separate field exemplars, free-living vs colonial. No linked same-object control.",
+        "location": "Fig. 1a–b, p. 506; Methods p. 504, Microscopic identification"
+      },
+      "data": {
+        "value": "Published article summary and figures only. No raw image planes, ROI tables or original microscopic counts located. Native supplements not opened.",
+        "location": "Fig. 1a–b, p. 506; Methods p. 504, Microscopic identification"
+      },
+      "time_series": {
+        "value": "No numerical time series. Representative field morphology only.",
+        "location": "Fig. 1a–b, p. 506; Methods p. 504, Microscopic identification"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Image resolves a distinct colonial group but no assembly or breakup event.",
+        "location": "Fig. 1a–b, p. 506; Methods p. 504, Microscopic identification"
+      }
+    },
+    {
+      "id": "OBS-151",
+      "study": "STU-030",
+      "publication": "SRC-009",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
+        "location": "Fig. 1; Methods pp. 503–504"
+      },
+      "unit": {
+        "value": "Whole seawater incubated in 4.4 L transparent bottles. Methods describe one destructive NanoSIMS/microscopy bottle per endpoint, separate from one whole-water EA-IRMS bottle per endpoint. Twelve bottles filled overall; disposition of others is not reported. Between 7 and 80 randomly selected grids per filter at 150,062.5 µm²/grid. Microscopic colonies per endpoint not reported.",
+        "location": "Table 1 p. 506; Methods p. 504, Microscopic counts; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No same object tracking. Preformed groups drawn from one collection. Different bottles and destructive filters at each elapsed time. Cell outlines are ROI assignments, not evidence of lineage.",
+        "location": "Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Cells per colony, mean ± SE and range at 0/3.8/12.3/18.3 h: 17 ± 6.8 (3–50), 19 ± 6 (4–69), 37 ± 10 (3–242), 33 ± 8 (3–196).",
+        "location": "Table 1 p. 506; Methods p. 504, Microscopic counts"
+      },
+      "timing": {
+        "value": "0, 3.8, 12.3, 18.3 h from isotope addition on 24 July 2009, final sample 25 July. Destructive endpoint gap sizes are 3.8, 8.5 and 6.0 h. Later two roughly 7.5 h light plus 4.8 and 10.8 h dark. Use methods schedule and printed table headings over 3.5 and 18.8 h prose.",
+        "location": "Methods p. 503, Water collection and incubation experiments; Tables 1–2"
+      },
+      "comparator": {
+        "value": "Cross-endpoint comparison of different sampled colonies. Free cells are not a cells-per-colony comparator.",
+        "location": "Table 1 p. 506; Methods p. 504, Microscopic counts"
+      },
+      "data": {
+        "value": "Published article summary and figures only. No raw image planes, ROI tables or original microscopic counts located. Native supplements not opened.",
+        "location": "Table 1 p. 506; Methods p. 504, Microscopic counts"
+      },
+      "time_series": {
+        "value": "Exact elapsed times and published point summaries are recoverable as a destructive cohort series. Not fit-ready for a same-parent trajectory or post-breakup function.",
+        "location": "Table 1 p. 506; Methods p. 504, Microscopic counts"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Table 1 reports max 242 and final SE 8; Results prose says 243 and Discussion p. 511 gives SE 9. Handling can affect apparent colony sizes. No causal inference on formation or increase within specific bodies.",
+        "location": "Table 1 p. 506; Methods p. 504, Microscopic counts"
+      }
+    },
+    {
+      "id": "OBS-152",
+      "study": "STU-030",
+      "publication": "SRC-009",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
+        "location": "Fig. 1; Methods pp. 503–504"
+      },
+      "unit": {
+        "value": "Whole seawater incubated in 4.4 L transparent bottles. Methods describe one destructive NanoSIMS/microscopy bottle per endpoint, separate from one whole-water EA-IRMS bottle per endpoint. Twelve bottles filled overall; disposition of others is not reported. Four filters, 7–80 randomly selected 150,062.5 µm² grids per filter. 3,849 cells enumerated (2,726 colonial, 1,123 free). Biological field collection n=1.",
+        "location": "Table 1 p. 506; Methods p. 504, Microscopic counts; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No same object tracking. Preformed groups drawn from one collection. Different bottles and destructive filters at each elapsed time. Cell outlines are ROI assignments, not evidence of lineage.",
+        "location": "Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Direct counts normalised to cells L⁻¹ water by phenotype. Colonial 6.32e3, 8.16e3, 1.01e4, 1.62e3; free 4.78e3, 5.15e3, 6.33e3, 3.52e3 at the four times. Cells contained in colonies are not counts of colonies.",
+        "location": "Table 1 p. 506; Methods p. 504, Microscopic counts"
+      },
+      "timing": {
+        "value": "0, 3.8, 12.3, 18.3 h from isotope addition on 24 July 2009, final sample 25 July. Destructive endpoint gap sizes are 3.8, 8.5 and 6.0 h. Later two roughly 7.5 h light plus 4.8 and 10.8 h dark. Use methods schedule and printed table headings over 3.5 and 18.8 h prose.",
+        "location": "Methods p. 503, Water collection and incubation experiments; Tables 1–2"
+      },
+      "comparator": {
+        "value": "Free-living cells collected in the same incubation as the colonies, stratified by morphology and division. Not a controlled intervention, matched fragments or independently randomised groups.",
+        "location": "Table 1 p. 506; Methods p. 504, Microscopic counts"
+      },
+      "data": {
+        "value": "Published article summary and figures only. No raw image planes, ROI tables or original microscopic counts located. Native supplements not opened.",
+        "location": "Table 1 p. 506; Methods p. 504, Microscopic counts"
+      },
+      "time_series": {
+        "value": "Exact elapsed times and published point summaries are recoverable as a destructive cohort series. Not fit-ready for a same-parent trajectory or post-breakup function.",
+        "location": "Table 1 p. 506; Methods p. 504, Microscopic counts"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Table 1 shows fewer colonial than free cells per litre at 18.3 h, contrary to the Results wording about colonial predominance at every endpoint.",
+        "location": "Table 1 p. 506; Methods p. 504, Microscopic counts"
+      }
+    },
+    {
+      "id": "OBS-153",
+      "study": "STU-030",
+      "publication": "SRC-009",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
+        "location": "Fig. 1; Methods pp. 503–504"
+      },
+      "unit": {
+        "value": "Whole seawater incubated in 4.4 L transparent bottles. Methods describe one destructive NanoSIMS/microscopy bottle per endpoint, separate from one whole-water EA-IRMS bottle per endpoint. Twelve bottles filled overall; disposition of others is not reported. Per Table 2, colonial nondividing cell n=18/56/68/93 and dividing n=0/12/1/2 at 0/3.8/12.3/18.3 h. Free-living nondividing cell n=4/8/11/13 and dividing n=6/6/3/2. Cells nested in sampled colonies, filter, bottle and shared field collection. Image planes are technical. Colony n outside the specific heterogeneity subset is not reported.",
+        "location": "Fig. 2a–b p. 508; Table 2 p. 507; Methods pp. 504–505; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No same object tracking. Preformed groups drawn from one collection. Different bottles and destructive filters at each elapsed time. Cell outlines are ROI assignments, not evidence of lineage.",
+        "location": "Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "ROI-derived cell diameters in µm. Nondividing colonial means 8.03, 6.85, 6.45, 5.94; free-living means 4.32, 6.46, 4.70, 4.78. Table supplies ranges and SE. Dividing cells are kept separate.",
+        "location": "Fig. 2a–b p. 508; Table 2 p. 507; Methods pp. 504–505"
+      },
+      "timing": {
+        "value": "0, 3.8, 12.3, 18.3 h from isotope addition on 24 July 2009, final sample 25 July. Destructive endpoint gap sizes are 3.8, 8.5 and 6.0 h. Later two roughly 7.5 h light plus 4.8 and 10.8 h dark. Use methods schedule and printed table headings over 3.5 and 18.8 h prose.",
+        "location": "Methods p. 503, Water collection and incubation experiments; Tables 1–2"
+      },
+      "comparator": {
+        "value": "Free-living cells collected in the same incubation as the colonies, stratified by morphology and division. Not a controlled intervention, matched fragments or independently randomised groups.",
+        "location": "Fig. 2a–b p. 508; Table 2 p. 507; Methods pp. 504–505"
+      },
+      "data": {
+        "value": "Published article summary and figures only. No raw image planes, ROI tables or original microscopic counts located. Native supplements not opened.",
+        "location": "Fig. 2a–b p. 508; Table 2 p. 507; Methods pp. 504–505"
+      },
+      "time_series": {
+        "value": "Exact elapsed times and published point summaries are recoverable as a destructive cohort series. Not fit-ready for a same-parent trajectory or post-breakup function.",
+        "location": "Fig. 2a–b p. 508; Table 2 p. 507; Methods pp. 504–505"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Chemical fixation can shrink specimens. Diameter is an individual-cell endpoint inside a physical body, not the diameter of that body.",
+        "location": "Fig. 2a–b p. 508; Table 2 p. 507; Methods pp. 504–505"
+      }
+    },
+    {
+      "id": "OBS-154",
+      "study": "STU-030",
+      "publication": "SRC-009",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
+        "location": "Fig. 1; Methods pp. 503–504"
+      },
+      "unit": {
+        "value": "Whole seawater incubated in 4.4 L transparent bottles. Methods describe one destructive NanoSIMS/microscopy bottle per endpoint, separate from one whole-water EA-IRMS bottle per endpoint. Twelve bottles filled overall; disposition of others is not reported. Per Table 2, colonial nondividing cell n=18/56/68/93 and dividing n=0/12/1/2 at 0/3.8/12.3/18.3 h. Free-living nondividing cell n=4/8/11/13 and dividing n=6/6/3/2. Cells nested in sampled colonies, filter, bottle and shared field collection. Image planes are technical. Colony n outside the specific heterogeneity subset is not reported.",
+        "location": "Figs. 2c–d p. 508, 3a–b/e–f/i–j and 4a p. 509; Table 2 p. 507; Methods p. 505 eqs. 1–3; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No same object tracking. Preformed groups drawn from one collection. Different bottles and destructive filters at each elapsed time. Cell outlines are ROI assignments, not evidence of lineage.",
+        "location": "Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Measured ¹³C atom% and derived carbon fixation (fmol C cell⁻¹ h⁻¹). Nondividing colonial means ± SE 90.3 ± 7.0, 34.6 ± 2.72, 10.6 ± 0.55 and free means 70.2 ± 15.2, 14.4 ± 1.41, 6.43 ± 1.14 at 3.8, 12.3 and 18.3 h. Rate derived from enrichment, estimated cellular C (sphere volume/allometry), bottle isotope labelling and full elapsed time. 0 h no rate.",
+        "location": "Figs. 2c–d p. 508, 3a–b/e–f/i–j and 4a p. 509; Table 2 p. 507; Methods p. 505 eqs. 1–3"
+      },
+      "timing": {
+        "value": "0, 3.8, 12.3, 18.3 h from isotope addition on 24 July 2009, final sample 25 July. Destructive endpoint gap sizes are 3.8, 8.5 and 6.0 h. Later two roughly 7.5 h light plus 4.8 and 10.8 h dark. Use methods schedule and printed table headings over 3.5 and 18.8 h prose.",
+        "location": "Methods p. 503, Water collection and incubation experiments; Tables 1–2"
+      },
+      "comparator": {
+        "value": "Free-living cells collected in the same incubation as the colonies, stratified by morphology and division. Not a controlled intervention, matched fragments or independently randomised groups.",
+        "location": "Figs. 2c–d p. 508, 3a–b/e–f/i–j and 4a p. 509; Table 2 p. 507; Methods p. 505 eqs. 1–3"
+      },
+      "data": {
+        "value": "Published article summary and figures only. No raw image planes, ROI tables or original microscopic counts located. Native supplements not opened.",
+        "location": "Figs. 2c–d p. 508, 3a–b/e–f/i–j and 4a p. 509; Table 2 p. 507; Methods p. 505 eqs. 1–3"
+      },
+      "time_series": {
+        "value": "Exact elapsed times and published point summaries are recoverable as a destructive cohort series. Not fit-ready for a same-parent trajectory or post-breakup function.",
+        "location": "Figs. 2c–d p. 508, 3a–b/e–f/i–j and 4a p. 509; Table 2 p. 507; Methods p. 505 eqs. 1–3"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Instrument isotope maps constructed as summed pixel counts over drift-corrected scan planes with cell ROIs. Methods describe 22 zero-time cells for correction, without specifying membership of this subset. Table 2's complete zero-time rows include other phenotypes and cells and should not be substituted as calibration n. Rates are derived assimilation, not directly measured CO₂ flux or intact-colony net oxygen production.",
+        "location": "Figs. 2c–d p. 508, 3a–b/e–f/i–j and 4a p. 509; Table 2 p. 507; Methods p. 505 eqs. 1–3"
+      }
+    },
+    {
+      "id": "OBS-155",
+      "study": "STU-030",
+      "publication": "SRC-009",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
+        "location": "Fig. 1; Methods pp. 503–504"
+      },
+      "unit": {
+        "value": "Whole seawater incubated in 4.4 L transparent bottles. Methods describe one destructive NanoSIMS/microscopy bottle per endpoint, separate from one whole-water EA-IRMS bottle per endpoint. Twelve bottles filled overall; disposition of others is not reported. Per Table 2, colonial nondividing cell n=18/56/68/93 and dividing n=0/12/1/2 at 0/3.8/12.3/18.3 h. Free-living nondividing cell n=4/8/11/13 and dividing n=6/6/3/2. Cells nested in sampled colonies, filter, bottle and shared field collection. Image planes are technical. Colony n outside the specific heterogeneity subset is not reported.",
+        "location": "Figs. 2e–f p. 508, 3c–d/g–h/k–l and 4b p. 509; Table 2 p. 507; Methods p. 505 eqs. 1–2,4; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No same object tracking. Preformed groups drawn from one collection. Different bottles and destructive filters at each elapsed time. Cell outlines are ROI assignments, not evidence of lineage.",
+        "location": "Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Measured ¹⁵N atom%, active counts and inferred N fixation in fmol N cell⁻¹ h⁻¹. Nondividing colonial means ± SE 0.26 ± 0.05 (49/56), 0.59 ± 0.08 (56/68), 0.66 ± 0.07 (93/93). Free means 0.14 ± 0.09 (4/8), 0.50 ± 0.12 (11/11), 0.76 ± 0.12 (13/13). Inactive cells excluded from mean by Table 2 note c. Cellular N estimated using C:N 8.6. Baseline rate not applicable.",
+        "location": "Figs. 2e–f p. 508, 3c–d/g–h/k–l and 4b p. 509; Table 2 p. 507; Methods p. 505 eqs. 1–2,4"
+      },
+      "timing": {
+        "value": "0, 3.8, 12.3, 18.3 h from isotope addition on 24 July 2009, final sample 25 July. Destructive endpoint gap sizes are 3.8, 8.5 and 6.0 h. Later two roughly 7.5 h light plus 4.8 and 10.8 h dark. Use methods schedule and printed table headings over 3.5 and 18.8 h prose.",
+        "location": "Methods p. 503, Water collection and incubation experiments; Tables 1–2"
+      },
+      "comparator": {
+        "value": "Free-living cells collected in the same incubation as the colonies, stratified by morphology and division. Not a controlled intervention, matched fragments or independently randomised groups.",
+        "location": "Figs. 2e–f p. 508, 3c–d/g–h/k–l and 4b p. 509; Table 2 p. 507; Methods p. 505 eqs. 1–2,4"
+      },
+      "data": {
+        "value": "Published article summary and figures only. No raw image planes, ROI tables or original microscopic counts located. Native supplements not opened.",
+        "location": "Figs. 2e–f p. 508, 3c–d/g–h/k–l and 4b p. 509; Table 2 p. 507; Methods p. 505 eqs. 1–2,4"
+      },
+      "time_series": {
+        "value": "Exact elapsed times and published point summaries are recoverable as a destructive cohort series. Not fit-ready for a same-parent trajectory or post-breakup function.",
+        "location": "Figs. 2e–f p. 508, 3c–d/g–h/k–l and 4b p. 509; Table 2 p. 507; Methods p. 505 eqs. 1–2,4"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Instrument isotope maps constructed as summed pixel counts over drift-corrected scan planes with cell ROIs. Methods describe 22 zero-time cells for correction, without specifying membership of this subset. Table 2's complete zero-time rows include other phenotypes and cells and should not be substituted as calibration n. Nonuniform gas dissolution and uptake of nitrogen label released by co-occurring organisms may affect attribution. Table 3 switches 18.3 h phenotype labels relative to Table 2/Fig. 4b. Table 2 prints anomalous 1 (1) in the 12.3 h dividing-colonial percent/count row. One dividing cell is not added to the nondividing estimates.",
+        "location": "Figs. 2e–f p. 508, 3c–d/g–h/k–l and 4b p. 509; Table 2 p. 507; Methods p. 505 eqs. 1–2,4"
+      }
+    },
+    {
+      "id": "OBS-156",
+      "study": "STU-030",
+      "publication": "SRC-009",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
+        "location": "Fig. 1; Methods pp. 503–504"
+      },
+      "unit": {
+        "value": "Whole seawater incubated in 4.4 L transparent bottles. Methods describe one destructive NanoSIMS/microscopy bottle per endpoint, separate from one whole-water EA-IRMS bottle per endpoint. Twelve bottles filled overall; disposition of others is not reported. Per Table 2, colonial nondividing cell n=18/56/68/93 and dividing n=0/12/1/2 at 0/3.8/12.3/18.3 h. Free-living nondividing cell n=4/8/11/13 and dividing n=6/6/3/2. Cells nested in sampled colonies, filter, bottle and shared field collection. Image planes are technical. Colony n outside the specific heterogeneity subset is not reported.",
+        "location": "Fig. 2g–h p. 508; Results p. 510; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No same object tracking. Preformed groups drawn from one collection. Different bottles and destructive filters at each elapsed time. Cell outlines are ROI assignments, not evidence of lineage.",
+        "location": "Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Plot of cellular ¹³C:¹⁵N signal, authors' plotted unit atom%, by collected phenotype and time; derived jointly from cell isotope measurements in OBS-154–155. Not an independent direct assay of cellular elemental C:N.",
+        "location": "Fig. 2g–h p. 508; Results p. 510"
+      },
+      "timing": {
+        "value": "0, 3.8, 12.3, 18.3 h from isotope addition on 24 July 2009, final sample 25 July. Destructive endpoint gap sizes are 3.8, 8.5 and 6.0 h. Later two roughly 7.5 h light plus 4.8 and 10.8 h dark. Use methods schedule and printed table headings over 3.5 and 18.8 h prose.",
+        "location": "Methods p. 503, Water collection and incubation experiments; Tables 1–2"
+      },
+      "comparator": {
+        "value": "Free-living cells collected in the same incubation as the colonies, stratified by morphology and division. Not a controlled intervention, matched fragments or independently randomised groups.",
+        "location": "Fig. 2g–h p. 508; Results p. 510"
+      },
+      "data": {
+        "value": "Published article summary and figures only. No raw image planes, ROI tables or original microscopic counts located. Native supplements not opened.",
+        "location": "Fig. 2g–h p. 508; Results p. 510"
+      },
+      "time_series": {
+        "value": "Bins and graph summaries available. Exact paired numerator and denominator values unavailable.",
+        "location": "Fig. 2g–h p. 508; Results p. 510"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Use Fig. 2g–h axis and caption. Results contains a stray reference to Fig. 4g–h, which does not exist. Tracer ratios are not resource transfer measurements.",
+        "location": "Fig. 2g–h p. 508; Results p. 510"
+      },
+      "derived_from_observations": [
+        "OBS-154",
+        "OBS-155"
+      ]
+    },
+    {
+      "id": "OBS-157",
+      "study": "STU-030",
+      "publication": "SRC-009",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
+        "location": "Fig. 1; Methods pp. 503–504"
+      },
+      "unit": {
+        "value": "Cellular ROI outlines and surrounding matrix within representative images. Figure shows selected frames, not a representative replicate count. Independently sampled colonies and matrix ROIs for panel display not enumerated.",
+        "location": "Fig. 3b,f,j p. 509 (comparators a,e,i); Results p. 506; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No same object tracking. Preformed groups drawn from one collection. Different bottles and destructive filters at each elapsed time. Cell outlines are ROI assignments, not evidence of lineage.",
+        "location": "Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Intercellular ¹³C/¹²C ratio maps. Comparatively enriched matrix signal, particularly in Fig. 3b. No tabulated matrix region ratio or matrix carbon mass.",
+        "location": "Fig. 3b,f,j p. 509 (comparators a,e,i); Results p. 506"
+      },
+      "timing": {
+        "value": "Representative views at the 3.8, 12.3 and 18.3 h destructive endpoints. No zero-time matrix map shown. Panel b/d at 3.8 h is clearest matrix contrast.",
+        "location": "Fig. 3 caption; Methods p. 503"
+      },
+      "comparator": {
+        "value": "Intercellular material vs cellular ROI and free-living phenotype, spatial maps not a matched structural intervention.",
+        "location": "Fig. 3b,f,j p. 509 (comparators a,e,i); Results p. 506"
+      },
+      "data": {
+        "value": "Published article summary and figures only. No raw image planes, ROI tables or original microscopic counts located. Native supplements not opened.",
+        "location": "Fig. 3b,f,j p. 509 (comparators a,e,i); Results p. 506"
+      },
+      "time_series": {
+        "value": "Qualitative maps across endpoint times; no fit-ready matrix uptake or retention series.",
+        "location": "Fig. 3b,f,j p. 509 (comparators a,e,i); Results p. 506"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Location of labelled C is directly shown, but not a tracer route isolated from cells, direct adhesive mechanism or causal benefit.",
+        "location": "Fig. 3b,f,j p. 509 (comparators a,e,i); Results p. 506"
+      }
+    },
+    {
+      "id": "OBS-158",
+      "study": "STU-030",
+      "publication": "SRC-009",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
+        "location": "Fig. 1; Methods pp. 503–504"
+      },
+      "unit": {
+        "value": "Cellular ROI outlines and surrounding matrix within representative images. Figure shows selected frames, not a representative replicate count. Independently sampled colonies and matrix ROIs for panel display not enumerated.",
+        "location": "Fig. 3d,h,l p. 509 (comparators c,g,k); Results p. 506; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No same object tracking. Preformed groups drawn from one collection. Different bottles and destructive filters at each elapsed time. Cell outlines are ROI assignments, not evidence of lineage.",
+        "location": "Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Intercellular ¹⁵N/¹⁴N ratio maps. Matrix signal remains relatively low in the displayed colony regions, notably d. No absolute matrix nitrogen or measured isotope flux.",
+        "location": "Fig. 3d,h,l p. 509 (comparators c,g,k); Results p. 506"
+      },
+      "timing": {
+        "value": "Representative views at the 3.8, 12.3 and 18.3 h destructive endpoints. No zero-time matrix map shown. Panel b/d at 3.8 h is clearest matrix contrast.",
+        "location": "Fig. 3 caption; Methods p. 503"
+      },
+      "comparator": {
+        "value": "Intercellular material vs cellular ROI and free-living phenotype, spatial maps not a matched structural intervention.",
+        "location": "Fig. 3d,h,l p. 509 (comparators c,g,k); Results p. 506"
+      },
+      "data": {
+        "value": "Published article summary and figures only. No raw image planes, ROI tables or original microscopic counts located. Native supplements not opened.",
+        "location": "Fig. 3d,h,l p. 509 (comparators c,g,k); Results p. 506"
+      },
+      "time_series": {
+        "value": "Qualitative endpoint maps only; no fit-ready matrix N trajectory.",
+        "location": "Fig. 3d,h,l p. 509 (comparators c,g,k); Results p. 506"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Matrix signal does not independently establish oxygen limitation or flux. The sulfur comparison is from Fig. S1 cited in Results and was not checked visually.",
+        "location": "Fig. 3d,h,l p. 509 (comparators c,g,k); Results p. 506"
+      }
+    },
+    {
+      "id": "OBS-159",
+      "study": "STU-030",
+      "publication": "SRC-009",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
+        "location": "Fig. 1; Methods pp. 503–504"
+      },
+      "unit": {
+        "value": "Methods report 8, 7, 9 colonies at 3.8, 12.3 and 18.3 h (4–22 sampled cells per colony). Nested cells; not independent bottles. Do not assign these counts to all microscopic colony summaries.",
+        "location": "Fig. 3b,d,f,h,j,l p. 509; Methods p. 505; Results p. 510; cited unavailable Table S1/Fig. S2; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No same object tracking. Preformed groups drawn from one collection. Different bottles and destructive filters at each elapsed time. Cell outlines are ROI assignments, not evidence of lineage.",
+        "location": "Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Within-colony spatial variation in carbon and nitrogen label visually resolvable in the main ratio images. Reported supplemental co-enrichment summaries are above each colony's mean, not absolute fixation thresholds. Their values were not verified against native files.",
+        "location": "Fig. 3b,d,f,h,j,l p. 509; Methods p. 505; Results p. 510; cited unavailable Table S1/Fig. S2"
+      },
+      "timing": {
+        "value": "3.8, 12.3, 18.3 h; no comparable 0 h heterogeneity summary or same-colony tracking.",
+        "location": "Methods p. 503, Water collection and incubation experiments; Tables 1–2"
+      },
+      "comparator": {
+        "value": "Cell positions and ROIs within a sampled body; comparison across positions does not track events or separate fixed-label redistribution.",
+        "location": "Fig. 3b,d,f,h,j,l p. 509; Methods p. 505; Results p. 510; cited unavailable Table S1/Fig. S2"
+      },
+      "data": {
+        "value": "Main image panels and article descriptions opened. Native Table S1 and Fig. S2 unavailable; no raw cell-by-colony matrix.",
+        "location": "Fig. 3b,d,f,h,j,l p. 509; Methods p. 505; Results p. 510; cited unavailable Table S1/Fig. S2"
+      },
+      "time_series": {
+        "value": "No independently reconstructed numeric domain-level history. Selected images are not the full population.",
+        "location": "Fig. 3b,d,f,h,j,l p. 509; Methods p. 505; Results p. 510; cited unavailable Table S1/Fig. S2"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Qualitative heterogeneity is supported by main Fig. 3. Exact supplemental percentages and claims of peripheral fixation or diazocyte identity are unresolved; position, cell cycle, diffusion and isotope transfer can alter the patterns.",
+        "location": "Fig. 3b,d,f,h,j,l p. 509; Methods p. 505; Results p. 510; cited unavailable Table S1/Fig. S2"
+      },
+      "derived_from_observations": [
+        "OBS-154",
+        "OBS-155"
+      ]
+    },
+    {
+      "id": "OBS-160",
+      "study": "STU-030",
+      "publication": "SRC-009",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Pre-existing pelagic Crocosphaera watsonii-like cyanobacterial colonies held in extracellular material. Field seawater from 15 m, station ALOHA, HOT-213, 24 July 2009, with original field views and destructive on-deck incubations. Organism assignment phenotypic.",
+        "location": "Fig. 1; Methods pp. 503–504"
+      },
+      "unit": {
+        "value": "Whole seawater incubated in 4.4 L transparent bottles. Methods describe one destructive NanoSIMS/microscopy bottle per endpoint, separate from one whole-water EA-IRMS bottle per endpoint. Twelve bottles filled overall; disposition of others is not reported. Per Table 2, colonial nondividing cell n=18/56/68/93 and dividing n=0/12/1/2 at 0/3.8/12.3/18.3 h. Free-living nondividing cell n=4/8/11/13 and dividing n=6/6/3/2. Cells nested in sampled colonies, filter, bottle and shared field collection. Image planes are technical. Colony n outside the specific heterogeneity subset is not reported.",
+        "location": "Table 2 p. 507; Methods p. 505 eq. 5; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No same object tracking. Preformed groups drawn from one collection. Different bottles and destructive filters at each elapsed time. Cell outlines are ROI assignments, not evidence of lineage.",
+        "location": "Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Reported C-based inferred growth d⁻¹. Nondividing colonial means 1.70, 0.62, 0.26 vs free means 1.07, 0.70, 0.34 at 3.8, 12.3, 18.3 h. Growth estimate derived from enriched C, baseline and assumed bottle label, not direct colony enlargement.",
+        "location": "Table 2 p. 507; Methods p. 505 eq. 5"
+      },
+      "timing": {
+        "value": "0, 3.8, 12.3, 18.3 h from isotope addition on 24 July 2009, final sample 25 July. Destructive endpoint gap sizes are 3.8, 8.5 and 6.0 h. Later two roughly 7.5 h light plus 4.8 and 10.8 h dark. Use methods schedule and printed table headings over 3.5 and 18.8 h prose.",
+        "location": "Methods p. 503, Water collection and incubation experiments; Tables 1–2"
+      },
+      "comparator": {
+        "value": "Free-living cells collected in the same incubation as the colonies, stratified by morphology and division. Not a controlled intervention, matched fragments or independently randomised groups.",
+        "location": "Table 2 p. 507; Methods p. 505 eq. 5"
+      },
+      "data": {
+        "value": "Published article summary and figures only. No raw image planes, ROI tables or original microscopic counts located. Native supplements not opened.",
+        "location": "Table 2 p. 507; Methods p. 505 eq. 5"
+      },
+      "time_series": {
+        "value": "Exact elapsed times and published point summaries are recoverable as a destructive cohort series. Not fit-ready for a same-parent trajectory or post-breakup function.",
+        "location": "Table 2 p. 507; Methods p. 505 eq. 5"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Shares the raw tracer endpoint with OBS-154. Do not count as another independent experiment, and do not infer colony biomass over time.",
+        "location": "Table 2 p. 507; Methods p. 505 eq. 5"
+      },
+      "derived_from_observations": [
+        "OBS-154"
+      ]
+    },
+    {
+      "id": "OBS-161",
+      "study": "STU-031",
+      "publication": "SRC-009",
+      "status": "pending",
+      "stage": "v0.3.1",
+      "system": {
+        "value": "Connected linear group phenotype of Crocosphaera watsonii-like cells, provisionally v0.3.1. Same ALOHA field sample and incubation experiment as STU-030. Not a tracked fragment or independently assigned experimental cohort.",
+        "location": "Methods p. 504, Microscopic identification; Results pp. 505, 509; Table 2"
+      },
+      "unit": {
+        "value": "Whole seawater incubated in 4.4 L transparent bottles. Methods describe one destructive NanoSIMS/microscopy bottle per endpoint, separate from one whole-water EA-IRMS bottle per endpoint. Twelve bottles filled overall; disposition of others is not reported. Linear phenotype cell ROI n=12 at 0 h and n=6 at 3.8 h. Number of observed groups and specific cell positions in separate groups not reported.",
+        "location": "Table 2 p. 507; Methods p. 504; Results p. 505; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No same object tracking. Preformed groups drawn from one collection. Different bottles and destructive filters at each elapsed time. Cell outlines are ROI assignments, not evidence of lineage.",
+        "location": "Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Connected linear phenotype observed and cell diameters summarised in µm (3.73 ± 0.25 SE and 7.51 ± 0.38 at 0 and 3.8 h). No whole filament length measured.",
+        "location": "Table 2 p. 507; Methods p. 504; Results p. 505"
+      },
+      "timing": {
+        "value": "Linear group phenotype detected in samples at 0 and 3.8 h only. Not observed at later endpoints; no upper bound on intact parent persistence.",
+        "location": "Methods p. 503, Water collection and incubation experiments; Tables 1–2"
+      },
+      "comparator": {
+        "value": "Separate linear stratum in a field collection also containing clustered and free-living phenotypes. No matched group comparison.",
+        "location": "Table 2 p. 507; Methods p. 504; Results p. 505"
+      },
+      "data": {
+        "value": "Published article summary and figures only. No raw image planes, ROI tables or original microscopic counts located. Native supplements not opened.",
+        "location": "Table 2 p. 507; Methods p. 504; Results p. 505"
+      },
+      "time_series": {
+        "value": "Two detected cohorts; not evidence of rapid growth of individual filaments or their disappearance.",
+        "location": "Table 2 p. 507; Methods p. 504; Results p. 505"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Cell counts are not counts of filament parents. Later non-detection may reflect sampling or handling, not observed breakup.",
+        "location": "Table 2 p. 507; Methods p. 504; Results p. 505"
+      }
+    },
+    {
+      "id": "OBS-162",
+      "study": "STU-031",
+      "publication": "SRC-009",
+      "status": "pending",
+      "stage": "v0.3.1",
+      "system": {
+        "value": "Connected linear group phenotype of Crocosphaera watsonii-like cells, provisionally v0.3.1. Same ALOHA field sample and incubation experiment as STU-030. Not a tracked fragment or independently assigned experimental cohort.",
+        "location": "Methods p. 504, Microscopic identification; Results pp. 505, 509; Table 2"
+      },
+      "unit": {
+        "value": "Whole seawater incubated in 4.4 L transparent bottles. Methods describe one destructive NanoSIMS/microscopy bottle per endpoint, separate from one whole-water EA-IRMS bottle per endpoint. Twelve bottles filled overall; disposition of others is not reported. Linear phenotype cell ROI n=12 at 0 h and n=6 at 3.8 h. Number of observed groups and specific cell positions in separate groups not reported.",
+        "location": "Table 2 p. 507; Results p. 508; Methods p. 505 eqs. 1–3; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No same object tracking. Preformed groups drawn from one collection. Different bottles and destructive filters at each elapsed time. Cell outlines are ROI assignments, not evidence of lineage.",
+        "location": "Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Linear-group cells at 3.8 h: mean ¹³C atom% 1.4342 ± 0.0383 SE and derived fixation 126 ± 25.4 fmol C cell⁻¹ h⁻¹. Table 2 also reports baseline label (no rate) and C-based growth as a derived measure.",
+        "location": "Table 2 p. 507; Results p. 508; Methods p. 505 eqs. 1–3"
+      },
+      "timing": {
+        "value": "Linear group phenotype detected in samples at 0 and 3.8 h only. Not observed at later endpoints; no upper bound on intact parent persistence.",
+        "location": "Methods p. 503, Water collection and incubation experiments; Tables 1–2"
+      },
+      "comparator": {
+        "value": "Free and colonial phenotypes in same incubation, but linear cells have no independent time-matched treatment.",
+        "location": "Table 2 p. 507; Results p. 508; Methods p. 505 eqs. 1–3"
+      },
+      "data": {
+        "value": "Published article summary and figures only. No raw image planes, ROI tables or original microscopic counts located. Native supplements not opened.",
+        "location": "Table 2 p. 507; Results p. 508; Methods p. 505 eqs. 1–3"
+      },
+      "time_series": {
+        "value": "One post-baseline rate estimate; not a fit-ready time series.",
+        "location": "Table 2 p. 507; Results p. 508; Methods p. 505 eqs. 1–3"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Phenotype is morphological and group identity was not tracked; not a whole-filament carbon rate.",
+        "location": "Table 2 p. 507; Results p. 508; Methods p. 505 eqs. 1–3"
+      }
+    },
+    {
+      "id": "OBS-163",
+      "study": "STU-031",
+      "publication": "SRC-009",
+      "status": "pending",
+      "stage": "v0.3.1",
+      "system": {
+        "value": "Connected linear group phenotype of Crocosphaera watsonii-like cells, provisionally v0.3.1. Same ALOHA field sample and incubation experiment as STU-030. Not a tracked fragment or independently assigned experimental cohort.",
+        "location": "Methods p. 504, Microscopic identification; Results pp. 505, 509; Table 2"
+      },
+      "unit": {
+        "value": "Whole seawater incubated in 4.4 L transparent bottles. Methods describe one destructive NanoSIMS/microscopy bottle per endpoint, separate from one whole-water EA-IRMS bottle per endpoint. Twelve bottles filled overall; disposition of others is not reported. Linear phenotype cell ROI n=12 at 0 h and n=6 at 3.8 h. Number of observed groups and specific cell positions in separate groups not reported.",
+        "location": "Table 2 p. 507; Results p. 509; Methods p. 505 eqs. 1–2,4; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No same object tracking. Preformed groups drawn from one collection. Different bottles and destructive filters at each elapsed time. Cell outlines are ROI assignments, not evidence of lineage.",
+        "location": "Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Linear-group cells at 3.8 h: mean ¹⁵N atom% 0.3973 ± 0.0061 SE and derived N fixation 0.39 ± 0.11 fmol N cell⁻¹ h⁻¹, six cells classified enriched. 0 h baseline not an estimated rate.",
+        "location": "Table 2 p. 507; Results p. 509; Methods p. 505 eqs. 1–2,4"
+      },
+      "timing": {
+        "value": "Linear group phenotype detected in samples at 0 and 3.8 h only. Not observed at later endpoints; no upper bound on intact parent persistence.",
+        "location": "Methods p. 503, Water collection and incubation experiments; Tables 1–2"
+      },
+      "comparator": {
+        "value": "Free and colonial phenotypes in same incubation. No matched or structurally controlled groups.",
+        "location": "Table 2 p. 507; Results p. 509; Methods p. 505 eqs. 1–2,4"
+      },
+      "data": {
+        "value": "Published article summary and figures only. No raw image planes, ROI tables or original microscopic counts located. Native supplements not opened.",
+        "location": "Table 2 p. 507; Results p. 509; Methods p. 505 eqs. 1–2,4"
+      },
+      "time_series": {
+        "value": "One post-baseline rate estimate; not a fit-ready time series.",
+        "location": "Table 2 p. 507; Results p. 509; Methods p. 505 eqs. 1–2,4"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Label acquisition cannot establish direct fixation by each linear-group cell rather than transfer of newly fixed N.",
+        "location": "Table 2 p. 507; Results p. 509; Methods p. 505 eqs. 1–2,4"
+      }
+    },
+    {
+      "id": "OBS-164",
+      "study": "STU-030",
+      "publication": "SRC-009",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "Whole water (all particulate plankton), parallel EA-IRMS bottle lineage of STU-030. Contextual, not a colony-specific observation.",
+        "location": "Methods pp. 503–504, Whole water fixation; Table 1 p. 506"
+      },
+      "unit": {
+        "value": "Whole seawater incubated in 4.4 L transparent bottles. Methods describe one destructive NanoSIMS/microscopy bottle per endpoint, separate from one whole-water EA-IRMS bottle per endpoint. Twelve bottles filled overall; disposition of others is not reported. EA-IRMS one 4.4 L bulk-water bottle per endpoint; analytical standards and technical precision are not separate biological replicates.",
+        "location": "Table 1 p. 506; Results p. 505; Methods pp. 503–504; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No parents tracked. Destructive bulk-water filters.",
+        "location": "Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Context-only whole-water C fixation, nmol C L⁻¹ h⁻¹. Table 1 printed estimates 39.3, 13.1 and 3.12 at 3.8, 12.3, 18.3 h, n/a at baseline. Results p. 505 reports 33.7 for the first endpoint.",
+        "location": "Table 1 p. 506; Results p. 505; Methods pp. 503–504"
+      },
+      "timing": {
+        "value": "0, 3.8, 12.3, 18.3 h from isotope addition on 24 July 2009, final sample 25 July. Destructive endpoint gap sizes are 3.8, 8.5 and 6.0 h. Later two roughly 7.5 h light plus 4.8 and 10.8 h dark. Use methods schedule and printed table headings over 3.5 and 18.8 h prose.",
+        "location": "Methods p. 503, Water collection and incubation experiments; Tables 1–2"
+      },
+      "comparator": {
+        "value": "Parallel NanoSIMS bottle is distinct and measures cellular ROIs. Not within-aggregate paired data.",
+        "location": "Table 1 p. 506; Results p. 505; Methods pp. 503–504"
+      },
+      "data": {
+        "value": "Published Table 1 and Results prose differ. No native EA-IRMS dataset located.",
+        "location": "Table 1 p. 506; Results p. 505; Methods pp. 503–504"
+      },
+      "time_series": {
+        "value": "Printed values and bins can be transcribed, but withhold fit pending reconciliation of table vs prose.",
+        "location": "Table 1 p. 506; Results p. 505; Methods pp. 503–504"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Whole-water flux estimate is not attributable exclusively to colonial material. Conflict unresolved, no preferred original source of truth claimed.",
+        "location": "Table 1 p. 506; Results p. 505; Methods pp. 503–504"
+      }
+    },
+    {
+      "id": "OBS-165",
+      "study": "STU-030",
+      "publication": "SRC-009",
+      "status": "contextual",
+      "stage": "v0.3",
+      "system": {
+        "value": "Whole water (all particulate plankton), parallel EA-IRMS bottle lineage of STU-030. Contextual, not a colony-specific observation.",
+        "location": "Methods pp. 503–504, Whole water fixation; Table 1 p. 506"
+      },
+      "unit": {
+        "value": "Whole seawater incubated in 4.4 L transparent bottles. Methods describe one destructive NanoSIMS/microscopy bottle per endpoint, separate from one whole-water EA-IRMS bottle per endpoint. Twelve bottles filled overall; disposition of others is not reported. EA-IRMS one 4.4 L bulk-water bottle per endpoint; analytical standards and technical precision are not separate biological replicates.",
+        "location": "Table 1 p. 506; Results p. 505; Methods pp. 503–504; Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "parent_tracking": {
+        "value": "No parents tracked. Destructive bulk-water filters.",
+        "location": "Methods pp. 503–505, Water collection, NanoSIMS sampling and processing"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Context-only whole-water N fixation, nmol N L⁻¹ h⁻¹. Table 1 prints 9.41e-3, 1.88e-2, 1.42e-2 at 3.8, 12.3, 18.3 h, n/a at baseline. Results p. 505 assigns the peak to overnight instead.",
+        "location": "Table 1 p. 506; Results p. 505; Methods pp. 503–504"
+      },
+      "timing": {
+        "value": "0, 3.8, 12.3, 18.3 h from isotope addition on 24 July 2009, final sample 25 July. Destructive endpoint gap sizes are 3.8, 8.5 and 6.0 h. Later two roughly 7.5 h light plus 4.8 and 10.8 h dark. Use methods schedule and printed table headings over 3.5 and 18.8 h prose.",
+        "location": "Methods p. 503, Water collection and incubation experiments; Tables 1–2"
+      },
+      "comparator": {
+        "value": "Parallel NanoSIMS bottle is distinct and measures cellular ROIs. Not within-aggregate paired data.",
+        "location": "Table 1 p. 506; Results p. 505; Methods pp. 503–504"
+      },
+      "data": {
+        "value": "Published Table 1 and Results prose differ. No native EA-IRMS dataset located.",
+        "location": "Table 1 p. 506; Results p. 505; Methods pp. 503–504"
+      },
+      "time_series": {
+        "value": "Printed values and bins can be transcribed, but withhold fit pending reconciliation of table vs prose.",
+        "location": "Table 1 p. 506; Results p. 505; Methods pp. 503–504"
+      },
+      "within_parent": {
+        "value": "No retained versus rearranged portions with a shared parent, timed split, baseline and linked follow-up in this experiment.",
+        "location": "Methods pp. 503–505, destructive sampling; Q-001"
+      },
+      "interpretation_limit": {
+        "value": "Do not import whole-water rates as aggregate evidence. The approximate community contribution extrapolation uses these bulk data plus NanoSIMS and count results, not an independent experiment.",
+        "location": "Table 1 p. 506; Results p. 505; Methods pp. 503–504"
+      }
+    }
+  ]
+}

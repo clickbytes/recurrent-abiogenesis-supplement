@@ -1,0 +1,649 @@
+{
+  "publications": [
+    {
+      "id": "SRC-011",
+      "candidate": "CAN-067",
+      "status": "pending",
+      "related_publications": [],
+      "citation": "Cai et al. (2022), *Effect of high ammonia on granular stability and phosphorus recovery of algal-bacterial granules in treatment of synthetic biogas slurry*. Heliyon 8(7), e09844. [DOI 10.1016/j.heliyon.2022.e09844](https://doi.org/10.1016/j.heliyon.2022.e09844)",
+      "canonical_url": "https://doi.org/10.1016/j.heliyon.2022.e09844",
+      "version": "published journal version of record; official PMC9263998.1 PDF, JATS and publisher appendix",
+      "first_public_publication_date_located": "2022-07-02",
+      "peer_review": "peer-reviewed research article",
+      "language": "English",
+      "pmid": "35815122",
+      "pmcid": "PMC9263998",
+      "access": "Publisher reports online 2022-07-02, PMC JATS epub 2022-07-03. Public official PMC open-data PDF, JATS and appendix mmc1.docx opened 2026-12-02 UTC; native Figs. 1–5/S1–S3 read.",
+      "data_reuse": "Article CC BY-NC-ND 4.0; PMC9263998.1 PDF/JATS and publisher DOCX appendix. Data availability states data in article, supplement or referenced. Published figures and summaries, no native assay spreadsheet, particle tracking data or repository accession located. Retain private working copies and do not infer rights for unlocated inputs.",
+      "extractor": "reviewer B",
+      "s1": [
+        "**Start.** Existing mature aerobic sludge granules were frozen for two months at −20 °C, thawed, sieved between nominal 0.6 and 1.4 mm and equally divided between one light-cycled Rs and one dark Rc reactor. Fig. 1 d0 and Fig. 2c day 0 concern this preformed material (Methods §§2.1–2.2, Results §§3.1, 3.4).",
+        "**Formation.** Some Rs granules appeared green by d5 and a rounded green population is shown at d90 (Fig. 1, §3.1). Sections contain pigmented material within bounded bodies (Fig. S2). This is development from an existing granular seed population, with no tracking of seed-to-descendant identity or direct confirmation of the proposed airborne immigration.",
+        "**Cohesion.** Fig. 2c compares integrity coefficient (%) before storage, on restart, and at selected dates in each vessel. Higher coefficients are interpreted as lower integrity. Fig. 3 and Fig. S1 characterize matrix extracts and metals, not isolated causal/mechanical contributions. Fig. S2 is visual structure. Section §2.3 refers to Cai et al. (2018) for the assay protocol.",
+        "**Persistence.** Rs population morphology and low integrity coefficients are reported into d160 while Rc became smaller and fragmented after the d91 increase in reported NH₃–N (Figs. 1, 2a,c; §§3.1–3.4). These sampling visits and a single d90 oxygen-depth comparison do not document continuous shape or function of identified parents. Fig. S2 right section is labelled d170 in the supplement but referred to as d160 in the main narrative; retain both.",
+        "**Breakup.** The dark Rc comparison (v0.3.2) reports smaller fragments during stage II with d90/d160 photographs, and the freezer start is described as loose/fragile. Neither has measured event timing or identifiable tracked parent–fragment pairs. Sectioning for the supplemental image documents organization, not regeneration after splitting (Fig. 1, §§3.1, 3.4, Fig. S2).",
+        "**Proposed discrimination.** Across independently repeated vessels, label individual seed granules and profile oxygen and integrity before a timed split, then follow matched retained-shape and size-matched rearranged material in both illumination regimes. Include matched disturbance-free and recolonization-source controls and record lag, trajectory and fragment identity. This is proposed to separate survival of pre-existing activity from organization-dependent recovery and replacement, not shown in Figs. 1, 2c, 4 or S2. [Q-001](Q-001.md)"
+      ]
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-034",
+      "publications": [
+        "SRC-011"
+      ],
+      "title": "Illuminated and dark SBR operation from cryostored aerobic granular seed",
+      "system": "One illuminated algal–bacterial granule reactor (Rs), one dark aerobic-granule comparator (Rc), both seeded from the same stored material and followed through one NH₃–N step",
+      "stage": "v0.3",
+      "additional_stages": [
+        "v0.3.2"
+      ],
+      "boundary_status": "One campaign and one reactor per regime. Repeated population samples and assay aliquots are not independent reactor replicates."
+    },
+    {
+      "id": "STU-035",
+      "publications": [
+        "SRC-011"
+      ],
+      "title": "Day-90 depth profiles on three reactor-derived granules",
+      "system": "One Rc aerobic granule and two distinct Rs algal–bacterial granules, sampled after a photo-period or dark-period, respectively, and profiled ex situ in the corresponding illumination conditions",
+      "stage": "v0.3",
+      "additional_stages": [
+        "v0.3.2"
+      ],
+      "boundary_status": "One nested assay family from STU-034, not an independent campaign or paired within-particle light/dark test; one body per condition."
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-170",
+      "study": "STU-034",
+      "publication": "SRC-011",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
+        "location": "Fig. 1 p. 3; §§2.1–2.2, 3.1"
+      },
+      "unit": {
+        "value": "One vessel per regime. Displayed fields represent sampled particle populations; independent parents/images per date not reported.",
+        "location": "Fig. 1 p. 3; §§2.1–2.2, 3.1"
+      },
+      "parent_tracking": {
+        "value": "No individual parent or fragment was tracked in this series.",
+        "location": "Fig. 1 p. 3; §§2.1–2.2, 3.1"
+      },
+      "breakup": {
+        "value": "Rc breakup into smaller pieces reported in stage II. Day-160 field shows many small objects, not a time-resolved split. Storage-associated fragility described after thaw; exact breakup event not observed.",
+        "location": "Fig. 1 p. 3; §§2.1–2.2, 3.1"
+      },
+      "fragment_identity": {
+        "value": "Number and identities of parent–fragment pairs not reported.",
+        "location": "Fig. 1 p. 3; §§2.1–2.2, 3.1"
+      },
+      "function": {
+        "value": "Stereo photographs, 1 mm figure scale, qualitative shape, colour and fragmentation. Some Rs objects green d5, more rounded green d90 and rounded at d160; Rc shows small/reduced irregular material d160.",
+        "location": "Fig. 1 p. 3; §§2.1–2.2, 3.1"
+      },
+      "timing": {
+        "value": "d0, 5, 90, 160 (gaps 5, 85, 70 d). NH₃–N step for both reactors on d91.",
+        "location": "Fig. 1 p. 3; §§2.1–2.2, 3.1"
+      },
+      "comparator": {
+        "value": "Dark Rc alongside Rs at nominal dates; both same seed material.",
+        "location": "Fig. 1 p. 3; §§2.1–2.2, 3.1"
+      },
+      "data": {
+        "value": "Official PMC publisher PDF or DOCX plus article text only. No raw machine-readable measurements or native assay-level data located.",
+        "location": "Fig. 1 p. 3; §§2.1–2.2, 3.1"
+      },
+      "time_series": {
+        "value": "Qualitative figure sequence only; no quantitative trajectory or tracked parents.",
+        "location": "Fig. 1 p. 3; §§2.1–2.2, 3.1"
+      },
+      "within_parent": {
+        "value": "No qualifying matched retained-versus-rearranged fragment comparison.",
+        "location": "Fig. 1 p. 3; §§2.1–2.2, 3.1"
+      },
+      "interpretation_limit": {
+        "value": "Do not infer seed identity, mechanical stress threshold, arrival of airborne algae, or continuity from appearance.",
+        "location": "Fig. 1 p. 3; §§2.1–2.2, 3.1"
+      }
+    },
+    {
+      "id": "OBS-171",
+      "study": "STU-034",
+      "publication": "SRC-011",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
+        "location": "Fig. 2a p. 3; §§2.3, 3.2"
+      },
+      "unit": {
+        "value": "One reactor per regime. Granule count, independent reactor replication and technical replicate n are not reported for this endpoint.",
+        "location": "Fig. 2a p. 3; §§2.3, 3.2"
+      },
+      "parent_tracking": {
+        "value": "No individual parent or fragment was tracked in this series.",
+        "location": "Fig. 2a p. 3; §§2.3, 3.2"
+      },
+      "breakup": {
+        "value": "Rc population shifts to smaller sizes during stage II; no rupture event or associated rate quantified.",
+        "location": "Fig. 2a p. 3; §§2.3, 3.2"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Size distribution (%) by labelled diameter classes 0–0.3, 0.3–0.9, 0.9–1.5, >1.5 mm and corresponding average diameter (mm). Rs/Rc means about 1.60/0.51 mm d160; paper reports >77% of Rs above 1.5 mm, >18.6% of Rc below 0.3 mm.",
+        "location": "Fig. 2a p. 3; §§2.3, 3.2"
+      },
+      "timing": {
+        "value": "d0, 30, 60, 90, 120, 140, 160 (gaps 30, 30, 30, 30, 20, 20 d).",
+        "location": "Fig. 2a p. 3; §§2.3, 3.2"
+      },
+      "comparator": {
+        "value": "Same-date Rc and Rs, d0 seed distributions shown independently in figure.",
+        "location": "Fig. 2a p. 3; §§2.3, 3.2"
+      },
+      "data": {
+        "value": "Official PMC publisher PDF or DOCX plus article text only. No raw machine-readable measurements or native assay-level data located.",
+        "location": "Fig. 2a p. 3; §§2.3, 3.2"
+      },
+      "time_series": {
+        "value": "Chart digitization plausible for within-vessel descriptives, not original measurements or fit-ready lineage series.",
+        "location": "Fig. 2a p. 3; §§2.3, 3.2"
+      },
+      "within_parent": {
+        "value": "No qualifying matched retained-versus-rearranged fragment comparison.",
+        "location": "Fig. 2a p. 3; §§2.3, 3.2"
+      },
+      "interpretation_limit": {
+        "value": "Different-sized samples at different times do not identify growth or loss of the same particle; biomass sorting and size-class weighting are not fully specified.",
+        "location": "Fig. 2a p. 3; §§2.3, 3.2"
+      }
+    },
+    {
+      "id": "OBS-172",
+      "study": "STU-034",
+      "publication": "SRC-011",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
+        "location": "Fig. 2c p. 3; §§2.3, 3.4"
+      },
+      "unit": {
+        "value": "One reactor per regime. Granule count, independent reactor replication and technical replicate n are not reported for this endpoint.",
+        "location": "Fig. 2c p. 3; §§2.3, 3.4"
+      },
+      "parent_tracking": {
+        "value": "No individual parent or fragment was tracked in this series.",
+        "location": "Fig. 2c p. 3; §§2.3, 3.4"
+      },
+      "breakup": {
+        "value": "Index indicates susceptibility under assay/handling, not an observed fragmentation sequence. Original assay details follow a cited method.",
+        "location": "Fig. 2c p. 3; §§2.3, 3.4"
+      },
+      "fragment_identity": {
+        "value": "No labelled fragments or parent counts.",
+        "location": "Fig. 2c p. 3; §§2.3, 3.4"
+      },
+      "function": {
+        "value": "Integrity coefficient (%) compared for stored-seed history and reactors. Section reports mother/pre-storage 5.3% to restart 10.4%; lower values interpreted as stronger. Rs below Rc after restart; text reports ~4% during stage II, while plotted Rs bars differ by date.",
+        "location": "Fig. 2c p. 3; §§2.3, 3.4"
+      },
+      "timing": {
+        "value": "Mother granules before two-month storage; d0, 40, 90, 120, 160 thereafter (gaps 40, 50, 30, 40 d).",
+        "location": "Fig. 2c p. 3; §§2.3, 3.4"
+      },
+      "comparator": {
+        "value": "Shared stored seed, Rc for dark treatment. Repeated samples from the same two vessels.",
+        "location": "Fig. 2c p. 3; §§2.3, 3.4"
+      },
+      "data": {
+        "value": "Official PMC publisher PDF or DOCX plus article text only. No raw machine-readable measurements or native assay-level data located.",
+        "location": "Fig. 2c p. 3; §§2.3, 3.4"
+      },
+      "time_series": {
+        "value": "Chart and some text values only. Error bars plotted but meaning/n not specified here.",
+        "location": "Fig. 2c p. 3; §§2.3, 3.4"
+      },
+      "within_parent": {
+        "value": "No qualifying matched retained-versus-rearranged fragment comparison.",
+        "location": "Fig. 2c p. 3; §§2.3, 3.4"
+      },
+      "interpretation_limit": {
+        "value": "Do not treat as calibrated cohesion force; descriptive light-regime comparison only. Preserve plotted/text difference, no post-breakup function.",
+        "location": "Fig. 2c p. 3; §§2.3, 3.4"
+      }
+    },
+    {
+      "id": "OBS-173",
+      "study": "STU-034",
+      "publication": "SRC-011",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Cross-sectional photographs of Rs ABGS, v0.3.",
+        "location": "Supplement Fig. S2; §3.4 p. 4"
+      },
+      "unit": {
+        "value": "Two displayed sections (one per labelled panel); section/parent independence beyond the panels, number of specimens and technical replicates not reported.",
+        "location": "Supplement Fig. S2; §3.4 p. 4"
+      },
+      "parent_tracking": {
+        "value": "No individual parent or fragment was tracked in this series.",
+        "location": "Supplement Fig. S2; §3.4 p. 4"
+      },
+      "breakup": {
+        "value": "Sectioning is preparation, not a tracked disturbance experiment.",
+        "location": "Supplement Fig. S2; §3.4 p. 4"
+      },
+      "fragment_identity": {
+        "value": "No recovery or matched fragment labels.",
+        "location": "Supplement Fig. S2; §3.4 p. 4"
+      },
+      "function": {
+        "value": "Pigmented material visually retained in a bounded section; authors interpret algae both on surface and internal to ABGS. Spatial observation only, no microscope-specific quantitative assay or in situ activity from color.",
+        "location": "Supplement Fig. S2; §3.4 p. 4"
+      },
+      "timing": {
+        "value": "Left d90. Right d170 in SI caption; §3.4 refers to d160 at the end of operation. Timing unresolved; do not reconcile silently.",
+        "location": "Supplement Fig. S2; §3.4 p. 4"
+      },
+      "comparator": {
+        "value": "No Rc section in S2.",
+        "location": "Supplement Fig. S2; §3.4 p. 4"
+      },
+      "data": {
+        "value": "Official PMC publisher PDF or DOCX plus article text only. No raw machine-readable measurements or native assay-level data located.",
+        "location": "Supplement Fig. S2; §3.4 p. 4"
+      },
+      "time_series": {
+        "value": "Two images only; not temporal tracking or a fit-ready numeric series.",
+        "location": "Supplement Fig. S2; §3.4 p. 4"
+      },
+      "within_parent": {
+        "value": "No qualifying matched retained-versus-rearranged fragment comparison.",
+        "location": "Supplement Fig. S2; §3.4 p. 4"
+      },
+      "interpretation_limit": {
+        "value": "Color and spatial location are not proof of matrix load-bearing or taxon-specific activity; sampling day discrepancy unresolved.",
+        "location": "Supplement Fig. S2; §3.4 p. 4"
+      }
+    },
+    {
+      "id": "OBS-174",
+      "study": "STU-034",
+      "publication": "SRC-011",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Rs granule-associated sludge; extracted pigment assay.",
+        "location": "§§2.3, 3.4 pp. 2, 4"
+      },
+      "unit": {
+        "value": "One Rs vessel; original granules pooled or identity not stated, assay and technical replicate counts not reported.",
+        "location": "§§2.3, 3.4 pp. 2, 4"
+      },
+      "parent_tracking": {
+        "value": "No individual parent or fragment was tracked in this series.",
+        "location": "§§2.3, 3.4 pp. 2, 4"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Chlorophyll a per biomass, 3.78 to 2.46 µg/g-VSS from d90 to d160 in main narrative.",
+        "location": "§§2.3, 3.4 pp. 2, 4"
+      },
+      "timing": {
+        "value": "d90 and d160 cited (70 d gap); any intervening measurements not reported for pigment here.",
+        "location": "§§2.3, 3.4 pp. 2, 4"
+      },
+      "comparator": {
+        "value": "Same reactor before/after ammonia regime transition; no parallel Rc pigment endpoint in this passage.",
+        "location": "§§2.3, 3.4 pp. 2, 4"
+      },
+      "data": {
+        "value": "Official PMC publisher PDF or DOCX plus article text only. No raw machine-readable measurements or native assay-level data located.",
+        "location": "§§2.3, 3.4 pp. 2, 4"
+      },
+      "time_series": {
+        "value": "Two reported group endpoints only.",
+        "location": "§§2.3, 3.4 pp. 2, 4"
+      },
+      "within_parent": {
+        "value": "No qualifying matched retained-versus-rearranged fragment comparison.",
+        "location": "§§2.3, 3.4 pp. 2, 4"
+      },
+      "interpretation_limit": {
+        "value": "Destructive concentration measure, not algal survival, taxon identity, direct photosynthesis or a within-parent time series.",
+        "location": "§§2.3, 3.4 pp. 2, 4"
+      }
+    },
+    {
+      "id": "OBS-175",
+      "study": "STU-034",
+      "publication": "SRC-011",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5"
+      },
+      "unit": {
+        "value": "One reactor per regime. Granule count, independent reactor replication and technical replicate n are not reported for this endpoint.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5"
+      },
+      "parent_tracking": {
+        "value": "No individual parent or fragment was tracked in this series.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Total extracted EPS concentration (mg/g-VSS); text reports d40 Rc/Rs 183.5/201.1 and d160 Rc/Rs 138.1/184.3. Pre-/post-storage difference is stated in text.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5"
+      },
+      "timing": {
+        "value": "Fig. 3 plotted d0–160, nominal 10 d. Pre-storage value reported separately; no measurements within storage.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5"
+      },
+      "comparator": {
+        "value": "Rs vs Rc at shared sampling dates; common seed.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5"
+      },
+      "data": {
+        "value": "Official PMC publisher PDF or DOCX plus article text only. No raw machine-readable measurements or native assay-level data located.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5"
+      },
+      "time_series": {
+        "value": "Chart digitization possible as descriptive group estimate; error-bar definition/n and source values not located.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5"
+      },
+      "within_parent": {
+        "value": "No qualifying matched retained-versus-rearranged fragment comparison.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5"
+      },
+      "interpretation_limit": {
+        "value": "Extraction from sampled biomass is not localized binding, a force measurement or experimental isolation of the effect of EPS.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5"
+      }
+    },
+    {
+      "id": "OBS-176",
+      "study": "STU-034",
+      "publication": "SRC-011",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5, Conclusions"
+      },
+      "unit": {
+        "value": "One reactor per regime. Granule count, independent reactor replication and technical replicate n are not reported for this endpoint.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5, Conclusions"
+      },
+      "parent_tracking": {
+        "value": "No individual parent or fragment was tracked in this series.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5, Conclusions"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Extracted protein and polysaccharide contents (text mg/g-VSS, one sentence mg/g-VS) and their plotted ratio. Caption/right axis and text indicate PN/PS dimensionless; series legend appears PS/PN. d160 text gives Rc/Rs PN 61.2/121.1 and PS 76.9/63.3 mg/g-VSS. Conclusion PN 145.3 mg/g-VSS has no matching stated time basis.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5, Conclusions"
+      },
+      "timing": {
+        "value": "Fig. 3 d0–160 nominal 10 d for ratio; discrete text content/time points and pre-storage account. Do not mix endpoints across times.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5, Conclusions"
+      },
+      "comparator": {
+        "value": "Rs vs Rc; ratio is a transform of composition, not another independent experiment.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5, Conclusions"
+      },
+      "data": {
+        "value": "Official PMC publisher PDF or DOCX plus article text only. No raw machine-readable measurements or native assay-level data located.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5, Conclusions"
+      },
+      "time_series": {
+        "value": "Chart/selected text values only; right-axis/legend inconsistency unresolved.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5, Conclusions"
+      },
+      "within_parent": {
+        "value": "No qualifying matched retained-versus-rearranged fragment comparison.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5, Conclusions"
+      },
+      "interpretation_limit": {
+        "value": "Composition is correlated with stability, and the study does not directly test which EPS component caused cohesion.",
+        "location": "Fig. 3 p. 4; §§2.3, 3.5, Conclusions"
+      }
+    },
+    {
+      "id": "OBS-177",
+      "study": "STU-034",
+      "publication": "SRC-011",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
+        "location": "Supplement Fig. S1; §§2.3, 3.3, 3.8"
+      },
+      "unit": {
+        "value": "One reactor per regime. Granule count, independent reactor replication and technical replicate n are not reported for this endpoint.",
+        "location": "Supplement Fig. S1; §§2.3, 3.3, 3.8"
+      },
+      "parent_tracking": {
+        "value": "No individual parent or fragment was tracked in this series.",
+        "location": "Supplement Fig. S1; §§2.3, 3.3, 3.8"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Granule-associated metal content (Fig. S1 mg/g-SS; §3.8 text mg/g-TSS) for Na, K, Mg, Ca, Fe, Mn, Al. Text gives Rs Ca 24.29, Mg 21.22, Fe 9.61 mg/g-TSS. Rc Mg 14.77 and Fe 5.21.",
+        "location": "Supplement Fig. S1; §§2.3, 3.3, 3.8"
+      },
+      "timing": {
+        "value": "S1 is a single Rc/Rs comparison without sampling day specified in caption/axis; no elapsed series inferred.",
+        "location": "Supplement Fig. S1; §§2.3, 3.3, 3.8"
+      },
+      "comparator": {
+        "value": "Rs vs Rc.",
+        "location": "Supplement Fig. S1; §§2.3, 3.3, 3.8"
+      },
+      "data": {
+        "value": "Official PMC publisher PDF or DOCX plus article text only. No raw machine-readable measurements or native assay-level data located.",
+        "location": "Supplement Fig. S1; §§2.3, 3.3, 3.8"
+      },
+      "time_series": {
+        "value": "Endpoint panel only; chart bars and text, error-bar type/n not reported.",
+        "location": "Supplement Fig. S1; §§2.3, 3.3, 3.8"
+      },
+      "within_parent": {
+        "value": "No qualifying matched retained-versus-rearranged fragment comparison.",
+        "location": "Supplement Fig. S1; §§2.3, 3.3, 3.8"
+      },
+      "interpretation_limit": {
+        "value": "Cation association is not a direct measure of precipitation pathways, mechanical stabilization, or causal contribution.",
+        "location": "Supplement Fig. S1; §§2.3, 3.3, 3.8"
+      }
+    },
+    {
+      "id": "OBS-178",
+      "study": "STU-035",
+      "publication": "SRC-011",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Three ~1.5 mm bodies, one Rc AGS (v0.3.2), one Rs from photo-period profiled lit, one Rs from dark-period profiled dark (v0.3).",
+        "location": "Fig. 4 p. 5; §§2.3, 3.6"
+      },
+      "unit": {
+        "value": "Exactly three granules total, one per condition. Successive depths are nested positions within each granule, not replicates; technical replicate profiles not reported.",
+        "location": "Fig. 4 p. 5; §§2.3, 3.6"
+      },
+      "parent_tracking": {
+        "value": "Different parents for the light and dark Rs conditions; no same-body redarkening/rewetting trajectory or follow-up.",
+        "location": "Fig. 4 p. 5; §§2.3, 3.6"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Direct dissolved O₂ concentration (mg/L) versus the plotted transect depth (µm), sampled every 30 µm using a 10 µm microsensor in O₂-saturated slurry. Text reports penetration 580 µm for AGS and 680 µm for ABGS dark. Fig. 4 light Rs centre remains above plotted baseline; dark Rs centre approaches it; detection limit not reported.",
+        "location": "Fig. 4 p. 5; §§2.3, 3.6"
+      },
+      "timing": {
+        "value": "Single d90 assay near the end of a reactor cycle. Exact duration and intervals across body profiles not reported; spatial increment is not elapsed time.",
+        "location": "Fig. 4 p. 5; §§2.3, 3.6"
+      },
+      "comparator": {
+        "value": "Separate size-matched Rc, Rs-light and Rs-dark granules; no paired within-parent comparison.",
+        "location": "Fig. 4 p. 5; §§2.3, 3.6"
+      },
+      "data": {
+        "value": "Official PMC publisher PDF or DOCX plus article text only. No raw machine-readable measurements or native assay-level data located.",
+        "location": "Fig. 4 p. 5; §§2.3, 3.6"
+      },
+      "time_series": {
+        "value": "Plotted spatial profiles potentially digitizable for descriptive use; no time series or raw trace located.",
+        "location": "Fig. 4 p. 5; §§2.3, 3.6"
+      },
+      "within_parent": {
+        "value": "No qualifying matched retained-versus-rearranged fragment comparison.",
+        "location": "Fig. 4 p. 5; §§2.3, 3.6"
+      },
+      "interpretation_limit": {
+        "value": "Concentration is a spatial balance of production, consumption and transport, not measured flux or direct mass-transfer coefficient. n=1 per condition and no detection limit.",
+        "location": "Fig. 4 p. 5; §§2.3, 3.6"
+      }
+    },
+    {
+      "id": "OBS-179",
+      "study": "STU-034",
+      "publication": "SRC-011",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
+        "location": "Fig. 5 lines p. 5; §§2.3, 3.8"
+      },
+      "unit": {
+        "value": "One reactor per regime. Granule count, independent reactor replication and technical replicate n are not reported for this endpoint.",
+        "location": "Fig. 5 lines p. 5; §§2.3, 3.8"
+      },
+      "parent_tracking": {
+        "value": "No individual parent or fragment was tracked in this series.",
+        "location": "Fig. 5 lines p. 5; §§2.3, 3.8"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Total granule-associated biomass P (mg P/g-TSS). Shared start 29.9; Rc/Rs d90 51.7/57.2 and d160 33.7/56.4 per text. Line markers use Rc/Rs, not the R1/R2 bar labels.",
+        "location": "Fig. 5 lines p. 5; §§2.3, 3.8"
+      },
+      "timing": {
+        "value": "TP sampled every 10 d, d0–160. Distinct from less frequent fractionation bars.",
+        "location": "Fig. 5 lines p. 5; §§2.3, 3.8"
+      },
+      "comparator": {
+        "value": "Rc vs Rs at selected shared dates.",
+        "location": "Fig. 5 lines p. 5; §§2.3, 3.8"
+      },
+      "data": {
+        "value": "Official PMC publisher PDF or DOCX plus article text only. No raw machine-readable measurements or native assay-level data located.",
+        "location": "Fig. 5 lines p. 5; §§2.3, 3.8"
+      },
+      "time_series": {
+        "value": "Group trajectories potentially digitizable, no native file or independent treatment replication.",
+        "location": "Fig. 5 lines p. 5; §§2.3, 3.8"
+      },
+      "within_parent": {
+        "value": "No qualifying matched retained-versus-rearranged fragment comparison.",
+        "location": "Fig. 5 lines p. 5; §§2.3, 3.8"
+      },
+      "interpretation_limit": {
+        "value": "Stored P pool per solids mass is not environmental removal flux, plant uptake, or a retained physiological function of individual parents.",
+        "location": "Fig. 5 lines p. 5; §§2.3, 3.8"
+      }
+    },
+    {
+      "id": "OBS-180",
+      "study": "STU-034",
+      "publication": "SRC-011",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Preformed cryostored AGS seed divided into light-cycled Rs (later ABGS, v0.3) and dark Rc (AGS, v0.3.2); reactor operation d0–160.",
+        "location": "Fig. 5 stacked bars p. 5; §§2.3, 3.8 and Conclusions"
+      },
+      "unit": {
+        "value": "One reactor per regime. Granule count, independent reactor replication and technical replicate n are not reported for this endpoint.",
+        "location": "Fig. 5 stacked bars p. 5; §§2.3, 3.8 and Conclusions"
+      },
+      "parent_tracking": {
+        "value": "No individual parent or fragment was tracked in this series.",
+        "location": "Fig. 5 stacked bars p. 5; §§2.3, 3.8 and Conclusions"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "SMT operational fractions AP, NAIP and OP (mg/g-TSS). NAIP+OP and (NAIP+OP)/TP are derived sums/fractions, not independent bioavailability assays. Late text mean/snapshot states 44.4 vs 28.7 mg P/g-TSS (Rs/Rc); abstract places ~44 mg/g-SS at d160.",
+        "location": "Fig. 5 stacked bars p. 5; §§2.3, 3.8 and Conclusions"
+      },
+      "timing": {
+        "value": "Bars d0, 30, 60, 90, 120, 160 (gaps 30,30,30,30,40 d); R1/R2 bar labels are not separately defined in caption. Preserve main-text date context rather than invent one for derived percentages.",
+        "location": "Fig. 5 stacked bars p. 5; §§2.3, 3.8 and Conclusions"
+      },
+      "comparator": {
+        "value": "Rc vs Rs in §3.8 narrative; bar R1/R2 mapping inferred from displayed pairing and narrative, not explicit caption.",
+        "location": "Fig. 5 stacked bars p. 5; §§2.3, 3.8 and Conclusions"
+      },
+      "data": {
+        "value": "Official PMC publisher PDF or DOCX plus article text only. No raw machine-readable measurements or native assay-level data located.",
+        "location": "Fig. 5 stacked bars p. 5; §§2.3, 3.8 and Conclusions"
+      },
+      "time_series": {
+        "value": "Published composition and derived metrics only; group figure approximations not native records.",
+        "location": "Fig. 5 stacked bars p. 5; §§2.3, 3.8 and Conclusions"
+      },
+      "within_parent": {
+        "value": "No qualifying matched retained-versus-rearranged fragment comparison.",
+        "location": "Fig. 5 stacked bars p. 5; §§2.3, 3.8 and Conclusions"
+      },
+      "interpretation_limit": {
+        "value": "Operational fractions do not demonstrate plant uptake, recovery yield, or independent effects of algae; keep unit denominator and R1/R2 labelling transparent.",
+        "location": "Fig. 5 stacked bars p. 5; §§2.3, 3.8 and Conclusions"
+      }
+    }
+  ]
+}

@@ -27,7 +27,7 @@ python literature.py --protocol research/PROTO-001.md --stage v0.3 --metadata --
 python -m unittest discover -s tests -v
 ```
 
-Use `python literature.py --help` for retrieval output, cutoff and resume options. The adapter records exact queries, fields, counts, partition/cursor progress and interruption reasons. Retrieval does not approve inclusions. Deduplicate persistent identifiers, preserve discovery paths, allocate stable candidate IDs and record independent screening and extraction in the [Markdown register](research/records.md). Only approved observation series enter the generated evidence table. Zero approved rows currently means unfinished review.
+Use `python literature.py --help` for retrieval output, cutoff and resume options. The adapter records exact queries, fields, counts, partition/cursor progress and interruption reasons. Retrieval does not approve inclusions. Deduplicate persistent identifiers, preserve discovery paths, allocate stable candidate IDs and record independent screening and extraction in the [Markdown register](research/records.md). Only approved observation series enter the generated evidence table; pending and contextual observations remain distinguishable in the register. A partial table does not imply review closure or absence of eligible evidence elsewhere.
 
 ## Editions and research programme
 
