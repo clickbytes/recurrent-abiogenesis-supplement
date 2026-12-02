@@ -1,0 +1,606 @@
+{
+  "publications": [
+    {
+      "id": "SRC-020",
+      "candidate": "CAN-100",
+      "status": "approved",
+      "related_publications": [
+        "SRC-018",
+        "SRC-019"
+      ],
+      "citation": "Chen C, Shi Y, Chen B, Li A, Meng Q, Jiang Y, Ji B (2025). Understanding diurnal variability in organic matter processing by microalgal-bacterial granular sludge in lake water remediation. Bioresource Technology 433, 132717.",
+      "canonical_url": "https://doi.org/10.1016/j.biortech.2025.132717",
+      "pmid": "40414518",
+      "language": "English",
+      "peer_review": "peer-reviewed research article",
+      "version": "Journal version of record.",
+      "first_public_publication_date_located": "2025-05-23",
+      "extractor": "reviewer A",
+      "access": "Inspected the publisher's main Figs. 1–5, supporting DOCX with original Figs. S1–S4 and Table S1, and the PubMed publication record. The publisher PDF returned HTTP 403. Complete main methods and caption text were unavailable.",
+      "data_reuse": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+      "s1": [
+        "**Start.** Existing bounded particles are visible in the initial dish in Fig. S2a. Fig. S4a summarizes their initial size at approximately 2.1 mm.",
+        "**Formation.** The images begin after the granules existed. Initial and endpoint fields depict filaments, but the assembly sequence of an individual particle is unresolved.",
+        "**Cohesion.** Microscopic fields show juxtaposed filaments. Fig. 1a measures bulk EPS fractions. Neither measurement quantifies the force holding a particular particle together.",
+        "**Persistence.** Discrete particles and filamentous structures are visible at both samplings. The endpoint size summary is larger. Specimen identities and between-sampling histories are unresolved.",
+        "**Breakup.** No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "**Discrimination.** An identified parent would need a baseline, observed split and matched post-split measurements on retained and rearranged portions, including direct functional rates. Water-column oxygen alone cannot distinguish their trajectories."
+      ],
+      "verification": {
+        "reviewer": "reviewer C",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-020.md",
+        "evidence_locations": [
+          "Publisher Figs. 1–5, supplemental Figs. S1–S4 and Table S1, with S2 and S4a supporting OBS-343–344."
+        ]
+      }
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-058",
+      "publications": [
+        "SRC-020"
+      ],
+      "title": "Diurnal lake-water treatment by microalgal–bacterial granular sludge",
+      "system": "Microalgal–bacterial granular sludge used to treat lake water.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "One diurnal lake-water experiment. CAN-100 and CAN-1710 identify the same publication. SRC-018 and SRC-019 share investigators and material terminology. Their treatments differ. Original stock identifiers and dated run or aliquot records would be required to establish independent starting material."
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-343",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Dishes and selected fields. The links among fields, dishes and individual specimens are unresolved. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Supplementary Fig. S2a1–a4 and b1–b4"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Initial and endpoint dishes contain discrete dark bodies. Selected fields contain filamentous structures under light, electron and fluorescence microscopy. Bars are 2 cm (dishes), 50 µm (optical/fluorescence) and 5 µm (SEM).",
+        "location": "Supplementary Fig. S2a1–a4 and b1–b4"
+      },
+      "timing": {
+        "value": "Figures label the two samples 'Initial' and 'End'. The water series spans days 1–10. The exact collection times of these two sludge samples within the diel cycle are unresolved.",
+        "location": "Supplementary Fig. S2a1–a4 and b1–b4"
+      },
+      "comparator": {
+        "value": "Initial and endpoint samples from the same experimental system.",
+        "location": "Supplementary Fig. S2a1–a4 and b1–b4"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Supplementary Fig. S2a1–a4 and b1–b4"
+      },
+      "time_series": {
+        "value": "Two unpaired sampling periods. Raw specimen values, timestamps and same-body trajectories unresolved.",
+        "location": "Supplementary Fig. S2a1–a4 and b1–b4"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Population-level structure only. Inference about the history, growth or survival of an individual is unsupported.",
+        "location": "Supplementary Fig. S2a1–a4 and b1–b4"
+      },
+      "verification_record": "research/verification/verification-SRC-020.md"
+    },
+    {
+      "id": "OBS-344",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Population-level particle-size summary. Particle counts, independent runs and error statistic unresolved. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Supplementary Fig. S4a"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Plotted central size rises from approximately 2.1 mm at the start to 2.4 mm at the end. Values are visual estimates. The graph supplies error bars without a definition in the supplement.",
+        "location": "Supplementary Fig. S4a"
+      },
+      "timing": {
+        "value": "Figures label the two samples 'Initial' and 'End'. The water series spans days 1–10. The exact collection times of these two sludge samples within the diel cycle are unresolved.",
+        "location": "Supplementary Fig. S4a"
+      },
+      "comparator": {
+        "value": "Initial and endpoint samples from the same experimental system.",
+        "location": "Supplementary Fig. S4a"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Supplementary Fig. S4a"
+      },
+      "time_series": {
+        "value": "Two unpaired sampling periods. Raw specimen values, timestamps and same-body trajectories unresolved.",
+        "location": "Supplementary Fig. S4a"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Population-level structure only. Inference about the history, growth or survival of an individual is unsupported.",
+        "location": "Supplementary Fig. S4a"
+      },
+      "verification_record": "research/verification/verification-SRC-020.md"
+    },
+    {
+      "id": "OBS-345",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Settling measurement on a sludge sample. SVI₅ is a bulk property. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Supplementary Fig. S4b"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Initial and end bars are approximately 44 and 64 in the printed SVI₅ unit mg/L. The dimensional label requires confirmation. No conversion was applied.",
+        "location": "Supplementary Fig. S4b"
+      },
+      "timing": {
+        "value": "Figures label the two samples 'Initial' and 'End'. The water series spans days 1–10. The exact collection times of these two sludge samples within the diel cycle are unresolved.",
+        "location": "Supplementary Fig. S4b"
+      },
+      "comparator": {
+        "value": "Initial and endpoint samples from the same experimental system.",
+        "location": "Supplementary Fig. S4b"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Supplementary Fig. S4b"
+      },
+      "time_series": {
+        "value": "Two unpaired sampling periods. Raw specimen values, timestamps and same-body trajectories unresolved.",
+        "location": "Supplementary Fig. S4b"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Supplementary Fig. S4b"
+      }
+    },
+    {
+      "id": "OBS-346",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Sludge extracellular polymer fractions normalized to volatile suspended solids (VSS). Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Fig. 1a"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "PS and PN bars both decline from start to end. Left axis in mg/g-VSS. Interpretation is restricted to bulk material.",
+        "location": "Fig. 1a"
+      },
+      "timing": {
+        "value": "Figures label the two samples 'Initial' and 'End'. The water series spans days 1–10. The exact collection times of these two sludge samples within the diel cycle are unresolved.",
+        "location": "Fig. 1a"
+      },
+      "comparator": {
+        "value": "Initial and endpoint samples from the same experimental system.",
+        "location": "Fig. 1a"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Fig. 1a"
+      },
+      "time_series": {
+        "value": "Two unpaired sampling periods. Raw specimen values, timestamps and same-body trajectories unresolved.",
+        "location": "Fig. 1a"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Fig. 1a"
+      }
+    },
+    {
+      "id": "OBS-347",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Sampled sludge biomass, normalized to VSS. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Fig. 1a"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Glycogen per gram VSS decreases from start to end on the right axis (mg/g-VSS).",
+        "location": "Fig. 1a"
+      },
+      "timing": {
+        "value": "Figures label the two samples 'Initial' and 'End'. The water series spans days 1–10. The exact collection times of these two sludge samples within the diel cycle are unresolved.",
+        "location": "Fig. 1a"
+      },
+      "comparator": {
+        "value": "Initial and endpoint samples from the same experimental system.",
+        "location": "Fig. 1a"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Fig. 1a"
+      },
+      "time_series": {
+        "value": "Two unpaired sampling periods. Raw specimen values, timestamps and same-body trajectories unresolved.",
+        "location": "Fig. 1a"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Fig. 1a"
+      }
+    },
+    {
+      "id": "OBS-348",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Biomass-normalized pigment content. No photosynthetic rate is measured by these bars. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Fig. 1b"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Chl-a declines and Chl-b increases between samplings. Separate axes give mg/g-VSS for the respective pigments.",
+        "location": "Fig. 1b"
+      },
+      "timing": {
+        "value": "Figures label the two samples 'Initial' and 'End'. The water series spans days 1–10. The exact collection times of these two sludge samples within the diel cycle are unresolved.",
+        "location": "Fig. 1b"
+      },
+      "comparator": {
+        "value": "Initial and endpoint samples from the same experimental system.",
+        "location": "Fig. 1b"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Fig. 1b"
+      },
+      "time_series": {
+        "value": "Two unpaired sampling periods. Raw specimen values, timestamps and same-body trajectories unresolved.",
+        "location": "Fig. 1b"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Fig. 1b"
+      }
+    },
+    {
+      "id": "OBS-349",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Community sample by sampling period. Sequencing provenance, shared aliquots and biological replication unresolved. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Fig. 4a–c, supplementary Fig. S3a–b and Table S1"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Taxa, gene representation, CAZy and pathway abundances are compared between initial and final sludge. Table S1 reports Chao1, ACE, Shannon and Simpson. Sequence abundance is insufficient to identify a realized flux.",
+        "location": "Fig. 4a–c, supplementary Fig. S3a–b and Table S1"
+      },
+      "timing": {
+        "value": "Figures label the two samples 'Initial' and 'End'. The water series spans days 1–10. The exact collection times of these two sludge samples within the diel cycle are unresolved.",
+        "location": "Fig. 4a–c, supplementary Fig. S3a–b and Table S1"
+      },
+      "comparator": {
+        "value": "Initial and endpoint samples from the same experimental system.",
+        "location": "Fig. 4a–c, supplementary Fig. S3a–b and Table S1"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Fig. 4a–c, supplementary Fig. S3a–b and Table S1"
+      },
+      "time_series": {
+        "value": "Two unpaired sampling periods. Raw specimen values, timestamps and same-body trajectories unresolved.",
+        "location": "Fig. 4a–c, supplementary Fig. S3a–b and Table S1"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Fig. 4a–c, supplementary Fig. S3a–b and Table S1"
+      }
+    },
+    {
+      "id": "OBS-350",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Influent and effluent water. Concentrations in mg/L and removal efficiency in %. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Fig. 2a–f"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "COD, nitrogen species, total nitrogen and total phosphorus concentrations and removal efficiencies are summarized by day/night across days 1–10. The abstract reports daytime net COD release, with nighttime removal.",
+        "location": "Fig. 2a–f"
+      },
+      "timing": {
+        "value": "Days 1–10, daytime and nighttime groups. Exact clock times unavailable.",
+        "location": "Fig. 2a–f"
+      },
+      "comparator": {
+        "value": "Day/night and influent/effluent within this experiment.",
+        "location": "Fig. 2a–f"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Fig. 2a–f"
+      },
+      "time_series": {
+        "value": "Ten timepoints per water group can be digitized approximately. Numerical files and exact collection times unresolved.",
+        "location": "Fig. 2a–f"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Fig. 2a–f"
+      }
+    },
+    {
+      "id": "OBS-351",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Water samples for day/night influent and effluent. No individual granule is measured. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Supplementary Fig. S4c"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Across days 1–10 daytime effluent oxygen exceeds influent and nighttime effluent oxygen is lower than influent. DO is recorded as concentration in mg/L.",
+        "location": "Supplementary Fig. S4c"
+      },
+      "timing": {
+        "value": "Days 1–10, daytime and nighttime groups. Exact clock times unavailable.",
+        "location": "Supplementary Fig. S4c"
+      },
+      "comparator": {
+        "value": "Day/night and influent/effluent within this experiment.",
+        "location": "Supplementary Fig. S4c"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Supplementary Fig. S4c"
+      },
+      "time_series": {
+        "value": "Ten timepoints per water group can be digitized approximately. Numerical files and exact collection times unresolved.",
+        "location": "Supplementary Fig. S4c"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Supplementary Fig. S4c"
+      }
+    },
+    {
+      "id": "OBS-352",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Influent and effluent water by day/night. pH scale. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Supplementary Fig. S4d"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Daytime effluent pH is higher and nighttime effluent pH lower than respective influents over the plotted run.",
+        "location": "Supplementary Fig. S4d"
+      },
+      "timing": {
+        "value": "Days 1–10, daytime and nighttime groups. Exact clock times unavailable.",
+        "location": "Supplementary Fig. S4d"
+      },
+      "comparator": {
+        "value": "Day/night and influent/effluent within this experiment.",
+        "location": "Supplementary Fig. S4d"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Supplementary Fig. S4d"
+      },
+      "time_series": {
+        "value": "Ten timepoints per water group can be digitized approximately. Numerical files and exact collection times unresolved.",
+        "location": "Supplementary Fig. S4d"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Supplementary Fig. S4d"
+      }
+    }
+  ]
+}

@@ -11,8 +11,8 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
   "counts": {
     "candidates": 4159,
     "publications": 23,
-    "studies": 36,
-    "observations": 212
+    "studies": 40,
+    "observations": 254
   },
   "stages": {
     "v0.3": {
@@ -366673,26 +366673,34 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "SRC-008",
       "candidate": "CAN-008",
-      "status": "pending",
+      "status": "approved",
       "related_publications": [],
-      "citation": "Segawa et al. (2020), *Redox stratification within cryoconite granules influences the nitrogen cycle on glaciers*. FEMS Microbiology Ecology 96, fiaa199. [DOI 10.1093/femsec/fiaa199](https://doi.org/10.1093/femsec/fiaa199)",
+      "citation": "Segawa, T., Takeuchi, N., Mori, H., Rathnayake, R. M. L. D., Li, Z., Akiyoshi, A., Satoh, H., and Ishii, S. (2020). Redox stratification within cryoconite granules influences the nitrogen cycle on glaciers. FEMS Microbiology Ecology 96(11), fiaa199.",
       "canonical_url": "https://doi.org/10.1093/femsec/fiaa199",
-      "version": "published article, indexed Oxford VoR sections and captions",
+      "version": "Peer-reviewed journal version of record, November 2020 issue.",
       "first_public_publication_date_located": "2020-09-29",
-      "peer_review": "peer-reviewed article",
+      "peer_review": "peer-reviewed research article",
       "language": "English",
       "pmid": "32990745",
-      "access": "Partially accessible indexed main primary text and indexed PDF pages; direct figure images and SI unavailable, 2026-12-02 UTC",
-      "data_reuse": "DRA008996 and PRJNA667854 list sequencing data; archive files/terms and quantitative profile supplement not inspected",
+      "access": "Reviewer B opened the complete 13-page journal version in a public archive of coauthor Nozomu Takeuchi’s deposited copy and the 28-page journal supplement from an archived Oxford CDN asset. Main Figs. 1–7, Table 1, supplementary Figs. S3 and S17 and supporting sample tables are accessible.",
+      "data_reuse": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
       "extractor": "reviewer B",
       "s1": [
         "**Start.** Already formed naturally occurring discrete granules, collected and in some assays size-sorted. 2017 sieve classes were 100–250, 250–500, 500–1000, 1000–1400 and >1400 µm. Fresh S3 2014 laboratory assay material was stored cold in meltwater and profiled within six days (Glacier site and microsensor Methods).",
         "**Formation.** Fig. 1 and microscopy Results describe smaller bodies with greater internal filament signal and developed surface layers on larger specimens. Different size groups are not a temporal series of one particle. In the inspected data there is no elapsed measurement of aggregate formation.",
         "**Cohesion.** Microscopy Methods/Fig. 1 locate filamentous phototrophs within the material. Discussion links those filaments to structural maintenance, but the inspected original assays do not isolate their mechanical contribution. The ability to collect and section a bounded granule is not a measured cohesion force.",
-        "**Persistence.** Fig. 2 profiles reflect lab steady-state light/dark conditions after ≥3 h acclimation, not a time series or continuous response. The Results describe field oxygen gradients in S3, not inspected visually. Independent years and different analytical preparations cannot be treated as temporal maintenance of one granule or the same activity.",
+        "**Persistence.** Fig. 2 compares steady-state dark and illuminated profiles following at least three hours of acclimation. Supplementary Fig. S3c shows three on-glacier oxygen profiles in meltwater under light. Neither experiment gives elapsed follow-up of the same granule through disturbance.",
         "**Breakup.** Methods deliberately separated surface and core from seven 2014 granules for endpoint RNA analyses, and cut different 2017 material for imaging. These are preparation events with specimen/layer provenance, not observed natural breakup, recovery or a retained/rearranged comparator.",
-        "**Proposed discrimination.** In an initially profiled identifiable parent, compare geometry-controlled matched retained and rearranged portions with measured immediate and later oxygen and nitrogen-concentration profiles under controlled light. Use nutrient blanks and thermal controls to avoid conflating local chemistry with recurrence of parent function. This comparison is not part of Figs. 1–2 and the analytical layer separation. [Q-001](Q-001.md)"
-      ]
+        "**Proposed discrimination.** In an initially profiled identifiable parent, compare geometry-controlled matched retained and rearranged portions with measured immediate and later oxygen and nitrogen-concentration profiles under controlled light. Use nutrient blanks and thermal controls to avoid conflating local chemistry with recurrence of parent function. This comparison is not part of Figs. 1–2 and the analytical layer separation."
+      ],
+      "verification": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-008.md",
+        "evidence_locations": [
+          "Main Figs. 1–7 and Table 1, supplement Figs. S3, S12 and S17 and Tables S4, S5 and S8. Derived rates OBS-090–093 retained as contextual."
+        ]
+      }
     },
     {
       "id": "SRC-009",
@@ -367073,30 +367081,135 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
     {
       "id": "SRC-020",
       "candidate": "CAN-100",
-      "status": "pending",
-      "citation": "Chen et al. (2025), *Understanding diurnal variability in organic matter processing by microalgal-bacterial granular sludge in lake water remediation*. Bioresource Technology 433, 132717.",
-      "canonical_url": "https://doi.org/10.1016/j.biortech.2025.132717"
+      "status": "approved",
+      "citation": "Chen C, Shi Y, Chen B, Li A, Meng Q, Jiang Y, Ji B (2025). Understanding diurnal variability in organic matter processing by microalgal-bacterial granular sludge in lake water remediation. Bioresource Technology 433, 132717.",
+      "canonical_url": "https://doi.org/10.1016/j.biortech.2025.132717",
+      "related_publications": [
+        "SRC-018",
+        "SRC-019"
+      ],
+      "pmid": "40414518",
+      "language": "English",
+      "peer_review": "peer-reviewed research article",
+      "version": "Journal version of record.",
+      "first_public_publication_date_located": "2025-05-23",
+      "extractor": "reviewer A",
+      "access": "Inspected the publisher's main Figs. 1–5, supporting DOCX with original Figs. S1–S4 and Table S1, and the PubMed publication record. The publisher PDF returned HTTP 403. Complete main methods and caption text were unavailable.",
+      "data_reuse": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+      "s1": [
+        "**Start.** Existing bounded particles are visible in the initial dish in Fig. S2a. Fig. S4a summarizes their initial size at approximately 2.1 mm.",
+        "**Formation.** The images begin after the granules existed. Initial and endpoint fields depict filaments, but the assembly sequence of an individual particle is unresolved.",
+        "**Cohesion.** Microscopic fields show juxtaposed filaments. Fig. 1a measures bulk EPS fractions. Neither measurement quantifies the force holding a particular particle together.",
+        "**Persistence.** Discrete particles and filamentous structures are visible at both samplings. The endpoint size summary is larger. Specimen identities and between-sampling histories are unresolved.",
+        "**Breakup.** No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "**Discrimination.** An identified parent would need a baseline, observed split and matched post-split measurements on retained and rearranged portions, including direct functional rates. Water-column oxygen alone cannot distinguish their trajectories."
+      ],
+      "verification": {
+        "reviewer": "reviewer C",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-020.md",
+        "evidence_locations": [
+          "Publisher Figs. 1–5, supplemental Figs. S1–S4 and Table S1, with S2 and S4a supporting OBS-343–344."
+        ]
+      }
     },
     {
       "id": "SRC-021",
       "candidate": "CAN-101",
-      "status": "pending",
-      "citation": "Liu et al. (2025), *Response of extracellular polymeric substances in algal-bacterial granular sludge under salinity stress: Secretion behavior, structural properties, and protective roles*. Bioresource Technology 433, 132754.",
-      "canonical_url": "https://doi.org/10.1016/j.biortech.2025.132754"
+      "status": "approved",
+      "citation": "Liu Z, Du Y, Yang R, Ning F, Wang J, Lei J, Wang J, Zhang A, Liu Y (2025). Response of extracellular polymeric substances in algal-bacterial granular sludge under salinity stress: Secretion behavior, structural properties, and protective roles. Bioresource Technology 433, 132754.",
+      "canonical_url": "https://doi.org/10.1016/j.biortech.2025.132754",
+      "related_publications": [
+        "SRC-023"
+      ],
+      "pmid": "40456330",
+      "language": "English",
+      "peer_review": "peer-reviewed research article",
+      "version": "Journal version of record, first public journal date 2025-05-31. Two related SSRN records share the earlier title and all nine authors. SSRN gives 2025-02-26 as posting date. Figure-level equivalence remains unresolved.",
+      "first_public_publication_date_located": "2025-02-26",
+      "extractor": "reviewer C",
+      "access": "Read the publisher's article excerpts and original main Figs. 1–6. Visually inspected original supplemental Figs. S1–S2 and read both original tables. Complete methods, main captions and SSRN PDFs were unavailable.",
+      "data_reuse": "Original plots and Table S2 give aggregate summaries. No raw specimen file, repeat-assay identifier or permission to redistribute figures was located.",
+      "s1": [
+        "**Start.** The seed was mature algal–bacterial granular sludge previously cultivated in a photo-sequencing batch reactor. Fig. 1c already shows a distribution of particle sizes at 0% salinity (seed-sludge Methods and Fig. 1).",
+        "**Formation.** The experiment followed an existing granular population through four salinity stages. The size distribution shifts toward smaller material. No observed sequence identifies formation from independent cells (Fig. 1a,c).",
+        "**Cohesion.** The authors compare control sludge with material after removal of loosely or tightly bound extracellular polymers. Fig. 5a,c gives mechanical strength and flocculation capacity; Fig. S2e–h gives ensemble rheology. Fig. S1 quantifies adsorption responses of the isolated fractions. Each assay has a distinct material and denominator.",
+        "**Persistence.** The roughly 30-day operation supplies repeated measurements of bulk solids and settling index. Four salinity-specific size distributions supply population-level structure. Particle identities, trajectories and individual physiological rates were unavailable (Fig. 1a–c).",
+        "**Breakup.** Polymer extraction deliberately altered the material. The strength assay and rheology reveal changes in bulk material response. No panel pairs a known parent with its recovered fragments or measures post-split function (Figs. 1f, 5, S2).",
+        "**Discriminating observation.** Track individually identified granules before and after a timed split, then follow physiological rates in retained and rearranged portions with matched biomass and salinity. The extraction comparisons have no such within-parent design. [Q-001](Q-001.md)"
+      ],
+      "verification": {
+        "reviewer": "reviewer A",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-021.md",
+        "evidence_locations": [
+          "Main Figs. 1–6, original supplemental Figs. S1–S2 and Tables S1–S2 and the journal abstract."
+        ]
+      }
     },
     {
       "id": "SRC-022",
       "candidate": "CAN-103",
-      "status": "pending",
-      "citation": "Yu et al. (2025), *Strategies for granule formation of mixed purple phototrophic bacteria culture in a photo-sequencing batch reactor*. Journal of Environmental Management 392, 126741.",
-      "canonical_url": "https://doi.org/10.1016/j.jenvman.2025.126741"
+      "status": "approved",
+      "citation": "Yu S, Hao T, Peng X, Xu Y, Fang L, Peng L (2025). Strategies for granule formation of mixed purple phototrophic bacteria culture in a photo-sequencing batch reactor. Journal of Environmental Management 392, 126741.",
+      "canonical_url": "https://doi.org/10.1016/j.jenvman.2025.126741",
+      "related_publications": [],
+      "pmid": "40737872",
+      "version": "Journal version of record.",
+      "first_public_publication_date_located": "2025-07-29",
+      "peer_review": "peer-reviewed research article",
+      "language": "English",
+      "access": "Inspected the five publisher main figures, supplementary Figs. S1–S5, captions and Text S1, and the published abstract. The publisher PDF returned HTTP 403. Full methods, main captions and any main-text tables were inaccessible. The supplement contains no data table.",
+      "data_reuse": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+      "extractor": "reviewer A",
+      "s1": [
+        "**Start.** Day 0 shows diffuse material in the dish and a population dominated by smaller size classes compared with day 298 (Figs. 2a and S4). Identity of the inoculum particles across the run is unresolved.",
+        "**Formation.** Larger bodies appear in later dishes alongside greater volume in large size classes. Selection, differential retention and assembly can all contribute to this population change (Figs. 1b–c and 2a).",
+        "**Cohesion.** Selected SEM fields show surface architecture. EPS is measured in bulk, and settling changes across stages. The inspected panels do not give a rupture force or a direct adhesion measurement for a tracked body (Figs. 1d, 2b–c, 3 and S2).",
+        "**Persistence.** The population contains large particles late in cultivation. Dated samples document repeated occurrence. A persistent individual cannot be identified across dates (Figs. 1b–c, 2a and S4).",
+        "**Breakup.** Size percentiles fluctuate, including after stage boundaries, but neither an observed split nor a parent-to-fragment history is reported in the accessible figures.",
+        "**Discrimination.** Link an identified parent to an observed separation, record baseline activity, and compare retained and rearranged portions with matched material under the same exposure. Parent-linked size and direct functional trajectories would distinguish persistence from reassembly."
+      ],
+      "verification": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-022.md",
+        "evidence_locations": [
+          "Main Figs. 1–5 and supplement Figs. S1–S5, with direct morphology, size and settling in 1, 2 and S4."
+        ]
+      }
     },
     {
       "id": "SRC-023",
       "candidate": "CAN-104",
-      "status": "pending",
+      "status": "approved",
       "citation": "Liu et al. (2025), *An artificial intelligence modeling framework based on microbial community structure prediction enhances the pollutant removal efficiency of the algae-bacteria granular sludge system*. Journal of Environmental Management 392, 126648.",
-      "canonical_url": "https://doi.org/10.1016/j.jenvman.2025.126648"
+      "canonical_url": "https://doi.org/10.1016/j.jenvman.2025.126648",
+      "related_publications": [],
+      "pmid": "40716373",
+      "language": "English",
+      "peer_review": "peer-reviewed journal article",
+      "version": "Journal version of record and publisher supplementary PDF. Related submitted version SSRN 5233411.",
+      "first_public_publication_date_located": "2025-04-28 (SSRN posting)",
+      "extractor": "coordinator",
+      "s1": [
+        "Start. Previously cultivated granular sludge from the authors’ group seeded the reactors (Text S1, p. 2). The starting stock's links to earlier publications remain unresolved.",
+        "Formation. Granules were already present at inoculation. The first month of monitored operation captures size changes at the reactor level (Table S9).",
+        "Cohesion. Mean or representative granule size and a bulk settling index are tabulated. An independent cohesion challenge or mechanical strength measurement was not identified (Tables S1 and S9). The definition of size does not specify the summary statistic.",
+        "Persistence. Table S9 follows the numbered reactors on days 1, 11 and 31. Individual particles lack identifiers.",
+        "Breakup. No documented parent-to-fragment sequence or scheduled fragmentation comparison was identified in the inspected supplement.",
+        "Function and recovery. Each reactor has cycle-level removal measurements. Neither those endpoints nor predictions compare retained and rearranged fragments of one measured parent (Tables S1 and S9)."
+      ],
+      "access": "Publisher supplementary PDF, with numerical Table S9. The submitted version was identified by metadata.",
+      "data_reuse": "Numerical operating records appear in the supplement. No redistribution of the table or independent particle data is included.",
+      "verification": {
+        "reviewer": "reviewer B",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-023.md",
+        "evidence_locations": [
+          "Tables S1 and S9, Texts S1–S3, Figs. 1–2 and SSRN posting."
+        ]
+      }
     }
   ],
   "studies": [
@@ -367268,30 +367381,33 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "publications": [
         "SRC-008"
       ],
-      "title": "Laboratory steady-state redox microprofiles",
-      "system": "Fresh 2014 S3 intact cryoconite in cold nutrient medium, compared under light and dark",
+      "title": "Laboratory and field redox microprofiles",
+      "system": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
       "stage": "v0.3",
-      "boundary_status": "reviewed campaign/material family; specimen independence not assumed; source access limitations retained"
+      "boundary_status": "Laboratory profiles and the field subdesign STU-024 share a material family. Identical parent particles across these settings are unconfirmed.",
+      "additional_stages": []
     },
     {
       "id": "STU-025",
       "publications": [
         "SRC-008"
       ],
-      "title": "Layer-resolved molecular assays",
-      "system": "Inner core and surface fractions analytically separated from seven 2014 S3 cryoconite parents",
+      "title": "Paired surface and core material from seven granules",
+      "system": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
       "stage": "v0.3",
-      "boundary_status": "reviewed campaign/material family; specimen independence not assumed; source access limitations retained"
+      "boundary_status": "Seven S3 granules above 1000 µm provided paired inner and outer material. The transcriptome analysis combines material into two libraries. The shared site does not establish specimen equivalence between designs.",
+      "additional_stages": []
     },
     {
       "id": "STU-026",
       "publications": [
         "SRC-008"
       ],
-      "title": "Cryoconite size-fraction molecular assays",
-      "system": "2017 size-sorted granules at S3 and S5, DNA and RNA-based assays",
+      "title": "Cryoconite size-fraction microscopy and molecular assays",
+      "system": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
       "stage": "v0.3",
-      "boundary_status": "reviewed campaign/material family; specimen independence not assumed; source access limitations retained"
+      "boundary_status": "The 2017 material family includes the microscopy subdesign STU-022 and size-sorted sequencing and qPCR. These designs do not establish matched specimens.",
+      "additional_stages": []
     },
     {
       "id": "STU-030",
@@ -367487,6 +367603,49 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "system": "Cryoconite-covered and manually cleared ice at 5220 m, Yala Glacier.",
       "stage": "v0.3",
       "boundary_status": "Field surfaces rather than filter deposits or individual granules. This is one field campaign shared with the pot and material assays."
+    },
+    {
+      "id": "STU-058",
+      "publications": [
+        "SRC-020"
+      ],
+      "title": "Diurnal lake-water treatment by microalgal–bacterial granular sludge",
+      "system": "Microalgal–bacterial granular sludge used to treat lake water.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "One diurnal lake-water experiment. CAN-100 and CAN-1710 identify the same publication. SRC-018 and SRC-019 share investigators and material terminology. Their treatments differ. Original stock identifiers and dated run or aliquot records would be required to establish independent starting material."
+    },
+    {
+      "id": "STU-061",
+      "publications": [
+        "SRC-022"
+      ],
+      "title": "Six-stage cultivation of mixed purple phototrophic bacterial granules",
+      "system": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "CAN-103 and CAN-1740 identify the same publication (PMID 40737872). STU-061 follows six operating stages of a photo-sequencing batch reactor. The stages are successive exposures. Fig. S1 shows one reactor design. Independent reactor replication is unresolved. The ion-addition assays in Fig. S2 have treatment-level results but their stock, collection date, vessel assignments and correspondence to particles in the long run were unavailable."
+    },
+    {
+      "id": "STU-062",
+      "publications": [
+        "SRC-023"
+      ],
+      "title": "Nine-reactor granular sludge operating series",
+      "system": "Previously cultivated algal–bacterial granular sludge in nine photo-sequencing batch reactors.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "Repeated reactor observations over the first month. A relationship to the authors’ earlier stock and trial data remains unresolved. Predictive training and test samples do not increase the number of reactors."
+    },
+    {
+      "id": "STU-060",
+      "publications": [
+        "SRC-021"
+      ],
+      "title": "Salinity and removal of extracellular-polymer fractions in mature algal–bacterial granules",
+      "system": "Mature algal–bacterial granular sludge sampled across salinity stages and used for sludge and isolated-fraction assays.",
+      "stage": "v0.3",
+      "boundary_status": "One experimental campaign, with stage samples, extractions and dependent analytical endpoints. The prior laboratory stock and its relationship to the SRC-023 stock remain unidentified."
     }
   ],
   "observations": [
@@ -372159,1217 +372318,1257 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       "id": "OBS-085",
       "study": "STU-026",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "Naturally formed 2017 S3 cyanobacteria-containing cryoconite particles, sieve-sorted and sectioned",
-        "location": "Fig. 1 caption; Microscopic analysis Methods and cross-sections Results"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "2017 S3 size-sorted material, ~10 µm cryosections 100–400×. Independent imaged n unavailable.",
-        "location": "Fig. 1 caption; Microscopic analysis Methods and cross-sections Results"
+        "value": "One displayed section per size class, paired transmitted-light and fluorescence images. Number of independent parents per class unknown. A separate measurement of 300 diameters supplies the size distribution.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3 and Fig. 1, p. 5"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 1 caption; Microscopic analysis Methods and cross-sections Results"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3"
       },
       "breakup": {
-        "value": "Destructive cryosection preparation only.",
-        "location": "Fig. 1 caption; Microscopic analysis Methods and cross-sections Results"
+        "value": "Sectioning is a destructive analytical preparation.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3"
       },
       "function": {
-        "value": "Qualitative chlorophyll autofluorescence distribution, smaller groups through cores, larger groups peripheral.",
-        "location": "Fig. 1 caption; Microscopic analysis Methods and cross-sections Results"
+        "value": "Five image pairs. Small-class sections show red chlorophyll fluorescence through the section. The 1000 and 1400 µm classes show a pronounced peripheral band surrounding a dimmer interior.",
+        "location": "Fig. 1, p. 5"
       },
       "timing": {
-        "value": "August 2017 sampled cross-sections; no elapsed series.",
-        "location": "Fig. 1 caption; Microscopic analysis Methods and cross-sections Results"
+        "value": "2017 collection at S3. Cross-sectional imaging.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3"
       },
       "comparator": {
-        "value": "Five size classes; classes named by lower sieve boundary.",
-        "location": "Fig. 1 caption; Microscopic analysis Methods and cross-sections Results"
+        "value": "Five sieve classes labelled 100, 250, 500, 1000 and 1400 µm by lower mesh threshold.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3"
       },
       "data": {
-        "value": "Indexed main caption; actual panels and supporting files unavailable.",
-        "location": "Fig. 1 caption; Microscopic analysis Methods and cross-sections Results"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 1, p. 5 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 1 caption; Microscopic analysis Methods and cross-sections Results"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 1 caption; Microscopic analysis Methods and cross-sections Results"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3"
       },
       "interpretation_limit": {
-        "value": "No growth timing or force inferred. Survey 300 diameter count is not imaged or profiled n.",
-        "location": "Fig. 1 caption; Microscopic analysis Methods and cross-sections Results"
+        "value": "Chlorophyll signal locates pigment. It cannot determine local viability, age or the force of cohesion.",
+        "location": "Fig. 1, p. 5"
       },
       "subdesign": "STU-022",
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-086",
       "study": "STU-023",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "Fresh 2014 S3 intact cryoconite in cold nutrient medium, compared under light and dark",
-        "location": "Fig. 2A caption and Microsensor Methods/Results"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Intact 2014 S3 granules, electrode reading by depth (~50 µm increments reported); independent n and cross-ion pairing unavailable.",
-        "location": "Fig. 2A caption and Microsensor Methods/Results"
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2A, p. 6"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 2A caption and Microsensor Methods/Results"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "function": {
-        "value": "O₂ directly measured steady-state concentration. Actual axis units and point uncertainties unavailable.",
-        "location": "Fig. 2A caption and Microsensor Methods/Results"
+        "value": "O₂ concentration in µM against depth in µm relative to the surface. Oxygen declines inwards. The dark profile approaches zero near the centre, while the illustrated light profile retains measurable oxygen.",
+        "location": "Fig. 2A, p. 6"
       },
       "timing": {
-        "value": "Within six days of collection, ≥3 h light or dark acclimation near 0 °C. Depth is not elapsed time.",
-        "location": "Fig. 2A caption and Microsensor Methods/Results"
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "comparator": {
-        "value": "Light vs dark; exact per-granule pairing not established.",
-        "location": "Fig. 2A caption and Microsensor Methods/Results"
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "data": {
-        "value": "Indexed caption and methods are readable; original Fig. 2 images and raw profile files unavailable.",
-        "location": "Fig. 2A caption and Microsensor Methods/Results"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2A, p. 6 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 2A caption and Microsensor Methods/Results"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 2A caption and Microsensor Methods/Results"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "interpretation_limit": {
-        "value": "Depth profile in intact bodies, not longitudinal persistence or breakup outcome.",
-        "location": "Fig. 2A caption and Microsensor Methods/Results"
+        "value": "Points along a profile are spatially nested. No single-analyte concentration establishes a process-specific reaction rate.",
+        "location": "Fig. 2A, p. 6"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-087",
       "study": "STU-023",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "Fresh 2014 S3 intact cryoconite in cold nutrient medium, compared under light and dark",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Intact 2014 S3 granules, electrode reading by depth (~50 µm increments reported); independent n and cross-ion pairing unavailable.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2C, p. 6"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "function": {
-        "value": "NH₄⁺ directly measured steady-state concentration. Actual axis units and point uncertainties unavailable.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "NH₄⁺ concentration in µM against depth in µm relative to the surface. Ammonium varies comparatively little across the illustrated depth profiles.",
+        "location": "Fig. 2C, p. 6"
       },
       "timing": {
-        "value": "Within six days of collection, ≥3 h light or dark acclimation near 0 °C. Depth is not elapsed time.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "comparator": {
-        "value": "Light vs dark; exact per-granule pairing not established.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "data": {
-        "value": "Indexed caption and methods are readable; original Fig. 2 images and raw profile files unavailable.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2C, p. 6 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "interpretation_limit": {
-        "value": "Depth profile in intact bodies, not longitudinal persistence or breakup outcome.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Points along a profile are spatially nested. No single-analyte concentration establishes a process-specific reaction rate.",
+        "location": "Fig. 2C, p. 6"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-088",
       "study": "STU-023",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "Fresh 2014 S3 intact cryoconite in cold nutrient medium, compared under light and dark",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Intact 2014 S3 granules, electrode reading by depth (~50 µm increments reported); independent n and cross-ion pairing unavailable.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2C, p. 6"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "function": {
-        "value": "NO₂⁻ directly measured steady-state concentration. Actual axis units and point uncertainties unavailable.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "NO₂⁻ concentration in µM against depth in µm relative to the surface. Nitrite reaches higher concentrations below the outer layer, particularly under light.",
+        "location": "Fig. 2C, p. 6"
       },
       "timing": {
-        "value": "Within six days of collection, ≥3 h light or dark acclimation near 0 °C. Depth is not elapsed time.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "comparator": {
-        "value": "Light vs dark; exact per-granule pairing not established.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "data": {
-        "value": "Indexed caption and methods are readable; original Fig. 2 images and raw profile files unavailable.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2C, p. 6 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "interpretation_limit": {
-        "value": "Depth profile in intact bodies, not longitudinal persistence or breakup outcome.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Points along a profile are spatially nested. No single-analyte concentration establishes a process-specific reaction rate.",
+        "location": "Fig. 2C, p. 6"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-089",
       "study": "STU-023",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "Fresh 2014 S3 intact cryoconite in cold nutrient medium, compared under light and dark",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Intact 2014 S3 granules, electrode reading by depth (~50 µm increments reported); independent n and cross-ion pairing unavailable.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2C, p. 6"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "function": {
-        "value": "NO₃⁻ directly measured steady-state concentration. Actual axis units and point uncertainties unavailable.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "NO₃⁻ concentration in µM against depth in µm relative to the surface. Nitrate rises below the surface and falls again at greater depth in the plotted light and dark profiles.",
+        "location": "Fig. 2C, p. 6"
       },
       "timing": {
-        "value": "Within six days of collection, ≥3 h light or dark acclimation near 0 °C. Depth is not elapsed time.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "comparator": {
-        "value": "Light vs dark; exact per-granule pairing not established.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "data": {
-        "value": "Indexed caption and methods are readable; original Fig. 2 images and raw profile files unavailable.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2C, p. 6 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "interpretation_limit": {
-        "value": "Depth profile in intact bodies, not longitudinal persistence or breakup outcome.",
-        "location": "Fig. 2C caption and Microsensor Methods/Results"
+        "value": "Points along a profile are spatially nested. No single-analyte concentration establishes a process-specific reaction rate.",
+        "location": "Fig. 2C, p. 6"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-090",
       "study": "STU-023",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "contextual",
       "stage": "v0.3",
       "system": {
-        "value": "Fresh 2014 S3 intact cryoconite in cold nutrient medium, compared under light and dark",
-        "location": "Fig. 2B caption and Microsensor Methods/Results"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Intact 2014 S3 granules, electrode reading by depth (~50 µm increments reported); independent n and cross-ion pairing unavailable.",
-        "location": "Fig. 2B caption and Microsensor Methods/Results"
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2B, p. 6"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 2B caption and Microsensor Methods/Results"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "function": {
-        "value": "O₂ profile-derived local volumetric rate, negative means net production. Actual axis units and point uncertainties unavailable.",
-        "location": "Fig. 2B caption and Microsensor Methods/Results"
+        "value": "Local net O₂ consumption rate in µmol cm⁻³ h⁻¹ against depth in µm, estimated from the concentration gradients. Negative plotted rates indicate net production.",
+        "location": "Fig. 2B, p. 6"
       },
       "timing": {
-        "value": "Within six days of collection, ≥3 h light or dark acclimation near 0 °C. Depth is not elapsed time.",
-        "location": "Fig. 2B caption and Microsensor Methods/Results"
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "comparator": {
-        "value": "Light vs dark; exact per-granule pairing not established.",
-        "location": "Fig. 2B caption and Microsensor Methods/Results"
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "data": {
-        "value": "Indexed caption and methods are readable; original Fig. 2 images and raw profile files unavailable.",
-        "location": "Fig. 2B caption and Microsensor Methods/Results"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2B, p. 6 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 2B caption and Microsensor Methods/Results"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 2B caption and Microsensor Methods/Results"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "interpretation_limit": {
-        "value": "Derived rate shares concentration inputs and depends on profile assumptions. Derived from measured profiles OBS-086–089; indexed prose appears to cite Fig. 2F while caption stops at E. Original panels remain unverified.",
-        "location": "Fig. 2B caption and Microsensor Methods/Results"
+        "value": "Derived from concentration data in this experiment. The inorganic nitrogen calculations use coefficients specified at 25°C for assays near 0°C. Sources and sinks are net estimates.",
+        "location": "Fig. 2B, p. 6"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-091",
       "study": "STU-023",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "contextual",
       "stage": "v0.3",
       "system": {
-        "value": "Fresh 2014 S3 intact cryoconite in cold nutrient medium, compared under light and dark",
-        "location": "Fig. 2D caption and Microsensor Methods/Results"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Intact 2014 S3 granules, electrode reading by depth (~50 µm increments reported); independent n and cross-ion pairing unavailable.",
-        "location": "Fig. 2D caption and Microsensor Methods/Results"
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2D, p. 6"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 2D caption and Microsensor Methods/Results"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "function": {
-        "value": "NH₄⁺ profile-derived local volumetric rate, negative means net production. Actual axis units and point uncertainties unavailable.",
-        "location": "Fig. 2D caption and Microsensor Methods/Results"
+        "value": "Local net NH₄⁺ consumption rate in µmol cm⁻³ h⁻¹ against depth in µm, estimated from the concentration gradients. Negative plotted rates indicate net production.",
+        "location": "Fig. 2D, p. 6"
       },
       "timing": {
-        "value": "Within six days of collection, ≥3 h light or dark acclimation near 0 °C. Depth is not elapsed time.",
-        "location": "Fig. 2D caption and Microsensor Methods/Results"
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "comparator": {
-        "value": "Light vs dark; exact per-granule pairing not established.",
-        "location": "Fig. 2D caption and Microsensor Methods/Results"
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "data": {
-        "value": "Indexed caption and methods are readable; original Fig. 2 images and raw profile files unavailable.",
-        "location": "Fig. 2D caption and Microsensor Methods/Results"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2D, p. 6 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 2D caption and Microsensor Methods/Results"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 2D caption and Microsensor Methods/Results"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "interpretation_limit": {
-        "value": "Derived rate shares concentration inputs and depends on profile assumptions. Derived from measured profiles OBS-086–089; indexed prose appears to cite Fig. 2F while caption stops at E. Original panels remain unverified.",
-        "location": "Fig. 2D caption and Microsensor Methods/Results"
+        "value": "Derived from concentration data in this experiment. The inorganic nitrogen calculations use coefficients specified at 25°C for assays near 0°C. Sources and sinks are net estimates.",
+        "location": "Fig. 2D, p. 6"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-092",
       "study": "STU-023",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "contextual",
       "stage": "v0.3",
       "system": {
-        "value": "Fresh 2014 S3 intact cryoconite in cold nutrient medium, compared under light and dark",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Intact 2014 S3 granules, electrode reading by depth (~50 µm increments reported); independent n and cross-ion pairing unavailable.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2E, p. 6"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "function": {
-        "value": "NO₂⁻ profile-derived local volumetric rate, negative means net production. Actual axis units and point uncertainties unavailable.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "Local net NO₂⁻ consumption rate in µmol cm⁻³ h⁻¹ against depth in µm, estimated from the concentration gradients. Negative plotted rates indicate net production.",
+        "location": "Fig. 2E, p. 6"
       },
       "timing": {
-        "value": "Within six days of collection, ≥3 h light or dark acclimation near 0 °C. Depth is not elapsed time.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "comparator": {
-        "value": "Light vs dark; exact per-granule pairing not established.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "data": {
-        "value": "Indexed caption and methods are readable; original Fig. 2 images and raw profile files unavailable.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2E, p. 6 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "interpretation_limit": {
-        "value": "Derived rate shares concentration inputs and depends on profile assumptions. Derived from measured profiles OBS-086–089; indexed prose appears to cite Fig. 2F while caption stops at E. Original panels remain unverified.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "Derived from concentration data in this experiment. The inorganic nitrogen calculations use coefficients specified at 25°C for assays near 0°C. Sources and sinks are net estimates.",
+        "location": "Fig. 2E, p. 6"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-093",
       "study": "STU-023",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "contextual",
       "stage": "v0.3",
       "system": {
-        "value": "Fresh 2014 S3 intact cryoconite in cold nutrient medium, compared under light and dark",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Intact 2014 S3 granules, electrode reading by depth (~50 µm increments reported); independent n and cross-ion pairing unavailable.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2E, p. 6"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "function": {
-        "value": "NO₃⁻ profile-derived local volumetric rate, negative means net production. Actual axis units and point uncertainties unavailable.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "Local net NO₃⁻ consumption rate in µmol cm⁻³ h⁻¹ against depth in µm, estimated from the concentration gradients. Negative plotted rates indicate net production.",
+        "location": "Fig. 2E, p. 6"
       },
       "timing": {
-        "value": "Within six days of collection, ≥3 h light or dark acclimation near 0 °C. Depth is not elapsed time.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "comparator": {
-        "value": "Light vs dark; exact per-granule pairing not established.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "data": {
-        "value": "Indexed caption and methods are readable; original Fig. 2 images and raw profile files unavailable.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2E, p. 6 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
       },
       "interpretation_limit": {
-        "value": "Derived rate shares concentration inputs and depends on profile assumptions. Derived from measured profiles OBS-086–089; indexed prose appears to cite Fig. 2F while caption stops at E. Original panels remain unverified.",
-        "location": "Fig. 2E caption and Microsensor Methods/Results"
+        "value": "Derived from concentration data in this experiment. The inorganic nitrogen calculations use coefficients specified at 25°C for assays near 0°C. Sources and sinks are net estimates.",
+        "location": "Fig. 2E, p. 6"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-094",
       "study": "STU-023",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "Glacier cryoconite in meltwater under light at the site; text-evidenced supplemental assay",
-        "location": "Microsensor Methods and Results; supplementary Fig. S3 (not obtained)"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Field profile of naturally exposed granules; n, native resolution and sampling cadence unavailable.",
-        "location": "Microsensor Methods and Results; supplementary Fig. S3 (not obtained)"
+        "value": "Three differently coloured profiles are labelled replicates. The images show the field instrument and its contact with the granule. Distinct parent identities are unspecified.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3 and Supplementary Fig. S3a–c, p. 3"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Microsensor Methods and Results; supplementary Fig. S3 (not obtained)"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "No breakup event is documented.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3"
       },
       "function": {
-        "value": "Steady-state oxygen concentration by depth, ordinate unit and values unavailable.",
-        "location": "Microsensor Methods and Results; supplementary Fig. S3 (not obtained)"
+        "value": "Three profiles in panel c show oxygen in µM against depth in µm. Oxygen falls inwards in all three. The green trace reaches zero near 750 µm, while the other two traces retain measurable oxygen at their deepest points.",
+        "location": "Supplementary Fig. S3a–c, p. 3"
       },
       "timing": {
-        "value": "Field ice meltwater under light; exact date/times per measurement unavailable.",
-        "location": "Microsensor Methods and Results; supplementary Fig. S3 (not obtained)"
+        "value": "In situ steady-state observations. No elapsed schedule is shown.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3"
       },
       "comparator": {
-        "value": "Separate field measurement, lab conditions not matched within a parent.",
-        "location": "Microsensor Methods and Results; supplementary Fig. S3 (not obtained)"
+        "value": "Depth within each profile under ambient light in glacial meltwater.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3"
       },
       "data": {
-        "value": "S3 unavailable; no numeric values carried into extraction.",
-        "location": "Microsensor Methods and Results; supplementary Fig. S3 (not obtained)"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Microsensor Methods and Results; supplementary Fig. S3 (not obtained)"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Microsensor Methods and Results; supplementary Fig. S3 (not obtained)"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3"
       },
       "interpretation_limit": {
-        "value": "Primary article text evidences a distinct field assay, not a visually verified or quantitative series.",
-        "location": "Microsensor Methods and Results; supplementary Fig. S3 (not obtained)"
+        "value": "Depth and approximate visual readings do not establish an elapsed recovery time. No counts of independently identified parent particles were reported.",
+        "location": "Supplementary Fig. S3a–c, p. 3"
       },
       "subdesign": "STU-024",
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-095",
       "study": "STU-025",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "Inner core and surface fractions analytically separated from seven 2014 S3 cryoconite parents",
-        "location": "Fig. 3 caption; Separation and 16S Methods"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Seven parent granules >1000 µm, physically paired two layer samples per parent; error bars SD.",
-        "location": "Fig. 3 caption; Separation and 16S Methods"
+        "value": "Each of seven large granules supplied two layers. The seven paired parents contribute fourteen libraries.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3 and Fig. 3, p. 6 and supplementary Table S2, p. 17"
       },
       "parent_tracking": {
-        "value": "Seven original granules yield paired layer tissues, not tracked live after preparation.",
-        "location": "Fig. 3 caption; Separation and 16S Methods"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
       },
       "breakup": {
-        "value": "Analytical separation only.",
-        "location": "Fig. 3 caption; Separation and 16S Methods"
+        "value": "Investigators physically separated layers for molecular assays.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
       },
       "fragment_identity": {
-        "value": "Known layer from each parent at sampling, no longitudinal fragment tracking.",
-        "location": "Fig. 3 caption; Separation and 16S Methods"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
       },
       "function": {
-        "value": "Relative nitrifier 16S read abundance in surface vs inner material.",
-        "location": "Fig. 3 caption; Separation and 16S Methods"
+        "value": "Relative abundance (%) of six nitrifier taxa or sequence groups in core and surface. The error bars denote SD across seven samples. The table identifies seven inner and seven outer libraries.",
+        "location": "Fig. 3, p. 6 and supplementary Table S2, p. 17"
       },
       "timing": {
-        "value": "2014 S3 sampled; destructive endpoint separation.",
-        "location": "Fig. 3 caption; Separation and 16S Methods"
+        "value": "2014 collection with destructive endpoint sampling.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
       },
       "comparator": {
-        "value": "Paired surface 0–150 µm and >150 µm inner material.",
-        "location": "Fig. 3 caption; Separation and 16S Methods"
+        "value": "Surface layer of 0–150 µm against the deeper core.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
       },
       "data": {
-        "value": "Indexed caption only, sequence archive listed for the paper; exact sample mapping not downloaded.",
-        "location": "Fig. 3 caption; Separation and 16S Methods"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 3, p. 6 and supplementary Table S2, p. 17 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 3 caption; Separation and 16S Methods"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 3 caption; Separation and 16S Methods"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
       },
       "interpretation_limit": {
-        "value": "Composition, not rate or post-separation persistence.",
-        "location": "Fig. 3 caption; Separation and 16S Methods"
+        "value": "Relative abundance cannot establish a nitrogen conversion rate.",
+        "location": "Fig. 3, p. 6 and supplementary Table S2, p. 17"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-096",
       "study": "STU-025",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "Inner core and surface fractions analytically separated from seven 2014 S3 cryoconite parents",
-        "location": "Fig. 4 caption, layer separation and Metatranscriptome Methods/Results"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Seven layer samples each pooled into layer sequencing inputs; no seven independent expression libraries per layer.",
-        "location": "Fig. 4 caption, layer separation and Metatranscriptome Methods/Results"
+        "value": "One pooled transcriptome per layer from seven granules. Table S3 lists two libraries.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3 and Fig. 4, p. 7 and supplementary Tables S3–S4, pp. 17–18, S9–S10, pp. 21–27"
       },
       "parent_tracking": {
-        "value": "Layer origin known from seven parents pre-pooling. Pooled signals cannot be assigned back to individuals.",
-        "location": "Fig. 4 caption, layer separation and Metatranscriptome Methods/Results"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
       },
       "breakup": {
-        "value": "Analytical layer separation only.",
-        "location": "Fig. 4 caption, layer separation and Metatranscriptome Methods/Results"
+        "value": "Investigators physically separated layers for molecular assays.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
       },
       "function": {
-        "value": "Detected N-cycle transcripts in pooled layers; exact plotted normalization unavailable.",
-        "location": "Fig. 4 caption, layer separation and Metatranscriptome Methods/Results"
+        "value": "Relative transcript abundance (%) normalised by reference gene length. The plotted endpoints are amoA, nor, nosZ and MoFe in pooled inner and surface material.",
+        "location": "Fig. 4, p. 7 and supplementary Tables S3–S4, pp. 17–18, S9–S10, pp. 21–27"
       },
       "timing": {
-        "value": "2014 S3 end sampling, layer separation and RNA analysis.",
-        "location": "Fig. 4 caption, layer separation and Metatranscriptome Methods/Results"
+        "value": "2014 collection with destructive endpoint sampling.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
       },
       "comparator": {
-        "value": "Outer vs inner layer pools.",
-        "location": "Fig. 4 caption, layer separation and Metatranscriptome Methods/Results"
+        "value": "Surface layer of 0–150 µm against the deeper core.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
       },
       "data": {
-        "value": "Indexed main caption. Original panel, specific numerical table and raw data sample mapping not checked.",
-        "location": "Fig. 4 caption, layer separation and Metatranscriptome Methods/Results"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 4, p. 7 and supplementary Tables S3–S4, pp. 17–18, S9–S10, pp. 21–27 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 4 caption, layer separation and Metatranscriptome Methods/Results"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 4 caption, layer separation and Metatranscriptome Methods/Results"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
       },
       "interpretation_limit": {
-        "value": "Transcription indicates potential expression, not a net reaction flux.",
-        "location": "Fig. 4 caption, layer separation and Metatranscriptome Methods/Results"
+        "value": "Two pooled transcriptomes preclude independent between-parent variation in the plotted comparison. Transcript abundance cannot measure flux.",
+        "location": "Fig. 4, p. 7 and supplementary Tables S3–S4, pp. 17–18, S9–S10, pp. 21–27"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-097",
       "study": "STU-026",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "2017 size-sorted granules at S3 and S5, DNA and RNA-based assays",
-        "location": "Fig. 5A caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "At S3 three and S5 four spatial subsamples split into five nested size bins; Fig. 5 S3.",
-        "location": "Fig. 5A caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 5A and Table 1, p. 8, supplementary Fig. S12a, p. 11 and Tables S5–S8, pp. 19–21"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 5A caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "function": {
-        "value": "DNA-derived 16S rRNA gene taxonomic composition, relative abundance; reads and ASVs are nested output.",
-        "location": "Fig. 5A caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "16S DNA-based phylum relative abundance (%) across five size classes at S3 and S5. Nitrifier proportions are also tabulated by size at both sites.",
+        "location": "Main Fig. 5A and Table 1, p. 8, supplementary Fig. S12a, p. 11 and Tables S5–S8, pp. 19–21"
       },
       "timing": {
-        "value": "2017 sampled endpoints; no temporal relation across size bins.",
-        "location": "Fig. 5A caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "comparator": {
-        "value": "Size fractions at site S3; field context at S5.",
-        "location": "Fig. 5A caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "data": {
-        "value": "DRA008996 raw archive listed; caption read, original plot and native files not opened.",
-        "location": "Fig. 5A caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 5A and Table 1, p. 8, supplementary Fig. S12a, p. 11 and Tables S5–S8, pp. 19–21 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 5A caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 5A caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "interpretation_limit": {
-        "value": "No identified parent hierarchy. RNA composition is not a direct activity rate.",
-        "location": "Fig. 5A caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "Phylum fractions vary with marker and sample. RNA relative abundance is a proxy for community composition or activity, not a metabolic rate.",
+        "location": "Main Fig. 5A and Table 1, p. 8, supplementary Fig. S12a, p. 11 and Tables S5–S8, pp. 19–21"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-098",
       "study": "STU-026",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "2017 size-sorted granules at S3 and S5, DNA and RNA-based assays",
-        "location": "Fig. 5B caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "At S3 three and S5 four spatial subsamples split into five nested size bins; Fig. 5 S3.",
-        "location": "Fig. 5B caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 5B and Table 1, p. 8, supplementary Fig. S12b, p. 11 and Tables S5–S8, pp. 19–21"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 5B caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "function": {
-        "value": "RNA-based 16S RNA taxonomic composition, relative abundance; reads and ASVs are nested output.",
-        "location": "Fig. 5B caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "16S RNA-based phylum relative abundance (%) across five size classes at S3 and S5. Nitrifier proportions are also tabulated by size at both sites.",
+        "location": "Main Fig. 5B and Table 1, p. 8, supplementary Fig. S12b, p. 11 and Tables S5–S8, pp. 19–21"
       },
       "timing": {
-        "value": "2017 sampled endpoints; no temporal relation across size bins.",
-        "location": "Fig. 5B caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "comparator": {
-        "value": "Size fractions at site S3; field context at S5.",
-        "location": "Fig. 5B caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "data": {
-        "value": "DRA008996 raw archive listed; caption read, original plot and native files not opened.",
-        "location": "Fig. 5B caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 5B and Table 1, p. 8, supplementary Fig. S12b, p. 11 and Tables S5–S8, pp. 19–21 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 5B caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 5B caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "interpretation_limit": {
-        "value": "No identified parent hierarchy. RNA composition is not a direct activity rate.",
-        "location": "Fig. 5B caption; Glacier site and 16S Methods, size-fraction Results"
+        "value": "Phylum fractions vary with marker and sample. RNA relative abundance is a proxy for community composition or activity, not a metabolic rate.",
+        "location": "Main Fig. 5B and Table 1, p. 8, supplementary Fig. S12b, p. 11 and Tables S5–S8, pp. 19–21"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-099",
       "study": "STU-026",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "2017 size-sorted granules at S3 and S5, DNA and RNA-based assays",
-        "location": "Fig. 6A caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Three S3 spatial subsamples per size group, grouped mean/SD; technical qPCR replication and per-granule n unclear.",
-        "location": "Fig. 6A caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6A, p. 9 and supplementary Fig. S17a, p. 16"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 6A caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "function": {
-        "value": "Total bacterial 16S rRNA gene, qPCR copies per gram wet cryoconite. No temporal functional endpoint.",
-        "location": "Fig. 6A caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copies of total bacterial 16S rRNA gene per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6A, p. 9 and supplementary Fig. S17a, p. 16"
       },
       "timing": {
-        "value": "2017 size-fraction endpoints, not elapsed series.",
-        "location": "Fig. 6A caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "comparator": {
-        "value": "Five S3 size fractions; S5 supplemental panel unavailable.",
-        "location": "Fig. 6A caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "data": {
-        "value": "Indexed Fig. 6 caption and text; figure visuals, S17 and full native data unavailable.",
-        "location": "Fig. 6A caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6A, p. 9 and supplementary Fig. S17a, p. 16 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 6A caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 6A caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "interpretation_limit": {
-        "value": "Assay quantification of target genes/transcripts is not direct rate or confirmation of a pathway in retained fragments.",
-        "location": "Fig. 6A caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6A, p. 9 and supplementary Fig. S17a, p. 16"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-100",
       "study": "STU-026",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "2017 size-sorted granules at S3 and S5, DNA and RNA-based assays",
-        "location": "Fig. 6B caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Three S3 spatial subsamples per size group, grouped mean/SD; technical qPCR replication and per-granule n unclear.",
-        "location": "Fig. 6B caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6B, p. 9 and supplementary Fig. S17b, p. 16"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 6B caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "function": {
-        "value": "Ca. Nitrotoga arctica 16S rRNA gene, qPCR copies per gram wet cryoconite. No temporal functional endpoint.",
-        "location": "Fig. 6B caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copies of Ca. Nitrotoga arctica 16S rRNA gene per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6B, p. 9 and supplementary Fig. S17b, p. 16"
       },
       "timing": {
-        "value": "2017 size-fraction endpoints, not elapsed series.",
-        "location": "Fig. 6B caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "comparator": {
-        "value": "Five S3 size fractions; S5 supplemental panel unavailable.",
-        "location": "Fig. 6B caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "data": {
-        "value": "Indexed Fig. 6 caption and text; figure visuals, S17 and full native data unavailable.",
-        "location": "Fig. 6B caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6B, p. 9 and supplementary Fig. S17b, p. 16 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 6B caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 6B caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "interpretation_limit": {
-        "value": "Assay quantification of target genes/transcripts is not direct rate or confirmation of a pathway in retained fragments.",
-        "location": "Fig. 6B caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6B, p. 9 and supplementary Fig. S17b, p. 16"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-101",
       "study": "STU-026",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "2017 size-sorted granules at S3 and S5, DNA and RNA-based assays",
-        "location": "Fig. 6C caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Three S3 spatial subsamples per size group, grouped mean/SD; technical qPCR replication and per-granule n unclear.",
-        "location": "Fig. 6C caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6C, p. 9 and supplementary Fig. S17c, p. 16"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 6C caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "function": {
-        "value": "amoA gene, qPCR copies per gram wet cryoconite. No temporal functional endpoint.",
-        "location": "Fig. 6C caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copies of amoA gene per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6C, p. 9 and supplementary Fig. S17c, p. 16"
       },
       "timing": {
-        "value": "2017 size-fraction endpoints, not elapsed series.",
-        "location": "Fig. 6C caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "comparator": {
-        "value": "Five S3 size fractions; S5 supplemental panel unavailable.",
-        "location": "Fig. 6C caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "data": {
-        "value": "Indexed Fig. 6 caption and text; figure visuals, S17 and full native data unavailable.",
-        "location": "Fig. 6C caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6C, p. 9 and supplementary Fig. S17c, p. 16 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 6C caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 6C caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "interpretation_limit": {
-        "value": "Assay quantification of target genes/transcripts is not direct rate or confirmation of a pathway in retained fragments.",
-        "location": "Fig. 6C caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6C, p. 9 and supplementary Fig. S17c, p. 16"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-102",
       "study": "STU-026",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "2017 size-sorted granules at S3 and S5, DNA and RNA-based assays",
-        "location": "Fig. 6D caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Three S3 spatial subsamples per size group, grouped mean/SD; technical qPCR replication and per-granule n unclear.",
-        "location": "Fig. 6D caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6D, p. 9 and supplementary Fig. S17d, p. 16"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 6D caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "function": {
-        "value": "nosZ gene, qPCR copies per gram wet cryoconite. No temporal functional endpoint.",
-        "location": "Fig. 6D caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copies of nosZ gene per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6D, p. 9 and supplementary Fig. S17d, p. 16"
       },
       "timing": {
-        "value": "2017 size-fraction endpoints, not elapsed series.",
-        "location": "Fig. 6D caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "comparator": {
-        "value": "Five S3 size fractions; S5 supplemental panel unavailable.",
-        "location": "Fig. 6D caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "data": {
-        "value": "Indexed Fig. 6 caption and text; figure visuals, S17 and full native data unavailable.",
-        "location": "Fig. 6D caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6D, p. 9 and supplementary Fig. S17d, p. 16 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 6D caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 6D caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "interpretation_limit": {
-        "value": "Assay quantification of target genes/transcripts is not direct rate or confirmation of a pathway in retained fragments.",
-        "location": "Fig. 6D caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6D, p. 9 and supplementary Fig. S17d, p. 16"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-103",
       "study": "STU-026",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "2017 size-sorted granules at S3 and S5, DNA and RNA-based assays",
-        "location": "Fig. 6E caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Three S3 spatial subsamples per size group, grouped mean/SD; technical qPCR replication and per-granule n unclear.",
-        "location": "Fig. 6E caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6E, p. 9 and supplementary Fig. S17e, p. 16"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 6E caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "function": {
-        "value": "Total bacterial 16S rRNA, qPCR copies per gram wet cryoconite. No temporal functional endpoint.",
-        "location": "Fig. 6E caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copies of total bacterial 16S rRNA (cDNA) per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6E, p. 9 and supplementary Fig. S17e, p. 16"
       },
       "timing": {
-        "value": "2017 size-fraction endpoints, not elapsed series.",
-        "location": "Fig. 6E caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "comparator": {
-        "value": "Five S3 size fractions; S5 supplemental panel unavailable.",
-        "location": "Fig. 6E caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "data": {
-        "value": "Indexed Fig. 6 caption and text; figure visuals, S17 and full native data unavailable.",
-        "location": "Fig. 6E caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6E, p. 9 and supplementary Fig. S17e, p. 16 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 6E caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 6E caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "interpretation_limit": {
-        "value": "Assay quantification of target genes/transcripts is not direct rate or confirmation of a pathway in retained fragments.",
-        "location": "Fig. 6E caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6E, p. 9 and supplementary Fig. S17e, p. 16"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-104",
       "study": "STU-026",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "2017 size-sorted granules at S3 and S5, DNA and RNA-based assays",
-        "location": "Fig. 6F caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Three S3 spatial subsamples per size group, grouped mean/SD; technical qPCR replication and per-granule n unclear.",
-        "location": "Fig. 6F caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6F, p. 9 and supplementary Fig. S17f, p. 16"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 6F caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "function": {
-        "value": "Ca. Nitrotoga arctica 16S rRNA, qPCR copies per gram wet cryoconite. No temporal functional endpoint.",
-        "location": "Fig. 6F caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copies of Ca. Nitrotoga arctica 16S rRNA (cDNA) per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6F, p. 9 and supplementary Fig. S17f, p. 16"
       },
       "timing": {
-        "value": "2017 size-fraction endpoints, not elapsed series.",
-        "location": "Fig. 6F caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "comparator": {
-        "value": "Five S3 size fractions; S5 supplemental panel unavailable.",
-        "location": "Fig. 6F caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "data": {
-        "value": "Indexed Fig. 6 caption and text; figure visuals, S17 and full native data unavailable.",
-        "location": "Fig. 6F caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6F, p. 9 and supplementary Fig. S17f, p. 16 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 6F caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 6F caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "interpretation_limit": {
-        "value": "Assay quantification of target genes/transcripts is not direct rate or confirmation of a pathway in retained fragments.",
-        "location": "Fig. 6F caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6F, p. 9 and supplementary Fig. S17f, p. 16"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-105",
       "study": "STU-026",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "2017 size-sorted granules at S3 and S5, DNA and RNA-based assays",
-        "location": "Fig. 6G caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Three S3 spatial subsamples per size group, grouped mean/SD; technical qPCR replication and per-granule n unclear.",
-        "location": "Fig. 6G caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6G, p. 9 and supplementary Fig. S17g, p. 16"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 6G caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "function": {
-        "value": "amoA transcripts, qPCR copies per gram wet cryoconite. No temporal functional endpoint.",
-        "location": "Fig. 6G caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copies of amoA transcripts (cDNA) per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6G, p. 9 and supplementary Fig. S17g, p. 16"
       },
       "timing": {
-        "value": "2017 size-fraction endpoints, not elapsed series.",
-        "location": "Fig. 6G caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "comparator": {
-        "value": "Five S3 size fractions; S5 supplemental panel unavailable.",
-        "location": "Fig. 6G caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "data": {
-        "value": "Indexed Fig. 6 caption and text; figure visuals, S17 and full native data unavailable.",
-        "location": "Fig. 6G caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6G, p. 9 and supplementary Fig. S17g, p. 16 and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 6G caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 6G caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "interpretation_limit": {
-        "value": "Assay quantification of target genes/transcripts is not direct rate or confirmation of a pathway in retained fragments.",
-        "location": "Fig. 6G caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6G, p. 9 and supplementary Fig. S17g, p. 16"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-106",
       "study": "STU-026",
       "publication": "SRC-008",
-      "status": "pending",
+      "status": "approved",
       "stage": "v0.3",
       "system": {
-        "value": "2017 size-sorted granules at S3 and S5, DNA and RNA-based assays",
-        "location": "Fig. 6H caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
       },
       "unit": {
-        "value": "Three S3 spatial subsamples per size group, grouped mean/SD; technical qPCR replication and per-granule n unclear.",
-        "location": "Fig. 6H caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6H, p. 9 and supplementary Fig. S17h, p. 16 (main lower-right panel printed G, designated H in caption)"
       },
       "parent_tracking": {
-        "value": "No individually tracked parent trajectory in this series.",
-        "location": "Fig. 6H caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "breakup": {
-        "value": "not applicable"
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "fragment_identity": {
-        "value": "not applicable"
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "function": {
-        "value": "nosZ transcripts, qPCR copies per gram wet cryoconite. No temporal functional endpoint.",
-        "location": "Fig. 6H caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copies of nosZ transcripts (cDNA) per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6H, p. 9 and supplementary Fig. S17h, p. 16 (main lower-right panel printed G, designated H in caption)"
       },
       "timing": {
-        "value": "2017 size-fraction endpoints, not elapsed series.",
-        "location": "Fig. 6H caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "comparator": {
-        "value": "Five S3 size fractions; S5 supplemental panel unavailable.",
-        "location": "Fig. 6H caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "data": {
-        "value": "Indexed Fig. 6 caption and text; figure visuals, S17 and full native data unavailable.",
-        "location": "Fig. 6H caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6H, p. 9 and supplementary Fig. S17h, p. 16 (main lower-right panel printed G, designated H in caption) and Data and material availability, p. 11"
       },
       "time_series": {
-        "value": "No fit-ready elapsed time series.",
-        "location": "Fig. 6H caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "within_parent": {
-        "value": "No qualifying retained/rearranged within-parent comparison.",
-        "location": "Fig. 6H caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
       },
       "interpretation_limit": {
-        "value": "Assay quantification of target genes/transcripts is not direct rate or confirmation of a pathway in retained fragments.",
-        "location": "Fig. 6H caption; qPCR Methods and Results; SI S17 (not obtained)"
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6H, p. 9 and supplementary Fig. S17h, p. 16 (main lower-right panel printed G, designated H in caption)"
       },
-      "verification_record": "research/verification-batch-002.md",
-      "correction_status": "Withheld: publisher-indexed text checked, actual original figures and supplement not visually verified."
+      "verification_record": "research/verification/verification-SRC-008.md",
+      "correction_status": "Original main and supplementary panels checked. Derived rates are contextual."
     },
     {
       "id": "OBS-150",
@@ -379219,6 +379418,2308 @@ CAN-001–020 preserve the calibration specimens, including later-stage queues a
       },
       "verification_record": "research/verification/verification-SRC-012.md",
       "scope_reason": "Verified as a reported bulk material, filter or ice-surface comparison. The measured unit is external to the granule-level series."
+    },
+    {
+      "id": "OBS-343",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Dishes and selected fields. The links among fields, dishes and individual specimens are unresolved. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Supplementary Fig. S2a1–a4 and b1–b4"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Initial and endpoint dishes contain discrete dark bodies. Selected fields contain filamentous structures under light, electron and fluorescence microscopy. Bars are 2 cm (dishes), 50 µm (optical/fluorescence) and 5 µm (SEM).",
+        "location": "Supplementary Fig. S2a1–a4 and b1–b4"
+      },
+      "timing": {
+        "value": "Figures label the two samples 'Initial' and 'End'. The water series spans days 1–10. The exact collection times of these two sludge samples within the diel cycle are unresolved.",
+        "location": "Supplementary Fig. S2a1–a4 and b1–b4"
+      },
+      "comparator": {
+        "value": "Initial and endpoint samples from the same experimental system.",
+        "location": "Supplementary Fig. S2a1–a4 and b1–b4"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Supplementary Fig. S2a1–a4 and b1–b4"
+      },
+      "time_series": {
+        "value": "Two unpaired sampling periods. Raw specimen values, timestamps and same-body trajectories unresolved.",
+        "location": "Supplementary Fig. S2a1–a4 and b1–b4"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Population-level structure only. Inference about the history, growth or survival of an individual is unsupported.",
+        "location": "Supplementary Fig. S2a1–a4 and b1–b4"
+      },
+      "verification_record": "research/verification/verification-SRC-020.md"
+    },
+    {
+      "id": "OBS-344",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Population-level particle-size summary. Particle counts, independent runs and error statistic unresolved. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Supplementary Fig. S4a"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Plotted central size rises from approximately 2.1 mm at the start to 2.4 mm at the end. Values are visual estimates. The graph supplies error bars without a definition in the supplement.",
+        "location": "Supplementary Fig. S4a"
+      },
+      "timing": {
+        "value": "Figures label the two samples 'Initial' and 'End'. The water series spans days 1–10. The exact collection times of these two sludge samples within the diel cycle are unresolved.",
+        "location": "Supplementary Fig. S4a"
+      },
+      "comparator": {
+        "value": "Initial and endpoint samples from the same experimental system.",
+        "location": "Supplementary Fig. S4a"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Supplementary Fig. S4a"
+      },
+      "time_series": {
+        "value": "Two unpaired sampling periods. Raw specimen values, timestamps and same-body trajectories unresolved.",
+        "location": "Supplementary Fig. S4a"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Population-level structure only. Inference about the history, growth or survival of an individual is unsupported.",
+        "location": "Supplementary Fig. S4a"
+      },
+      "verification_record": "research/verification/verification-SRC-020.md"
+    },
+    {
+      "id": "OBS-345",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Settling measurement on a sludge sample. SVI₅ is a bulk property. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Supplementary Fig. S4b"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Initial and end bars are approximately 44 and 64 in the printed SVI₅ unit mg/L. The dimensional label requires confirmation. No conversion was applied.",
+        "location": "Supplementary Fig. S4b"
+      },
+      "timing": {
+        "value": "Figures label the two samples 'Initial' and 'End'. The water series spans days 1–10. The exact collection times of these two sludge samples within the diel cycle are unresolved.",
+        "location": "Supplementary Fig. S4b"
+      },
+      "comparator": {
+        "value": "Initial and endpoint samples from the same experimental system.",
+        "location": "Supplementary Fig. S4b"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Supplementary Fig. S4b"
+      },
+      "time_series": {
+        "value": "Two unpaired sampling periods. Raw specimen values, timestamps and same-body trajectories unresolved.",
+        "location": "Supplementary Fig. S4b"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Supplementary Fig. S4b"
+      }
+    },
+    {
+      "id": "OBS-346",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Sludge extracellular polymer fractions normalized to volatile suspended solids (VSS). Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Fig. 1a"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "PS and PN bars both decline from start to end. Left axis in mg/g-VSS. Interpretation is restricted to bulk material.",
+        "location": "Fig. 1a"
+      },
+      "timing": {
+        "value": "Figures label the two samples 'Initial' and 'End'. The water series spans days 1–10. The exact collection times of these two sludge samples within the diel cycle are unresolved.",
+        "location": "Fig. 1a"
+      },
+      "comparator": {
+        "value": "Initial and endpoint samples from the same experimental system.",
+        "location": "Fig. 1a"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Fig. 1a"
+      },
+      "time_series": {
+        "value": "Two unpaired sampling periods. Raw specimen values, timestamps and same-body trajectories unresolved.",
+        "location": "Fig. 1a"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Fig. 1a"
+      }
+    },
+    {
+      "id": "OBS-347",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Sampled sludge biomass, normalized to VSS. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Fig. 1a"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Glycogen per gram VSS decreases from start to end on the right axis (mg/g-VSS).",
+        "location": "Fig. 1a"
+      },
+      "timing": {
+        "value": "Figures label the two samples 'Initial' and 'End'. The water series spans days 1–10. The exact collection times of these two sludge samples within the diel cycle are unresolved.",
+        "location": "Fig. 1a"
+      },
+      "comparator": {
+        "value": "Initial and endpoint samples from the same experimental system.",
+        "location": "Fig. 1a"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Fig. 1a"
+      },
+      "time_series": {
+        "value": "Two unpaired sampling periods. Raw specimen values, timestamps and same-body trajectories unresolved.",
+        "location": "Fig. 1a"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Fig. 1a"
+      }
+    },
+    {
+      "id": "OBS-348",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Biomass-normalized pigment content. No photosynthetic rate is measured by these bars. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Fig. 1b"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Chl-a declines and Chl-b increases between samplings. Separate axes give mg/g-VSS for the respective pigments.",
+        "location": "Fig. 1b"
+      },
+      "timing": {
+        "value": "Figures label the two samples 'Initial' and 'End'. The water series spans days 1–10. The exact collection times of these two sludge samples within the diel cycle are unresolved.",
+        "location": "Fig. 1b"
+      },
+      "comparator": {
+        "value": "Initial and endpoint samples from the same experimental system.",
+        "location": "Fig. 1b"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Fig. 1b"
+      },
+      "time_series": {
+        "value": "Two unpaired sampling periods. Raw specimen values, timestamps and same-body trajectories unresolved.",
+        "location": "Fig. 1b"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Fig. 1b"
+      }
+    },
+    {
+      "id": "OBS-349",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Community sample by sampling period. Sequencing provenance, shared aliquots and biological replication unresolved. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Fig. 4a–c, supplementary Fig. S3a–b and Table S1"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Taxa, gene representation, CAZy and pathway abundances are compared between initial and final sludge. Table S1 reports Chao1, ACE, Shannon and Simpson. Sequence abundance is insufficient to identify a realized flux.",
+        "location": "Fig. 4a–c, supplementary Fig. S3a–b and Table S1"
+      },
+      "timing": {
+        "value": "Figures label the two samples 'Initial' and 'End'. The water series spans days 1–10. The exact collection times of these two sludge samples within the diel cycle are unresolved.",
+        "location": "Fig. 4a–c, supplementary Fig. S3a–b and Table S1"
+      },
+      "comparator": {
+        "value": "Initial and endpoint samples from the same experimental system.",
+        "location": "Fig. 4a–c, supplementary Fig. S3a–b and Table S1"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Fig. 4a–c, supplementary Fig. S3a–b and Table S1"
+      },
+      "time_series": {
+        "value": "Two unpaired sampling periods. Raw specimen values, timestamps and same-body trajectories unresolved.",
+        "location": "Fig. 4a–c, supplementary Fig. S3a–b and Table S1"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Fig. 4a–c, supplementary Fig. S3a–b and Table S1"
+      }
+    },
+    {
+      "id": "OBS-350",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Influent and effluent water. Concentrations in mg/L and removal efficiency in %. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Fig. 2a–f"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "COD, nitrogen species, total nitrogen and total phosphorus concentrations and removal efficiencies are summarized by day/night across days 1–10. The abstract reports daytime net COD release, with nighttime removal.",
+        "location": "Fig. 2a–f"
+      },
+      "timing": {
+        "value": "Days 1–10, daytime and nighttime groups. Exact clock times unavailable.",
+        "location": "Fig. 2a–f"
+      },
+      "comparator": {
+        "value": "Day/night and influent/effluent within this experiment.",
+        "location": "Fig. 2a–f"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Fig. 2a–f"
+      },
+      "time_series": {
+        "value": "Ten timepoints per water group can be digitized approximately. Numerical files and exact collection times unresolved.",
+        "location": "Fig. 2a–f"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Fig. 2a–f"
+      }
+    },
+    {
+      "id": "OBS-351",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Water samples for day/night influent and effluent. No individual granule is measured. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Supplementary Fig. S4c"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Across days 1–10 daytime effluent oxygen exceeds influent and nighttime effluent oxygen is lower than influent. DO is recorded as concentration in mg/L.",
+        "location": "Supplementary Fig. S4c"
+      },
+      "timing": {
+        "value": "Days 1–10, daytime and nighttime groups. Exact clock times unavailable.",
+        "location": "Supplementary Fig. S4c"
+      },
+      "comparator": {
+        "value": "Day/night and influent/effluent within this experiment.",
+        "location": "Supplementary Fig. S4c"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Supplementary Fig. S4c"
+      },
+      "time_series": {
+        "value": "Ten timepoints per water group can be digitized approximately. Numerical files and exact collection times unresolved.",
+        "location": "Supplementary Fig. S4c"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Supplementary Fig. S4c"
+      }
+    },
+    {
+      "id": "OBS-352",
+      "publication": "SRC-020",
+      "study": "STU-058",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Microalgal–bacterial granular sludge used to treat lake water.",
+        "location": "Supplementary Figs. S1 and S2"
+      },
+      "unit": {
+        "value": "Influent and effluent water by day/night. pH scale. Fig. S1 pictures four labelled vessels, but their assignments and independence are unresolved.",
+        "location": "Supplementary Fig. S4d"
+      },
+      "parent_tracking": {
+        "value": "No individually identified parent is linked across samplings.",
+        "location": "Supplementary Fig. S2"
+      },
+      "breakup": {
+        "value": "No linked parent, dated separation or recovered fragment is identified in Figs. S2 or S4. Population-level changes permit size selection or replacement.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "fragment_identity": {
+        "value": "Not reported in inspected material.",
+        "location": "Supplementary Fig. S2"
+      },
+      "function": {
+        "value": "Daytime effluent pH is higher and nighttime effluent pH lower than respective influents over the plotted run.",
+        "location": "Supplementary Fig. S4d"
+      },
+      "timing": {
+        "value": "Days 1–10, daytime and nighttime groups. Exact clock times unavailable.",
+        "location": "Supplementary Fig. S4d"
+      },
+      "comparator": {
+        "value": "Day/night and influent/effluent within this experiment.",
+        "location": "Supplementary Fig. S4d"
+      },
+      "data": {
+        "value": "Public figure images and supporting DOCX. Table S1 gives numerical diversity indices. No particle-level file, sample manifest, raw time series, repository accession or permission for redistribution of underlying observations was established from the inspected materials.",
+        "location": "Supplementary Fig. S4d"
+      },
+      "time_series": {
+        "value": "Ten timepoints per water group can be digitized approximately. Numerical files and exact collection times unresolved.",
+        "location": "Supplementary Fig. S4d"
+      },
+      "within_parent": {
+        "value": "A matched comparison of retained versus rearranged portions from a mapped parent is unavailable.",
+        "location": "Supplementary Figs. S2 and S4"
+      },
+      "interpretation_limit": {
+        "value": "Contextual only. Neither individual-granule function nor recovery can be inferred from this sampling unit.",
+        "location": "Supplementary Fig. S4d"
+      }
+    },
+    {
+      "id": "OBS-368",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Sampled particle population. D10, D50 and D90 in µm and fraction of particle volume in designated size classes (%).",
+        "location": "Fig. 1b–c and supplementary Fig. S4a–b"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "The late distribution is shifted toward larger particles. The abstract reports optimized D50 of 255.48 µm and D90 of 533.19 and 896.88 µm at the two cited upflow conditions. Fig. 1c reports <10, >200 and >1000 µm. The >1000 class overlaps >200 and these bars cannot be summed.",
+        "location": "Fig. 1b–c and supplementary Fig. S4a–b"
+      },
+      "timing": {
+        "value": "Dated points in Fig. 1b. Fig. 1c labels days 0, 23, 57, 98, 162, 243 and 298. Fig. S4 compares day 0 and day 298.",
+        "location": "Fig. 1b–c and supplementary Fig. S4a–b"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 1b–c and supplementary Fig. S4a–b"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 1b–c and supplementary Fig. S4a–b"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Dated points in Fig. 1b. Fig. 1c labels days 0, 23, 57, 98, 162, 243 and 298. Fig. S4 compares day 0 and day 298.",
+        "location": "Fig. 1b–c and supplementary Fig. S4a–b"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Sequential operating changes and population sampling limit attribution. Size and appearance cannot establish persistence, breakup or lineage of an individual.",
+        "location": "Fig. 1b–c and supplementary Fig. S4a–b"
+      },
+      "verification_record": "research/verification/verification-SRC-022.md"
+    },
+    {
+      "id": "OBS-369",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Sampled material summarized in m/h. Individual versus pooled settling protocol, particle counts and independent replication unresolved.",
+        "location": "Fig. 1d"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "The series fluctuates and reaches higher values late in the run. The abstract reports 77.98 m/h for the optimized condition. This measurement is independent of the reactor's imposed upflow velocity.",
+        "location": "Fig. 1d"
+      },
+      "timing": {
+        "value": "Dated samples spanning stages I–VI. Exact dates of unlabeled symbols need source data or digitization.",
+        "location": "Fig. 1d"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 1d"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 1d"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Dated samples spanning stages I–VI. Exact dates of unlabeled symbols need source data or digitization.",
+        "location": "Fig. 1d"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Sequential operating changes and population sampling limit attribution. Size and appearance cannot establish persistence, breakup or lineage of an individual.",
+        "location": "Fig. 1d"
+      },
+      "verification_record": "research/verification/verification-SRC-022.md"
+    },
+    {
+      "id": "OBS-370",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Dish-level material at each sampling time.",
+        "location": "Fig. 2a"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Dark discrete bodies become readily visible in the later dishes. Dish photographs have no explicit particle scale. Objects are not mapped between photographs.",
+        "location": "Fig. 2a"
+      },
+      "timing": {
+        "value": "Days 0, 62, 103, 162, 242 and 298. Fig. 1c's penultimate day is 243.",
+        "location": "Fig. 2a"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 2a"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 2a"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Days 0, 62, 103, 162, 242 and 298. Fig. 1c's penultimate day is 243.",
+        "location": "Fig. 2a"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Sequential operating changes and population sampling limit attribution. Size and appearance cannot establish persistence, breakup or lineage of an individual.",
+        "location": "Fig. 2a"
+      },
+      "verification_record": "research/verification/verification-SRC-022.md"
+    },
+    {
+      "id": "OBS-371",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Selected SEM fields, each with a 10 µm scale bar.",
+        "location": "Fig. 2b–c"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Panel b shows prominent elongated surface structures and panel c shows a different, more finely textured field. A structural comparison is descriptive. Taxon identity and which field belongs to which sample require the full caption.",
+        "location": "Fig. 2b–c"
+      },
+      "timing": {
+        "value": "Panel-specific dates and preparation assignments unavailable.",
+        "location": "Fig. 2b–c"
+      },
+      "comparator": {
+        "value": "Two selected fields. Their sample identities are unavailable.",
+        "location": "Fig. 2b–c"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 2b–c"
+      },
+      "time_series": {
+        "value": "No series with interpretable elapsed time for these panels.",
+        "location": "Fig. 2b–c"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Sequential operating changes and population sampling limit attribution. Size and appearance cannot establish persistence, breakup or lineage of an individual.",
+        "location": "Fig. 2b–c"
+      },
+      "verification_record": "research/verification/verification-SRC-022.md"
+    },
+    {
+      "id": "OBS-372",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Mixed liquor per reactor sampling day.",
+        "location": "Fig. 1a"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "MLSS and MLVSS in g/L and the MLVSS/MLSS ratio describe reactor biomass across phases. Measured values include suspended material.",
+        "location": "Fig. 1a"
+      },
+      "timing": {
+        "value": "Dated points across stages I–VI.",
+        "location": "Fig. 1a"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 1a"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 1a"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Dated points across stages I–VI.",
+        "location": "Fig. 1a"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Fig. 1a"
+      }
+    },
+    {
+      "id": "OBS-373",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Sampled biomass. PS and PN in mg/g VSS and PN/PS ratio.",
+        "location": "Fig. 3"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Polymer content and its composition vary with stage, and the highest plotted PS bars occur late. These measures give no direct test of the force holding a grain together.",
+        "location": "Fig. 3"
+      },
+      "timing": {
+        "value": "Dated samples from day 0 through day 298.",
+        "location": "Fig. 3"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 3"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 3"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Dated samples from day 0 through day 298.",
+        "location": "Fig. 3"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Fig. 3"
+      }
+    },
+    {
+      "id": "OBS-374",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "PS and PN per gram of VSS in the ion-addition test.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "NaCl conditions 0, 2, 5, 7 and 10 g/L, and none, calcium chloride, magnesium chloride or both divalent salts. The highest plotted PS in the NaCl series is at 5 g/L and the combined divalent condition has the highest PN of that comparison.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "timing": {
+        "value": "Collection and assay times unavailable.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "comparator": {
+        "value": "Ion-addition groups against zero NaCl or no added divalent salts.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "time_series": {
+        "value": "No series with interpretable elapsed time for these panels.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Supplementary Fig. S2a–b"
+      }
+    },
+    {
+      "id": "OBS-375",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Biomass yield by condition, g VSS/g COD.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Yield markers on the right axes compare the same salt conditions. The combined divalent treatment has the highest plotted yield in panel b. No yield measurement is linked to an individual granule.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "timing": {
+        "value": "Collection and assay times unavailable.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "comparator": {
+        "value": "Ion-addition groups against zero NaCl or no added divalent salts.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "time_series": {
+        "value": "No series with interpretable elapsed time for these panels.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Supplementary Fig. S2a–b"
+      }
+    },
+    {
+      "id": "OBS-376",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Stage-level genus abundance profiles (%) and PCoA point per stage.",
+        "location": "Fig. 4 and supplementary Fig. S5"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Rhodobacter and Psychrobacter are prominent in stages V–VI. Supplementary ordination separates V and VI from earlier stages on coordinate 1. Sampling and sequencing do not establish which granule harbored a taxon.",
+        "location": "Fig. 4 and supplementary Fig. S5"
+      },
+      "timing": {
+        "value": "Stages I–VI. Within-stage collection dates unavailable.",
+        "location": "Fig. 4 and supplementary Fig. S5"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 4 and supplementary Fig. S5"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 4 and supplementary Fig. S5"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Stages I–VI. Within-stage collection dates unavailable.",
+        "location": "Fig. 4 and supplementary Fig. S5"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Fig. 4 and supplementary Fig. S5"
+      }
+    },
+    {
+      "id": "OBS-377",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Influent/effluent COD in mg/L and COD removal (%).",
+        "location": "Fig. 5a"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "COD removal varies through the reactor run. The abstract reports 84.41% and 0.75 kg COD/m³/d under the cited optimized conditions.",
+        "location": "Fig. 5a"
+      },
+      "timing": {
+        "value": "Dated points across six operating phases.",
+        "location": "Fig. 5a"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 5a"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 5a"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Dated points across six operating phases.",
+        "location": "Fig. 5a"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Fig. 5a"
+      }
+    },
+    {
+      "id": "OBS-378",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Biomass-normalized pigment measures, mg/g VSS.",
+        "location": "Fig. 5b"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Stacked carotenoid and Bacteriphyll (label as printed) bars vary across stages. Pigment content is a concentration, with no direct per-body photosynthetic rate.",
+        "location": "Fig. 5b"
+      },
+      "timing": {
+        "value": "Dated samples from day 0 through day 298.",
+        "location": "Fig. 5b"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 5b"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 5b"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Dated samples from day 0 through day 298.",
+        "location": "Fig. 5b"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Fig. 5b"
+      }
+    },
+    {
+      "id": "OBS-379",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Protein in mg/g VSS, plotted on the right axis.",
+        "location": "Fig. 5b"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Protein concentration varies across the operating stages. Sample correspondence to photographed granules and independent replication are unresolved.",
+        "location": "Fig. 5b"
+      },
+      "timing": {
+        "value": "Dated samples from day 0 through day 298.",
+        "location": "Fig. 5b"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 5b"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 5b"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Dated samples from day 0 through day 298.",
+        "location": "Fig. 5b"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Fig. 5b"
+      }
+    },
+    {
+      "id": "OBS-381",
+      "publication": "SRC-023",
+      "study": "STU-062",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Previously cultivated algal–bacterial granular sludge in nine photo-sequencing batch reactors.",
+        "location": "Text S1"
+      },
+      "unit": {
+        "value": "Reactor and sampling day. The table identifies nine reactors and three sampling days each. Independent biological replicate counts within a reactor are unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "parent_tracking": {
+        "value": "Reactor identity retained across samples. Individual body identity was unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "breakup": {
+        "value": "No controlled fragmentation event identified.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "fragment_identity": {
+        "value": "Unresolved. No fragments were assigned to identified parents.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "function": {
+        "value": "Granule size in µm. For reactor 1 the reported sizes at days 1, 11 and 31 are 381.20, 451.12 and 475.00 µm. Particle count and choice of summary statistic are unspecified.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "timing": {
+        "value": "First month, days 1, 11 and 31.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "comparator": {
+        "value": "Earlier and later samples from each numbered reactor. Operating conditions vary across reactors.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "data": {
+        "value": "Published numerical reactor by day table. Original particle measurements and individual identifiers unresolved.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "time_series": {
+        "value": "Three reactor observations with known day labels. No parent-level trajectory.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "within_parent": {
+        "value": "No paired retained versus reorganised fragments.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "interpretation_limit": {
+        "value": "Describes population-level size.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "verification_record": "research/verification/verification-SRC-023.md"
+    },
+    {
+      "id": "OBS-382",
+      "publication": "SRC-023",
+      "study": "STU-062",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Previously cultivated algal–bacterial granular sludge in nine photo-sequencing batch reactors.",
+        "location": "Text S1"
+      },
+      "unit": {
+        "value": "Reactor and sampling day. The table identifies nine reactors and three sampling days each. Independent biological replicate counts within a reactor are unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "parent_tracking": {
+        "value": "Reactor identity retained across samples. Individual body identity was unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "breakup": {
+        "value": "No controlled fragmentation event identified.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "fragment_identity": {
+        "value": "Unresolved. No fragments were assigned to identified parents.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "function": {
+        "value": "Table S1 defines SVI30 (mL/g) for sludge in the reactors and MLSS (g/L) for feed water. Table S9 lists both by reactor and day. The sampled compartments differ in the authors’ definitions.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "timing": {
+        "value": "First month, days 1, 11 and 31.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "comparator": {
+        "value": "Earlier and later samples from each numbered reactor. Operating conditions vary across reactors.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "data": {
+        "value": "Published numerical reactor by day table. Original particle measurements and individual identifiers unresolved.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "time_series": {
+        "value": "Three reactor observations with known day labels. No parent-level trajectory.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "within_parent": {
+        "value": "No paired retained versus reorganised fragments.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "interpretation_limit": {
+        "value": "Bulk reactor context. These data cannot establish individual-granule performance or functional recovery.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      }
+    },
+    {
+      "id": "OBS-383",
+      "publication": "SRC-023",
+      "study": "STU-062",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Previously cultivated algal–bacterial granular sludge in nine photo-sequencing batch reactors.",
+        "location": "Text S1"
+      },
+      "unit": {
+        "value": "Reactor and sampling day. The table identifies nine reactors and three sampling days each. Independent biological replicate counts within a reactor are unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "parent_tracking": {
+        "value": "Reactor identity retained across samples. Individual body identity was unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "breakup": {
+        "value": "No controlled fragmentation event identified.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "fragment_identity": {
+        "value": "Unresolved. No fragments were assigned to identified parents.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "function": {
+        "value": "Chlorophyll a and b are sludge pigment measurements. Table S1 defines Ya and Yb separately although their printed units both refer to chlorophyll b.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "timing": {
+        "value": "First month, days 1, 11 and 31.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "comparator": {
+        "value": "Earlier and later samples from each numbered reactor. Operating conditions vary across reactors.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "data": {
+        "value": "Published numerical reactor by day table. Original particle measurements and individual identifiers unresolved.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "time_series": {
+        "value": "Three reactor observations with known day labels. No parent-level trajectory.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "within_parent": {
+        "value": "No paired retained versus reorganised fragments.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "interpretation_limit": {
+        "value": "Bulk reactor context. These data cannot establish individual-granule performance or functional recovery.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      }
+    },
+    {
+      "id": "OBS-384",
+      "publication": "SRC-023",
+      "study": "STU-062",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Previously cultivated algal–bacterial granular sludge in nine photo-sequencing batch reactors.",
+        "location": "Text S1"
+      },
+      "unit": {
+        "value": "Reactor and sampling day. The table identifies nine reactors and three sampling days each. Independent biological replicate counts within a reactor are unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "parent_tracking": {
+        "value": "Reactor identity retained across samples. Individual body identity was unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "breakup": {
+        "value": "No controlled fragmentation event identified.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "fragment_identity": {
+        "value": "Unresolved. No fragments were assigned to identified parents.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "function": {
+        "value": "Sequence-derived community indicators include richness, proportions and dominant taxa. Their sampling unit is sludge from a reactor (Text S3).",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "timing": {
+        "value": "First month, days 1, 11 and 31.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "comparator": {
+        "value": "Earlier and later samples from each numbered reactor. Operating conditions vary across reactors.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "data": {
+        "value": "Published numerical reactor by day table. Original particle measurements and individual identifiers unresolved.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "time_series": {
+        "value": "Three reactor observations with known day labels. No parent-level trajectory.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "within_parent": {
+        "value": "No paired retained versus reorganised fragments.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "interpretation_limit": {
+        "value": "Bulk reactor context. These data cannot establish individual-granule performance or functional recovery.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      }
+    },
+    {
+      "id": "OBS-385",
+      "publication": "SRC-023",
+      "study": "STU-062",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Previously cultivated algal–bacterial granular sludge in nine photo-sequencing batch reactors.",
+        "location": "Text S1"
+      },
+      "unit": {
+        "value": "Reactor and sampling day. The table identifies nine reactors and three sampling days each. Independent biological replicate counts within a reactor are unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "parent_tracking": {
+        "value": "Reactor identity retained across samples. Individual body identity was unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "breakup": {
+        "value": "No controlled fragmentation event identified.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "fragment_identity": {
+        "value": "Unresolved. No fragments were assigned to identified parents.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "function": {
+        "value": "COD, total nitrogen and total phosphorus removal are expressed as percentages for a reactor cycle. These operating observations can be compared within a reactor over time. Model forecasts are separate.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "timing": {
+        "value": "First month, days 1, 11 and 31.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "comparator": {
+        "value": "Earlier and later samples from each numbered reactor. Operating conditions vary across reactors.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "data": {
+        "value": "Published numerical reactor by day table. Original particle measurements and individual identifiers unresolved.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "time_series": {
+        "value": "Three reactor observations with known day labels. No parent-level trajectory.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "within_parent": {
+        "value": "No paired retained versus reorganised fragments.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "interpretation_limit": {
+        "value": "Bulk reactor context. These data cannot establish individual-granule performance or functional recovery.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      }
+    },
+    {
+      "id": "OBS-353",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Particle-size distribution in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 1c"
+      },
+      "unit": {
+        "value": "A population of sampled granules binned by diameter.",
+        "location": "Fig. 1c"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 1c"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Five classes span below 100 to above 850 µm. The >850 µm class falls from 26% at 0% salt to 8% at 5%; mean size also decreases across the four conditions.",
+        "location": "Fig. 1c"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1c"
+      },
+      "comparator": {
+        "value": "0%, 1%, 3% and 5% salinity.",
+        "location": "Fig. 1c"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 1c"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1c"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 1c"
+      },
+      "interpretation_limit": {
+        "value": "The same granules cannot be identified across distributions. Selection, shrinkage and breakup are unresolved.",
+        "location": "Fig. 1c"
+      },
+      "verification_record": "research/verification/verification-SRC-021.md"
+    },
+    {
+      "id": "OBS-354",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Mechanical strength after EPS removal in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "unit": {
+        "value": "Control and extracted bulk granular sludge.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "breakup": {
+        "value": "Deliberate EPS extraction changes the granular material. No observed dated split into identifiable daughters.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragments.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "function": {
+        "value": "The control has the highest mechanical-strength percentage and the tightly bound EPS removal group the lowest at each salinity.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "comparator": {
+        "value": "Control, −LB-EPS and −TB-EPS across all salinities.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "interpretation_limit": {
+        "value": "Percentage is a sample-level assay. Applied load, independent assay count and a single-granule failure force remain unresolved.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "verification_record": "research/verification/verification-SRC-021.md"
+    },
+    {
+      "id": "OBS-355",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Flocculation capacity after EPS removal in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 5c"
+      },
+      "unit": {
+        "value": "Control and extracted granular sludge, measured as a suspension.",
+        "location": "Fig. 5c"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 5c"
+      },
+      "breakup": {
+        "value": "Deliberate EPS extraction changes the granular material. No observed dated split into identifiable daughters.",
+        "location": "Fig. 5c"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragments.",
+        "location": "Fig. 5c"
+      },
+      "function": {
+        "value": "Flocculation capacity is lowest after tightly bound EPS removal in each salinity group.",
+        "location": "Fig. 5c"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 5c"
+      },
+      "comparator": {
+        "value": "Control, −LB-EPS and −TB-EPS across all salinities.",
+        "location": "Fig. 5c"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 5c"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 5c"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 5c"
+      },
+      "interpretation_limit": {
+        "value": "Aggregate-associated capacity does not identify a parent, a daughter or particle-level recovery.",
+        "location": "Fig. 5c"
+      },
+      "verification_record": "research/verification/verification-SRC-021.md"
+    },
+    {
+      "id": "OBS-356",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Bulk solids and settling index in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "unit": {
+        "value": "Mixed liquor and settled granular sludge samples.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "MLSS and SVI₃₀ are plotted over four successive stages. The primary text reports baseline MLSS 4.48 ± 0.03 g/L and SVI₃₀ 22.34 ± 0.13 mL/g. SVI₃₀ rises late in the experiment. Exact baseline uncertainties are reported in the Results and could not be independently read from the chart.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "timing": {
+        "value": "Repeated sample dates over approximately 30 days, separated into four operational stages.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "comparator": {
+        "value": "Successive stages I–IV in the operation.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "time_series": {
+        "value": "Repeated sample dates over approximately 30 days, separated into four operational stages.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "interpretation_limit": {
+        "value": "Sampling frequency and error bars do not determine the number of independent reactors.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      }
+    },
+    {
+      "id": "OBS-357",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Settling rate in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 1b"
+      },
+      "unit": {
+        "value": "Settling-rate measurements by salinity.",
+        "location": "Fig. 1b"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 1b"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Box plots show the highest central settling rate at 3% and a lower central value at 5% (m/h).",
+        "location": "Fig. 1b"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1b"
+      },
+      "comparator": {
+        "value": "Four salinity groups.",
+        "location": "Fig. 1b"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 1b"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1b"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 1b"
+      },
+      "interpretation_limit": {
+        "value": "Particle matching, individual test geometry and replicate counts were unavailable.",
+        "location": "Fig. 1b"
+      }
+    },
+    {
+      "id": "OBS-358",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Surface charge in the mature algal–bacterial sludge campaign.",
+        "location": "Figs. 1d and 5b"
+      },
+      "unit": {
+        "value": "Granular sludge samples before and after EPS extraction.",
+        "location": "Figs. 1d and 5b"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Figs. 1d and 5b"
+      },
+      "breakup": {
+        "value": "Deliberate EPS extraction changes the granular material. No observed dated split into identifiable daughters.",
+        "location": "Figs. 1d and 5b"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragments.",
+        "location": "Figs. 1d and 5b"
+      },
+      "function": {
+        "value": "Zeta potential (mV) is negative. At each salinity the −TB-EPS group is more negative than the control.",
+        "location": "Figs. 1d and 5b"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Figs. 1d and 5b"
+      },
+      "comparator": {
+        "value": "Four salinities and control versus −LB-EPS or −TB-EPS.",
+        "location": "Figs. 1d and 5b"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Figs. 1d and 5b"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Figs. 1d and 5b"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Figs. 1d and 5b"
+      },
+      "interpretation_limit": {
+        "value": "Charge is a physicochemical correlate. Figs. 1d and 5b may share the same control data.",
+        "location": "Figs. 1d and 5b"
+      }
+    },
+    {
+      "id": "OBS-359",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Surface hydrophobicity in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 5d"
+      },
+      "unit": {
+        "value": "Bulk control and extracted sludge.",
+        "location": "Fig. 5d"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 5d"
+      },
+      "breakup": {
+        "value": "Deliberate EPS extraction changes the granular material. No observed dated split into identifiable daughters.",
+        "location": "Fig. 5d"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragments.",
+        "location": "Fig. 5d"
+      },
+      "function": {
+        "value": "Relative hydrophobicity (%) is lower after tightly bound EPS removal than in control sludge.",
+        "location": "Fig. 5d"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 5d"
+      },
+      "comparator": {
+        "value": "Control, −LB-EPS and −TB-EPS by salinity.",
+        "location": "Fig. 5d"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 5d"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 5d"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 5d"
+      },
+      "interpretation_limit": {
+        "value": "Surface response does not isolate a particular bond or quantify its contribution to mechanical strength.",
+        "location": "Fig. 5d"
+      }
+    },
+    {
+      "id": "OBS-360",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Phototroph pigments in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 1e"
+      },
+      "unit": {
+        "value": "Biomass-normalised chlorophyll in sludge.",
+        "location": "Fig. 1e"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 1e"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Stacked bars show chlorophyll a and b (mg/g MLSS). The chlorophyll a/b ratio on the second axis falls over the salinity conditions.",
+        "location": "Fig. 1e"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1e"
+      },
+      "comparator": {
+        "value": "Four salinity groups.",
+        "location": "Fig. 1e"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 1e"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1e"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 1e"
+      },
+      "interpretation_limit": {
+        "value": "Pigment concentration is distinct from oxygen flux and viability of an individual granule.",
+        "location": "Fig. 1e"
+      }
+    },
+    {
+      "id": "OBS-361",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Rheological moduli in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "unit": {
+        "value": "Sludge under an imposed rheological sweep, with and without polymer extraction.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "breakup": {
+        "value": "Deliberate EPS extraction changes the granular material. No observed dated split into identifiable daughters.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragments.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "function": {
+        "value": "Storage and loss moduli (kPa) vary along the horizontal sweep. Each S2 panel compares extraction groups within one salinity.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "comparator": {
+        "value": "0%, 1%, 3%, 5% and control versus EPS-depleted sludge.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "interpretation_limit": {
+        "value": "Fig. 1f and S2e–h print shear stress (%) on the horizontal axis. Preserve the printed label and its dimensional uncertainty pending full methods. Sweeps do not track fragments.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      }
+    },
+    {
+      "id": "OBS-362",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Extracellular polymer composition in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "unit": {
+        "value": "Separated matrix fractions, concentrations normalised to MLSS.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Protein and polysaccharide concentrations (mg/g MLSS) and PN/PS ratios differ across salinities. The two panels have different absolute scales.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "comparator": {
+        "value": "Four salinities in each fraction.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "interpretation_limit": {
+        "value": "The panels lack printed fraction names within the graphic. Their mapping to loosely/tightly bound EPS needs the full caption.",
+        "location": "Fig. 2a–b; publisher abstract"
+      }
+    },
+    {
+      "id": "OBS-363",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Infrared spectra of separated EPS in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 3a–f"
+      },
+      "unit": {
+        "value": "Extracted loosely and tightly bound EPS.",
+        "location": "Fig. 3a–f"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 3a–f"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Spectra vary across salinities, with labelled bond regions and two-dimensional correlation maps for each fraction.",
+        "location": "Fig. 3a–f"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 3a–f"
+      },
+      "comparator": {
+        "value": "Loosely versus tightly bound EPS, four salinities.",
+        "location": "Fig. 3a–f"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 3a–f"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 3a–f"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 3a–f"
+      },
+      "interpretation_limit": {
+        "value": "Band assignment and intensity are chemical proxies; the maps have different colour scales.",
+        "location": "Fig. 3a–f"
+      }
+    },
+    {
+      "id": "OBS-364",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Protein secondary structure and hydrogen bonding in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "unit": {
+        "value": "Extracted EPS from each salinity group.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "The table gives fitted fractions and ratios. At 1% salinity the α-helix/(β-sheet + random coil) ratio is 0.40 for loosely bound EPS and 0.62 for tightly bound EPS. Hydrogen-bond assignments have separate percentage columns.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "comparator": {
+        "value": "Within and between loosely and tightly bound EPS across salinities.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "interpretation_limit": {
+        "value": "Values are spectral estimates. They do not measure bond counts or intact-particle strength directly.",
+        "location": "Fig. 4a–h and Table S2"
+      }
+    },
+    {
+      "id": "OBS-365",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "EPS fluorescence in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "unit": {
+        "value": "Isolated loosely and tightly bound polymer fractions.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Excitation–emission maps and relative fluorescence-component contributions vary by salinity and fraction.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "comparator": {
+        "value": "Four salinities per fraction.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "interpretation_limit": {
+        "value": "Assignments are spectral component classes. The two map rows have different intensity scales.",
+        "location": "Fig. S1a–h,o–p"
+      }
+    },
+    {
+      "id": "OBS-366",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Adhesion of EPS isolates in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "unit": {
+        "value": "Adhesion test on extracted EPS, using sensor frequency and dissipation shifts.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "The authors describe an approximate frequency change from −10 Hz at 0% to −45 Hz at 1% for tightly bound EPS. S1i,j,l,m show instrument response over seconds; k,n compare dissipation and frequency shifts. The abstract does not assign these two approximate shifts to a common exact sampling time.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "timing": {
+        "value": "Instrument course over hundreds of seconds, distinct from elapsed reactor time.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "comparator": {
+        "value": "Four salinities for each polymer fraction.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "time_series": {
+        "value": "Instrument course over hundreds of seconds, distinct from elapsed reactor time.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "interpretation_limit": {
+        "value": "The assay clock is sensor time. Adsorption to a sensor cannot be treated as an individual granule tensile measurement.",
+        "location": "Fig. S1i–n and publisher abstract"
+      }
+    },
+    {
+      "id": "OBS-367",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Modelled interparticle interaction energy in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "unit": {
+        "value": "Interaction-energy calculations parameterised by sludge condition.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "breakup": {
+        "value": "Deliberate EPS extraction changes the granular material. No observed dated split into identifiable daughters.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragments.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "function": {
+        "value": "Each panel shows calculated potential against separation for control and EPS-depleted material at one salinity. Fig. 6 summarises the proposed mechanism.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "comparator": {
+        "value": "Control and two extraction groups within each salinity.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "interpretation_limit": {
+        "value": "Derived contextual result only. Separation is a model coordinate; Fig. 6 depicts no observed splitting event.",
+        "location": "Fig. S2a–d; Fig. 6"
+      }
     }
   ],
   "import_log": [

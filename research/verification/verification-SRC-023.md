@@ -1,0 +1,19 @@
+# Independent verification of SRC-023
+
+Reviewer B inspected the published supplementary PDF, including Text S1–S3 on pp. 2–4 and rendered pages 21, 29 and 30. I also inspected the journal’s first two figure images, the indexed journal Methods description, the SSRN listing and both Crossref records. The full journal and submitted manuscript PDFs returned HTTP 403. The original journal supplement contains all five tabulated outcomes below. [Journal](https://www.sciencedirect.com/science/article/pii/S0301479725026246) · [Supplement](https://ars.els-cdn.com/content/image/1-s2.0-S0301479725026246-mmc1.pdf) · [Figure 1](https://ars.els-cdn.com/content/image/1-s2.0-S0301479725026246-gr1_lrg.jpg) · [Figure 2](https://ars.els-cdn.com/content/image/1-s2.0-S0301479725026246-gr2_lrg.jpg)
+
+Table S9 names nine reactors. It supplies three columns per reactor, for days 1, 11 and 31. The table continues across the page break within the block beginning with reactor 5. The 27 columns represent repeated sampling of nine reactors. The main Methods group R1–R3 by organic loading, R4–R6 by carbon-to-nitrogen ratio and R7–R9 by the third operating factor. Text S1 identifies the authors’ previously cultivated granular sludge as the inoculum. It gives no stock identifier linking these samples to a particular earlier experiment.
+
+| Series | Disposition | Check against the original |
+| --- | --- | --- |
+| OBS-381 | Approve direct structural observation | Table S1 defines m in µm. In S9, reactor 1 has 381.20, 451.12 and 475.00 µm in day order. One size is reported per reactor-day. Particle count, summary statistic and tracking of individual granules remain unspecified. |
+| OBS-382 | Approve as reactor context with wording correction | R1 has SVI30 of 73.45, 42.73 and 40.16 mL/g, alongside MLSS of 2.90, 4.30 and 4.51 g/L. S1 defines SVI30 on reactor sludge but describes MLSS as suspended solids in the feed water. Preserve that wording or mark the MLSS compartment unresolved. |
+| OBS-383 | Approve as bulk sludge context | R1 Ya values are 2.52, 1.38 and 1.47, and Yb values are 0.26, 0.14 and 0.14. Both printed unit labels specify chlorophyll b per gram of suspended solids. S1 describes Ya as chlorophyll a and Yb as chlorophyll b. Text S2 supplies independent extraction equations for the two pigments. |
+| OBS-384 | Approve as bulk community context | Text S3 identifies sludge as the source for community sequencing. S1 defines Ba as the number of bacterial species, PCT-Ba as their percentage, and Ab as the abundance of dominant microorganisms. The fifteen Ab rows in S9 carry rank codes. Their taxonomic names and a read-count or percentage unit are unavailable in that table. |
+| OBS-385 | Approve as reactor performance context | S1 defines COD-OUT, TN-OUT and TP-OUT as removal percentages over one cycle. The R1 day-1 column gives 95.86%, 77.03% and 63.38%, respectively. S9 labels these as operating data. The main figures include a model pipeline and association heat maps. These add no independent reactor replicates or individual-granule functional measurements. |
+
+The journal and SSRN records agree on title, author group and modelling design. SSRN records public posting on **28 April 2025**. Update the extraction’s unresolved first-publication date to 2025-04-28 for the version family and describe the journal report as the version of record. Treat the posting as a related version of the same experiment. Differences between manuscript and journal tables could not be checked. [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5233411) · [Journal bibliographic record](https://pubmed.ncbi.nlm.nih.gov/40716373/)
+
+One direct and four contextual series are supported. No series remains pending at the reported reactor-day scale. The table provides no observation of function in a tracked particle or a fragment of known parentage.
+
+Signed independently by reviewer B, 2026-12-02.

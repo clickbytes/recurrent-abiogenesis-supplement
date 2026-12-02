@@ -1,0 +1,1303 @@
+{
+  "publications": [
+    {
+      "id": "SRC-008",
+      "candidate": "CAN-008",
+      "status": "approved",
+      "related_publications": [],
+      "citation": "Segawa, T., Takeuchi, N., Mori, H., Rathnayake, R. M. L. D., Li, Z., Akiyoshi, A., Satoh, H., and Ishii, S. (2020). Redox stratification within cryoconite granules influences the nitrogen cycle on glaciers. FEMS Microbiology Ecology 96(11), fiaa199.",
+      "canonical_url": "https://doi.org/10.1093/femsec/fiaa199",
+      "version": "Peer-reviewed journal version of record, November 2020 issue.",
+      "first_public_publication_date_located": "2020-09-29",
+      "peer_review": "peer-reviewed research article",
+      "language": "English",
+      "pmid": "32990745",
+      "access": "Reviewer B opened the complete 13-page journal version in a public archive of coauthor Nozomu Takeuchi’s deposited copy and the 28-page journal supplement from an archived Oxford CDN asset. Main Figs. 1–7, Table 1, supplementary Figs. S3 and S17 and supporting sample tables are accessible.",
+      "data_reuse": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+      "extractor": "reviewer B",
+      "s1": [
+        "**Start.** Already formed naturally occurring discrete granules, collected and in some assays size-sorted. 2017 sieve classes were 100–250, 250–500, 500–1000, 1000–1400 and >1400 µm. Fresh S3 2014 laboratory assay material was stored cold in meltwater and profiled within six days (Glacier site and microsensor Methods).",
+        "**Formation.** Fig. 1 and microscopy Results describe smaller bodies with greater internal filament signal and developed surface layers on larger specimens. Different size groups are not a temporal series of one particle. In the inspected data there is no elapsed measurement of aggregate formation.",
+        "**Cohesion.** Microscopy Methods/Fig. 1 locate filamentous phototrophs within the material. Discussion links those filaments to structural maintenance, but the inspected original assays do not isolate their mechanical contribution. The ability to collect and section a bounded granule is not a measured cohesion force.",
+        "**Persistence.** Fig. 2 compares steady-state dark and illuminated profiles following at least three hours of acclimation. Supplementary Fig. S3c shows three on-glacier oxygen profiles in meltwater under light. Neither experiment gives elapsed follow-up of the same granule through disturbance.",
+        "**Breakup.** Methods deliberately separated surface and core from seven 2014 granules for endpoint RNA analyses, and cut different 2017 material for imaging. These are preparation events with specimen/layer provenance, not observed natural breakup, recovery or a retained/rearranged comparator.",
+        "**Proposed discrimination.** In an initially profiled identifiable parent, compare geometry-controlled matched retained and rearranged portions with measured immediate and later oxygen and nitrogen-concentration profiles under controlled light. Use nutrient blanks and thermal controls to avoid conflating local chemistry with recurrence of parent function. This comparison is not part of Figs. 1–2 and the analytical layer separation."
+      ],
+      "verification": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-008.md",
+        "evidence_locations": [
+          "Main Figs. 1–7 and Table 1, supplement Figs. S3, S12 and S17 and Tables S4, S5 and S8. Derived rates OBS-090–093 retained as contextual."
+        ]
+      }
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-023",
+      "publications": [
+        "SRC-008"
+      ],
+      "title": "Laboratory and field redox microprofiles",
+      "system": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "Laboratory profiles and the field subdesign STU-024 share a material family. Identical parent particles across these settings are unconfirmed."
+    },
+    {
+      "id": "STU-025",
+      "publications": [
+        "SRC-008"
+      ],
+      "title": "Paired surface and core material from seven granules",
+      "system": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "Seven S3 granules above 1000 µm provided paired inner and outer material. The transcriptome analysis combines material into two libraries. The shared site does not establish specimen equivalence between designs."
+    },
+    {
+      "id": "STU-026",
+      "publications": [
+        "SRC-008"
+      ],
+      "title": "Cryoconite size-fraction microscopy and molecular assays",
+      "system": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "The 2017 material family includes the microscopy subdesign STU-022 and size-sorted sequencing and qPCR. These designs do not establish matched specimens."
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-085",
+      "study": "STU-026",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "One displayed section per size class, paired transmitted-light and fluorescence images. Number of independent parents per class unknown. A separate measurement of 300 diameters supplies the size distribution.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3 and Fig. 1, p. 5"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3"
+      },
+      "breakup": {
+        "value": "Sectioning is a destructive analytical preparation.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3"
+      },
+      "function": {
+        "value": "Five image pairs. Small-class sections show red chlorophyll fluorescence through the section. The 1000 and 1400 µm classes show a pronounced peripheral band surrounding a dimmer interior.",
+        "location": "Fig. 1, p. 5"
+      },
+      "timing": {
+        "value": "2017 collection at S3. Cross-sectional imaging.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3"
+      },
+      "comparator": {
+        "value": "Five sieve classes labelled 100, 250, 500, 1000 and 1400 µm by lower mesh threshold.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 1, p. 5 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 1, p. 5 and microscopy Methods, p. 3"
+      },
+      "interpretation_limit": {
+        "value": "Chlorophyll signal locates pigment. It cannot determine local viability, age or the force of cohesion.",
+        "location": "Fig. 1, p. 5"
+      },
+      "subdesign": "STU-022",
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-086",
+      "study": "STU-023",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2A, p. 6"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "breakup": {
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "function": {
+        "value": "O₂ concentration in µM against depth in µm relative to the surface. Oxygen declines inwards. The dark profile approaches zero near the centre, while the illustrated light profile retains measurable oxygen.",
+        "location": "Fig. 2A, p. 6"
+      },
+      "timing": {
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "comparator": {
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2A, p. 6 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "interpretation_limit": {
+        "value": "Points along a profile are spatially nested. No single-analyte concentration establishes a process-specific reaction rate.",
+        "location": "Fig. 2A, p. 6"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-087",
+      "study": "STU-023",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2C, p. 6"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "breakup": {
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "function": {
+        "value": "NH₄⁺ concentration in µM against depth in µm relative to the surface. Ammonium varies comparatively little across the illustrated depth profiles.",
+        "location": "Fig. 2C, p. 6"
+      },
+      "timing": {
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "comparator": {
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2C, p. 6 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "interpretation_limit": {
+        "value": "Points along a profile are spatially nested. No single-analyte concentration establishes a process-specific reaction rate.",
+        "location": "Fig. 2C, p. 6"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-088",
+      "study": "STU-023",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2C, p. 6"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "breakup": {
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "function": {
+        "value": "NO₂⁻ concentration in µM against depth in µm relative to the surface. Nitrite reaches higher concentrations below the outer layer, particularly under light.",
+        "location": "Fig. 2C, p. 6"
+      },
+      "timing": {
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "comparator": {
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2C, p. 6 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "interpretation_limit": {
+        "value": "Points along a profile are spatially nested. No single-analyte concentration establishes a process-specific reaction rate.",
+        "location": "Fig. 2C, p. 6"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-089",
+      "study": "STU-023",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2C, p. 6"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "breakup": {
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "function": {
+        "value": "NO₃⁻ concentration in µM against depth in µm relative to the surface. Nitrate rises below the surface and falls again at greater depth in the plotted light and dark profiles.",
+        "location": "Fig. 2C, p. 6"
+      },
+      "timing": {
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "comparator": {
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2C, p. 6 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "interpretation_limit": {
+        "value": "Points along a profile are spatially nested. No single-analyte concentration establishes a process-specific reaction rate.",
+        "location": "Fig. 2C, p. 6"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-090",
+      "study": "STU-023",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2B, p. 6"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "breakup": {
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "function": {
+        "value": "Local net O₂ consumption rate in µmol cm⁻³ h⁻¹ against depth in µm, estimated from the concentration gradients. Negative plotted rates indicate net production.",
+        "location": "Fig. 2B, p. 6"
+      },
+      "timing": {
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "comparator": {
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2B, p. 6 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "interpretation_limit": {
+        "value": "Derived from concentration data in this experiment. The inorganic nitrogen calculations use coefficients specified at 25°C for assays near 0°C. Sources and sinks are net estimates.",
+        "location": "Fig. 2B, p. 6"
+      }
+    },
+    {
+      "id": "OBS-091",
+      "study": "STU-023",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2D, p. 6"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "breakup": {
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "function": {
+        "value": "Local net NH₄⁺ consumption rate in µmol cm⁻³ h⁻¹ against depth in µm, estimated from the concentration gradients. Negative plotted rates indicate net production.",
+        "location": "Fig. 2D, p. 6"
+      },
+      "timing": {
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "comparator": {
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2D, p. 6 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "interpretation_limit": {
+        "value": "Derived from concentration data in this experiment. The inorganic nitrogen calculations use coefficients specified at 25°C for assays near 0°C. Sources and sinks are net estimates.",
+        "location": "Fig. 2D, p. 6"
+      }
+    },
+    {
+      "id": "OBS-092",
+      "study": "STU-023",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2E, p. 6"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "breakup": {
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "function": {
+        "value": "Local net NO₂⁻ consumption rate in µmol cm⁻³ h⁻¹ against depth in µm, estimated from the concentration gradients. Negative plotted rates indicate net production.",
+        "location": "Fig. 2E, p. 6"
+      },
+      "timing": {
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "comparator": {
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2E, p. 6 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "interpretation_limit": {
+        "value": "Derived from concentration data in this experiment. The inorganic nitrogen calculations use coefficients specified at 25°C for assays near 0°C. Sources and sinks are net estimates.",
+        "location": "Fig. 2E, p. 6"
+      }
+    },
+    {
+      "id": "OBS-093",
+      "study": "STU-023",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Depth points nested within a profile. No independent parent count or same-specimen pairing across analytes or light conditions is supplied.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3 and Fig. 2E, p. 6"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "breakup": {
+        "value": "No breakup event is documented.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "function": {
+        "value": "Local net NO₃⁻ consumption rate in µmol cm⁻³ h⁻¹ against depth in µm, estimated from the concentration gradients. Negative plotted rates indicate net production.",
+        "location": "Fig. 2E, p. 6"
+      },
+      "timing": {
+        "value": "Fresh S3 granules from 2014, measured within six days of collection. Acclimation at approximately 0°C for at least three hours.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "comparator": {
+        "value": "Light and dark laboratory measurements across depth from the granule surface.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 2E, p. 6 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Fig. 2A–E, p. 6 and microsensor Methods, p. 3"
+      },
+      "interpretation_limit": {
+        "value": "Derived from concentration data in this experiment. The inorganic nitrogen calculations use coefficients specified at 25°C for assays near 0°C. Sources and sinks are net estimates.",
+        "location": "Fig. 2E, p. 6"
+      }
+    },
+    {
+      "id": "OBS-094",
+      "study": "STU-023",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Three differently coloured profiles are labelled replicates. The images show the field instrument and its contact with the granule. Distinct parent identities are unspecified.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3 and Supplementary Fig. S3a–c, p. 3"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3"
+      },
+      "breakup": {
+        "value": "No breakup event is documented.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3"
+      },
+      "function": {
+        "value": "Three profiles in panel c show oxygen in µM against depth in µm. Oxygen falls inwards in all three. The green trace reaches zero near 750 µm, while the other two traces retain measurable oxygen at their deepest points.",
+        "location": "Supplementary Fig. S3a–c, p. 3"
+      },
+      "timing": {
+        "value": "In situ steady-state observations. No elapsed schedule is shown.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3"
+      },
+      "comparator": {
+        "value": "Depth within each profile under ambient light in glacial meltwater.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Supplementary Fig. S3a–c, p. 3 and microsensor Methods, main p. 3"
+      },
+      "interpretation_limit": {
+        "value": "Depth and approximate visual readings do not establish an elapsed recovery time. No counts of independently identified parent particles were reported.",
+        "location": "Supplementary Fig. S3a–c, p. 3"
+      },
+      "subdesign": "STU-024",
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-095",
+      "study": "STU-025",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Each of seven large granules supplied two layers. The seven paired parents contribute fourteen libraries.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3 and Fig. 3, p. 6 and supplementary Table S2, p. 17"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
+      },
+      "breakup": {
+        "value": "Investigators physically separated layers for molecular assays.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
+      },
+      "function": {
+        "value": "Relative abundance (%) of six nitrifier taxa or sequence groups in core and surface. The error bars denote SD across seven samples. The table identifies seven inner and seven outer libraries.",
+        "location": "Fig. 3, p. 6 and supplementary Table S2, p. 17"
+      },
+      "timing": {
+        "value": "2014 collection with destructive endpoint sampling.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
+      },
+      "comparator": {
+        "value": "Surface layer of 0–150 µm against the deeper core.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 3, p. 6 and supplementary Table S2, p. 17 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
+      },
+      "interpretation_limit": {
+        "value": "Relative abundance cannot establish a nitrogen conversion rate.",
+        "location": "Fig. 3, p. 6 and supplementary Table S2, p. 17"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-096",
+      "study": "STU-025",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "One pooled transcriptome per layer from seven granules. Table S3 lists two libraries.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3 and Fig. 4, p. 7 and supplementary Tables S3–S4, pp. 17–18, S9–S10, pp. 21–27"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
+      },
+      "breakup": {
+        "value": "Investigators physically separated layers for molecular assays.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
+      },
+      "function": {
+        "value": "Relative transcript abundance (%) normalised by reference gene length. The plotted endpoints are amoA, nor, nosZ and MoFe in pooled inner and surface material.",
+        "location": "Fig. 4, p. 7 and supplementary Tables S3–S4, pp. 17–18, S9–S10, pp. 21–27"
+      },
+      "timing": {
+        "value": "2014 collection with destructive endpoint sampling.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
+      },
+      "comparator": {
+        "value": "Surface layer of 0–150 µm against the deeper core.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Fig. 4, p. 7 and supplementary Tables S3–S4, pp. 17–18, S9–S10, pp. 21–27 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 3–4, pp. 6–7 and layer-separation Methods, p. 3"
+      },
+      "interpretation_limit": {
+        "value": "Two pooled transcriptomes preclude independent between-parent variation in the plotted comparison. Transcript abundance cannot measure flux.",
+        "location": "Fig. 4, p. 7 and supplementary Tables S3–S4, pp. 17–18, S9–S10, pp. 21–27"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-097",
+      "study": "STU-026",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 5A and Table 1, p. 8, supplementary Fig. S12a, p. 11 and Tables S5–S8, pp. 19–21"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "breakup": {
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "function": {
+        "value": "16S DNA-based phylum relative abundance (%) across five size classes at S3 and S5. Nitrifier proportions are also tabulated by size at both sites.",
+        "location": "Main Fig. 5A and Table 1, p. 8, supplementary Fig. S12a, p. 11 and Tables S5–S8, pp. 19–21"
+      },
+      "timing": {
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "comparator": {
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 5A and Table 1, p. 8, supplementary Fig. S12a, p. 11 and Tables S5–S8, pp. 19–21 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "interpretation_limit": {
+        "value": "Phylum fractions vary with marker and sample. RNA relative abundance is a proxy for community composition or activity, not a metabolic rate.",
+        "location": "Main Fig. 5A and Table 1, p. 8, supplementary Fig. S12a, p. 11 and Tables S5–S8, pp. 19–21"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-098",
+      "study": "STU-026",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 5B and Table 1, p. 8, supplementary Fig. S12b, p. 11 and Tables S5–S8, pp. 19–21"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "breakup": {
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "function": {
+        "value": "16S RNA-based phylum relative abundance (%) across five size classes at S3 and S5. Nitrifier proportions are also tabulated by size at both sites.",
+        "location": "Main Fig. 5B and Table 1, p. 8, supplementary Fig. S12b, p. 11 and Tables S5–S8, pp. 19–21"
+      },
+      "timing": {
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "comparator": {
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 5B and Table 1, p. 8, supplementary Fig. S12b, p. 11 and Tables S5–S8, pp. 19–21 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "interpretation_limit": {
+        "value": "Phylum fractions vary with marker and sample. RNA relative abundance is a proxy for community composition or activity, not a metabolic rate.",
+        "location": "Main Fig. 5B and Table 1, p. 8, supplementary Fig. S12b, p. 11 and Tables S5–S8, pp. 19–21"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-099",
+      "study": "STU-026",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6A, p. 9 and supplementary Fig. S17a, p. 16"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "breakup": {
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "function": {
+        "value": "Copies of total bacterial 16S rRNA gene per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6A, p. 9 and supplementary Fig. S17a, p. 16"
+      },
+      "timing": {
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "comparator": {
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6A, p. 9 and supplementary Fig. S17a, p. 16 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "interpretation_limit": {
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6A, p. 9 and supplementary Fig. S17a, p. 16"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-100",
+      "study": "STU-026",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6B, p. 9 and supplementary Fig. S17b, p. 16"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "breakup": {
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "function": {
+        "value": "Copies of Ca. Nitrotoga arctica 16S rRNA gene per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6B, p. 9 and supplementary Fig. S17b, p. 16"
+      },
+      "timing": {
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "comparator": {
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6B, p. 9 and supplementary Fig. S17b, p. 16 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "interpretation_limit": {
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6B, p. 9 and supplementary Fig. S17b, p. 16"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-101",
+      "study": "STU-026",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6C, p. 9 and supplementary Fig. S17c, p. 16"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "breakup": {
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "function": {
+        "value": "Copies of amoA gene per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6C, p. 9 and supplementary Fig. S17c, p. 16"
+      },
+      "timing": {
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "comparator": {
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6C, p. 9 and supplementary Fig. S17c, p. 16 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "interpretation_limit": {
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6C, p. 9 and supplementary Fig. S17c, p. 16"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-102",
+      "study": "STU-026",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6D, p. 9 and supplementary Fig. S17d, p. 16"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "breakup": {
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "function": {
+        "value": "Copies of nosZ gene per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6D, p. 9 and supplementary Fig. S17d, p. 16"
+      },
+      "timing": {
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "comparator": {
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6D, p. 9 and supplementary Fig. S17d, p. 16 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "interpretation_limit": {
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6D, p. 9 and supplementary Fig. S17d, p. 16"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-103",
+      "study": "STU-026",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6E, p. 9 and supplementary Fig. S17e, p. 16"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "breakup": {
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "function": {
+        "value": "Copies of total bacterial 16S rRNA (cDNA) per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6E, p. 9 and supplementary Fig. S17e, p. 16"
+      },
+      "timing": {
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "comparator": {
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6E, p. 9 and supplementary Fig. S17e, p. 16 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "interpretation_limit": {
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6E, p. 9 and supplementary Fig. S17e, p. 16"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-104",
+      "study": "STU-026",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6F, p. 9 and supplementary Fig. S17f, p. 16"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "breakup": {
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "function": {
+        "value": "Copies of Ca. Nitrotoga arctica 16S rRNA (cDNA) per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6F, p. 9 and supplementary Fig. S17f, p. 16"
+      },
+      "timing": {
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "comparator": {
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6F, p. 9 and supplementary Fig. S17f, p. 16 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "interpretation_limit": {
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6F, p. 9 and supplementary Fig. S17f, p. 16"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-105",
+      "study": "STU-026",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6G, p. 9 and supplementary Fig. S17g, p. 16"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "breakup": {
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "function": {
+        "value": "Copies of amoA transcripts (cDNA) per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6G, p. 9 and supplementary Fig. S17g, p. 16"
+      },
+      "timing": {
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "comparator": {
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6G, p. 9 and supplementary Fig. S17g, p. 16 and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "interpretation_limit": {
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6G, p. 9 and supplementary Fig. S17g, p. 16"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    },
+    {
+      "id": "OBS-106",
+      "study": "STU-026",
+      "publication": "SRC-008",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Natural, discrete, cyanobacteria-containing cryoconite granules from Ürümqi Glacier No. 1 in the Tien Shan Mountains, China.",
+        "location": "Site description and sample collection, pp. 2–3"
+      },
+      "unit": {
+        "value": "Three spatial subsamples at S3 and four at S5 were each sorted into five size classes. Fractions share their original spatial sample.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17 and Main Fig. 6H, p. 9 and supplementary Fig. S17h, p. 16 (main lower-right panel printed G, designated H in caption)"
+      },
+      "parent_tracking": {
+        "value": "The sampling design supplies no elapsed follow-up of a named parent through disruption.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "breakup": {
+        "value": "Sieving sorts material without recording any breakup or fragment history.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "fragment_identity": {
+        "value": "No fragment was identified and tracked after separation.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "function": {
+        "value": "Copies of nosZ transcripts (cDNA) per gram wet cryoconite in each of five size fractions. Mean ± SD, S3 n = 3 and S5 n = 4 spatial subsamples.",
+        "location": "Main Fig. 6H, p. 9 and supplementary Fig. S17h, p. 16 (main lower-right panel printed G, designated H in caption)"
+      },
+      "timing": {
+        "value": "2017 collection at S3 and S5. The size axis is cross-sectional.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "comparator": {
+        "value": "Five 2017 sieve fractions at each site. Lower mesh labels are 100, 250, 500, 1000 and 1400 µm.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "data": {
+        "value": "The paper and supplemental PDF contain figure images and tabulated sequence sample metadata. DDBJ DRA008996 and BioProject PRJNA667854 are identified. Source-level numeric arrays for the oxygen or inorganic nitrogen microsensor profiles and an open licence for the figures were not located.",
+        "location": "Main Fig. 6H, p. 9 and supplementary Fig. S17h, p. 16 (main lower-right panel printed G, designated H in caption) and Data and material availability, p. 11"
+      },
+      "time_series": {
+        "value": "Spatial, size-fraction or endpoint comparison. No time-indexed parent series.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "within_parent": {
+        "value": "No matched retained and rearranged portions with function measured after breakup.",
+        "location": "Main Figs. 5–6 and Table 1, pp. 8–9, supplementary Figs. S12 and S17"
+      },
+      "interpretation_limit": {
+        "value": "Copy counts per wet mass do not measure reaction rate. Each set of fractions shares the source subsample.",
+        "location": "Main Fig. 6H, p. 9 and supplementary Fig. S17h, p. 16 (main lower-right panel printed G, designated H in caption)"
+      },
+      "verification_record": "research/verification/verification-SRC-008.md"
+    }
+  ]
+}

@@ -1,0 +1,862 @@
+{
+  "publications": [
+    {
+      "id": "SRC-021",
+      "candidate": "CAN-101",
+      "status": "approved",
+      "related_publications": [
+        "SRC-023"
+      ],
+      "citation": "Liu Z, Du Y, Yang R, Ning F, Wang J, Lei J, Wang J, Zhang A, Liu Y (2025). Response of extracellular polymeric substances in algal-bacterial granular sludge under salinity stress: Secretion behavior, structural properties, and protective roles. Bioresource Technology 433, 132754.",
+      "canonical_url": "https://doi.org/10.1016/j.biortech.2025.132754",
+      "pmid": "40456330",
+      "language": "English",
+      "peer_review": "peer-reviewed research article",
+      "version": "Journal version of record, first public journal date 2025-05-31. Two related SSRN records share the earlier title and all nine authors. SSRN gives 2025-02-26 as posting date. Figure-level equivalence remains unresolved.",
+      "first_public_publication_date_located": "2025-02-26",
+      "extractor": "reviewer C",
+      "access": "Read the publisher's article excerpts and original main Figs. 1–6. Visually inspected original supplemental Figs. S1–S2 and read both original tables. Complete methods, main captions and SSRN PDFs were unavailable.",
+      "data_reuse": "Original plots and Table S2 give aggregate summaries. No raw specimen file, repeat-assay identifier or permission to redistribute figures was located.",
+      "s1": [
+        "**Start.** The seed was mature algal–bacterial granular sludge previously cultivated in a photo-sequencing batch reactor. Fig. 1c already shows a distribution of particle sizes at 0% salinity (seed-sludge Methods and Fig. 1).",
+        "**Formation.** The experiment followed an existing granular population through four salinity stages. The size distribution shifts toward smaller material. No observed sequence identifies formation from independent cells (Fig. 1a,c).",
+        "**Cohesion.** The authors compare control sludge with material after removal of loosely or tightly bound extracellular polymers. Fig. 5a,c gives mechanical strength and flocculation capacity; Fig. S2e–h gives ensemble rheology. Fig. S1 quantifies adsorption responses of the isolated fractions. Each assay has a distinct material and denominator.",
+        "**Persistence.** The roughly 30-day operation supplies repeated measurements of bulk solids and settling index. Four salinity-specific size distributions supply population-level structure. Particle identities, trajectories and individual physiological rates were unavailable (Fig. 1a–c).",
+        "**Breakup.** Polymer extraction deliberately altered the material. The strength assay and rheology reveal changes in bulk material response. No panel pairs a known parent with its recovered fragments or measures post-split function (Figs. 1f, 5, S2).",
+        "**Discriminating observation.** Track individually identified granules before and after a timed split, then follow physiological rates in retained and rearranged portions with matched biomass and salinity. The extraction comparisons have no such within-parent design. [Q-001](Q-001.md)"
+      ],
+      "verification": {
+        "reviewer": "reviewer A",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-021.md",
+        "evidence_locations": [
+          "Main Figs. 1–6, original supplemental Figs. S1–S2 and Tables S1–S2 and the journal abstract."
+        ]
+      }
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-060",
+      "publications": [
+        "SRC-021"
+      ],
+      "title": "Salinity and removal of extracellular-polymer fractions in mature algal–bacterial granules",
+      "system": "Mature algal–bacterial granular sludge sampled across salinity stages and used for sludge and isolated-fraction assays.",
+      "stage": "v0.3",
+      "boundary_status": "One experimental campaign, with stage samples, extractions and dependent analytical endpoints. The prior laboratory stock and its relationship to the SRC-023 stock remain unidentified."
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-353",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Particle-size distribution in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 1c"
+      },
+      "unit": {
+        "value": "A population of sampled granules binned by diameter.",
+        "location": "Fig. 1c"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 1c"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Five classes span below 100 to above 850 µm. The >850 µm class falls from 26% at 0% salt to 8% at 5%; mean size also decreases across the four conditions.",
+        "location": "Fig. 1c"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1c"
+      },
+      "comparator": {
+        "value": "0%, 1%, 3% and 5% salinity.",
+        "location": "Fig. 1c"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 1c"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1c"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 1c"
+      },
+      "interpretation_limit": {
+        "value": "The same granules cannot be identified across distributions. Selection, shrinkage and breakup are unresolved.",
+        "location": "Fig. 1c"
+      },
+      "verification_record": "research/verification/verification-SRC-021.md"
+    },
+    {
+      "id": "OBS-354",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Mechanical strength after EPS removal in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "unit": {
+        "value": "Control and extracted bulk granular sludge.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "breakup": {
+        "value": "Deliberate EPS extraction changes the granular material. No observed dated split into identifiable daughters.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragments.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "function": {
+        "value": "The control has the highest mechanical-strength percentage and the tightly bound EPS removal group the lowest at each salinity.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "comparator": {
+        "value": "Control, −LB-EPS and −TB-EPS across all salinities.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "interpretation_limit": {
+        "value": "Percentage is a sample-level assay. Applied load, independent assay count and a single-granule failure force remain unresolved.",
+        "location": "Fig. 5a; publisher Introduction and Results excerpts"
+      },
+      "verification_record": "research/verification/verification-SRC-021.md"
+    },
+    {
+      "id": "OBS-355",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Flocculation capacity after EPS removal in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 5c"
+      },
+      "unit": {
+        "value": "Control and extracted granular sludge, measured as a suspension.",
+        "location": "Fig. 5c"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 5c"
+      },
+      "breakup": {
+        "value": "Deliberate EPS extraction changes the granular material. No observed dated split into identifiable daughters.",
+        "location": "Fig. 5c"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragments.",
+        "location": "Fig. 5c"
+      },
+      "function": {
+        "value": "Flocculation capacity is lowest after tightly bound EPS removal in each salinity group.",
+        "location": "Fig. 5c"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 5c"
+      },
+      "comparator": {
+        "value": "Control, −LB-EPS and −TB-EPS across all salinities.",
+        "location": "Fig. 5c"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 5c"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 5c"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 5c"
+      },
+      "interpretation_limit": {
+        "value": "Aggregate-associated capacity does not identify a parent, a daughter or particle-level recovery.",
+        "location": "Fig. 5c"
+      },
+      "verification_record": "research/verification/verification-SRC-021.md"
+    },
+    {
+      "id": "OBS-356",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Bulk solids and settling index in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "unit": {
+        "value": "Mixed liquor and settled granular sludge samples.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "MLSS and SVI₃₀ are plotted over four successive stages. The primary text reports baseline MLSS 4.48 ± 0.03 g/L and SVI₃₀ 22.34 ± 0.13 mL/g. SVI₃₀ rises late in the experiment. Exact baseline uncertainties are reported in the Results and could not be independently read from the chart.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "timing": {
+        "value": "Repeated sample dates over approximately 30 days, separated into four operational stages.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "comparator": {
+        "value": "Successive stages I–IV in the operation.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "time_series": {
+        "value": "Repeated sample dates over approximately 30 days, separated into four operational stages.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      },
+      "interpretation_limit": {
+        "value": "Sampling frequency and error bars do not determine the number of independent reactors.",
+        "location": "Fig. 1a; Results, Properties of ABGS"
+      }
+    },
+    {
+      "id": "OBS-357",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Settling rate in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 1b"
+      },
+      "unit": {
+        "value": "Settling-rate measurements by salinity.",
+        "location": "Fig. 1b"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 1b"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Box plots show the highest central settling rate at 3% and a lower central value at 5% (m/h).",
+        "location": "Fig. 1b"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1b"
+      },
+      "comparator": {
+        "value": "Four salinity groups.",
+        "location": "Fig. 1b"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 1b"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1b"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 1b"
+      },
+      "interpretation_limit": {
+        "value": "Particle matching, individual test geometry and replicate counts were unavailable.",
+        "location": "Fig. 1b"
+      }
+    },
+    {
+      "id": "OBS-358",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Surface charge in the mature algal–bacterial sludge campaign.",
+        "location": "Figs. 1d and 5b"
+      },
+      "unit": {
+        "value": "Granular sludge samples before and after EPS extraction.",
+        "location": "Figs. 1d and 5b"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Figs. 1d and 5b"
+      },
+      "breakup": {
+        "value": "Deliberate EPS extraction changes the granular material. No observed dated split into identifiable daughters.",
+        "location": "Figs. 1d and 5b"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragments.",
+        "location": "Figs. 1d and 5b"
+      },
+      "function": {
+        "value": "Zeta potential (mV) is negative. At each salinity the −TB-EPS group is more negative than the control.",
+        "location": "Figs. 1d and 5b"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Figs. 1d and 5b"
+      },
+      "comparator": {
+        "value": "Four salinities and control versus −LB-EPS or −TB-EPS.",
+        "location": "Figs. 1d and 5b"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Figs. 1d and 5b"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Figs. 1d and 5b"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Figs. 1d and 5b"
+      },
+      "interpretation_limit": {
+        "value": "Charge is a physicochemical correlate. Figs. 1d and 5b may share the same control data.",
+        "location": "Figs. 1d and 5b"
+      }
+    },
+    {
+      "id": "OBS-359",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Surface hydrophobicity in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 5d"
+      },
+      "unit": {
+        "value": "Bulk control and extracted sludge.",
+        "location": "Fig. 5d"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 5d"
+      },
+      "breakup": {
+        "value": "Deliberate EPS extraction changes the granular material. No observed dated split into identifiable daughters.",
+        "location": "Fig. 5d"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragments.",
+        "location": "Fig. 5d"
+      },
+      "function": {
+        "value": "Relative hydrophobicity (%) is lower after tightly bound EPS removal than in control sludge.",
+        "location": "Fig. 5d"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 5d"
+      },
+      "comparator": {
+        "value": "Control, −LB-EPS and −TB-EPS by salinity.",
+        "location": "Fig. 5d"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 5d"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 5d"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 5d"
+      },
+      "interpretation_limit": {
+        "value": "Surface response does not isolate a particular bond or quantify its contribution to mechanical strength.",
+        "location": "Fig. 5d"
+      }
+    },
+    {
+      "id": "OBS-360",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Phototroph pigments in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 1e"
+      },
+      "unit": {
+        "value": "Biomass-normalised chlorophyll in sludge.",
+        "location": "Fig. 1e"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 1e"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Stacked bars show chlorophyll a and b (mg/g MLSS). The chlorophyll a/b ratio on the second axis falls over the salinity conditions.",
+        "location": "Fig. 1e"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1e"
+      },
+      "comparator": {
+        "value": "Four salinity groups.",
+        "location": "Fig. 1e"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 1e"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1e"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 1e"
+      },
+      "interpretation_limit": {
+        "value": "Pigment concentration is distinct from oxygen flux and viability of an individual granule.",
+        "location": "Fig. 1e"
+      }
+    },
+    {
+      "id": "OBS-361",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Rheological moduli in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "unit": {
+        "value": "Sludge under an imposed rheological sweep, with and without polymer extraction.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "breakup": {
+        "value": "Deliberate EPS extraction changes the granular material. No observed dated split into identifiable daughters.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragments.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "function": {
+        "value": "Storage and loss moduli (kPa) vary along the horizontal sweep. Each S2 panel compares extraction groups within one salinity.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "comparator": {
+        "value": "0%, 1%, 3%, 5% and control versus EPS-depleted sludge.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      },
+      "interpretation_limit": {
+        "value": "Fig. 1f and S2e–h print shear stress (%) on the horizontal axis. Preserve the printed label and its dimensional uncertainty pending full methods. Sweeps do not track fragments.",
+        "location": "Fig. 1f; Fig. S2e–h"
+      }
+    },
+    {
+      "id": "OBS-362",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Extracellular polymer composition in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "unit": {
+        "value": "Separated matrix fractions, concentrations normalised to MLSS.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Protein and polysaccharide concentrations (mg/g MLSS) and PN/PS ratios differ across salinities. The two panels have different absolute scales.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "comparator": {
+        "value": "Four salinities in each fraction.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 2a–b; publisher abstract"
+      },
+      "interpretation_limit": {
+        "value": "The panels lack printed fraction names within the graphic. Their mapping to loosely/tightly bound EPS needs the full caption.",
+        "location": "Fig. 2a–b; publisher abstract"
+      }
+    },
+    {
+      "id": "OBS-363",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Infrared spectra of separated EPS in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 3a–f"
+      },
+      "unit": {
+        "value": "Extracted loosely and tightly bound EPS.",
+        "location": "Fig. 3a–f"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 3a–f"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Spectra vary across salinities, with labelled bond regions and two-dimensional correlation maps for each fraction.",
+        "location": "Fig. 3a–f"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 3a–f"
+      },
+      "comparator": {
+        "value": "Loosely versus tightly bound EPS, four salinities.",
+        "location": "Fig. 3a–f"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 3a–f"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 3a–f"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 3a–f"
+      },
+      "interpretation_limit": {
+        "value": "Band assignment and intensity are chemical proxies; the maps have different colour scales.",
+        "location": "Fig. 3a–f"
+      }
+    },
+    {
+      "id": "OBS-364",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Protein secondary structure and hydrogen bonding in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "unit": {
+        "value": "Extracted EPS from each salinity group.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "The table gives fitted fractions and ratios. At 1% salinity the α-helix/(β-sheet + random coil) ratio is 0.40 for loosely bound EPS and 0.62 for tightly bound EPS. Hydrogen-bond assignments have separate percentage columns.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "comparator": {
+        "value": "Within and between loosely and tightly bound EPS across salinities.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. 4a–h and Table S2"
+      },
+      "interpretation_limit": {
+        "value": "Values are spectral estimates. They do not measure bond counts or intact-particle strength directly.",
+        "location": "Fig. 4a–h and Table S2"
+      }
+    },
+    {
+      "id": "OBS-365",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "EPS fluorescence in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "unit": {
+        "value": "Isolated loosely and tightly bound polymer fractions.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "Excitation–emission maps and relative fluorescence-component contributions vary by salinity and fraction.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "comparator": {
+        "value": "Four salinities per fraction.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. S1a–h,o–p"
+      },
+      "interpretation_limit": {
+        "value": "Assignments are spectral component classes. The two map rows have different intensity scales.",
+        "location": "Fig. S1a–h,o–p"
+      }
+    },
+    {
+      "id": "OBS-366",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Adhesion of EPS isolates in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "unit": {
+        "value": "Adhesion test on extracted EPS, using sensor frequency and dissipation shifts.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "breakup": {
+        "value": "not applicable"
+      },
+      "fragment_identity": {
+        "value": "not applicable"
+      },
+      "function": {
+        "value": "The authors describe an approximate frequency change from −10 Hz at 0% to −45 Hz at 1% for tightly bound EPS. S1i,j,l,m show instrument response over seconds; k,n compare dissipation and frequency shifts. The abstract does not assign these two approximate shifts to a common exact sampling time.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "timing": {
+        "value": "Instrument course over hundreds of seconds, distinct from elapsed reactor time.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "comparator": {
+        "value": "Four salinities for each polymer fraction.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "time_series": {
+        "value": "Instrument course over hundreds of seconds, distinct from elapsed reactor time.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. S1i–n and publisher abstract"
+      },
+      "interpretation_limit": {
+        "value": "The assay clock is sensor time. Adsorption to a sensor cannot be treated as an individual granule tensile measurement.",
+        "location": "Fig. S1i–n and publisher abstract"
+      }
+    },
+    {
+      "id": "OBS-367",
+      "study": "STU-060",
+      "publication": "SRC-021",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Modelled interparticle interaction energy in the mature algal–bacterial sludge campaign.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "unit": {
+        "value": "Interaction-energy calculations parameterised by sludge condition.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "parent_tracking": {
+        "value": "No persistent granule identifier or before/after specimen crosswalk.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "breakup": {
+        "value": "Deliberate EPS extraction changes the granular material. No observed dated split into identifiable daughters.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "fragment_identity": {
+        "value": "No individually identified fragments.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "function": {
+        "value": "Each panel shows calculated potential against separation for control and EPS-depleted material at one salinity. Fig. 6 summarises the proposed mechanism.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "timing": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "comparator": {
+        "value": "Control and two extraction groups within each salinity.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "data": {
+        "value": "Original plotted assay results. Numerical values from the figure are approximate unless printed in the panel, article or table.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "time_series": {
+        "value": "Salinity-stage or fraction comparison. Exact sampling date and aliquot correspondence unavailable.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "within_parent": {
+        "value": "No retained-versus-rearranged portions of one known parent.",
+        "location": "Fig. S2a–d; Fig. 6"
+      },
+      "interpretation_limit": {
+        "value": "Derived contextual result only. Separation is a model coordinate; Fig. 6 depicts no observed splitting event.",
+        "location": "Fig. S2a–d; Fig. 6"
+      }
+    }
+  ]
+}

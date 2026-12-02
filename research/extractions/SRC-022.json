@@ -1,0 +1,715 @@
+{
+  "publications": [
+    {
+      "id": "SRC-022",
+      "candidate": "CAN-103",
+      "status": "approved",
+      "related_publications": [],
+      "citation": "Yu S, Hao T, Peng X, Xu Y, Fang L, Peng L (2025). Strategies for granule formation of mixed purple phototrophic bacteria culture in a photo-sequencing batch reactor. Journal of Environmental Management 392, 126741.",
+      "canonical_url": "https://doi.org/10.1016/j.jenvman.2025.126741",
+      "pmid": "40737872",
+      "version": "Journal version of record.",
+      "first_public_publication_date_located": "2025-07-29",
+      "peer_review": "peer-reviewed research article",
+      "language": "English",
+      "access": "Inspected the five publisher main figures, supplementary Figs. S1–S5, captions and Text S1, and the published abstract. The publisher PDF returned HTTP 403. Full methods, main captions and any main-text tables were inaccessible. The supplement contains no data table.",
+      "data_reuse": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+      "extractor": "reviewer A",
+      "s1": [
+        "**Start.** Day 0 shows diffuse material in the dish and a population dominated by smaller size classes compared with day 298 (Figs. 2a and S4). Identity of the inoculum particles across the run is unresolved.",
+        "**Formation.** Larger bodies appear in later dishes alongside greater volume in large size classes. Selection, differential retention and assembly can all contribute to this population change (Figs. 1b–c and 2a).",
+        "**Cohesion.** Selected SEM fields show surface architecture. EPS is measured in bulk, and settling changes across stages. The inspected panels do not give a rupture force or a direct adhesion measurement for a tracked body (Figs. 1d, 2b–c, 3 and S2).",
+        "**Persistence.** The population contains large particles late in cultivation. Dated samples document repeated occurrence. A persistent individual cannot be identified across dates (Figs. 1b–c, 2a and S4).",
+        "**Breakup.** Size percentiles fluctuate, including after stage boundaries, but neither an observed split nor a parent-to-fragment history is reported in the accessible figures.",
+        "**Discrimination.** Link an identified parent to an observed separation, record baseline activity, and compare retained and rearranged portions with matched material under the same exposure. Parent-linked size and direct functional trajectories would distinguish persistence from reassembly."
+      ],
+      "verification": {
+        "reviewer": "coordinator",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-022.md",
+        "evidence_locations": [
+          "Main Figs. 1–5 and supplement Figs. S1–S5, with direct morphology, size and settling in 1, 2 and S4."
+        ]
+      }
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-061",
+      "publications": [
+        "SRC-022"
+      ],
+      "title": "Six-stage cultivation of mixed purple phototrophic bacterial granules",
+      "system": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "CAN-103 and CAN-1740 identify the same publication (PMID 40737872). STU-061 follows six operating stages of a photo-sequencing batch reactor. The stages are successive exposures. Fig. S1 shows one reactor design. Independent reactor replication is unresolved. The ion-addition assays in Fig. S2 have treatment-level results but their stock, collection date, vessel assignments and correspondence to particles in the long run were unavailable."
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-368",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Sampled particle population. D10, D50 and D90 in µm and fraction of particle volume in designated size classes (%).",
+        "location": "Fig. 1b–c and supplementary Fig. S4a–b"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "The late distribution is shifted toward larger particles. The abstract reports optimized D50 of 255.48 µm and D90 of 533.19 and 896.88 µm at the two cited upflow conditions. Fig. 1c reports <10, >200 and >1000 µm. The >1000 class overlaps >200 and these bars cannot be summed.",
+        "location": "Fig. 1b–c and supplementary Fig. S4a–b"
+      },
+      "timing": {
+        "value": "Dated points in Fig. 1b. Fig. 1c labels days 0, 23, 57, 98, 162, 243 and 298. Fig. S4 compares day 0 and day 298.",
+        "location": "Fig. 1b–c and supplementary Fig. S4a–b"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 1b–c and supplementary Fig. S4a–b"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 1b–c and supplementary Fig. S4a–b"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Dated points in Fig. 1b. Fig. 1c labels days 0, 23, 57, 98, 162, 243 and 298. Fig. S4 compares day 0 and day 298.",
+        "location": "Fig. 1b–c and supplementary Fig. S4a–b"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Sequential operating changes and population sampling limit attribution. Size and appearance cannot establish persistence, breakup or lineage of an individual.",
+        "location": "Fig. 1b–c and supplementary Fig. S4a–b"
+      },
+      "verification_record": "research/verification/verification-SRC-022.md"
+    },
+    {
+      "id": "OBS-369",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Sampled material summarized in m/h. Individual versus pooled settling protocol, particle counts and independent replication unresolved.",
+        "location": "Fig. 1d"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "The series fluctuates and reaches higher values late in the run. The abstract reports 77.98 m/h for the optimized condition. This measurement is independent of the reactor's imposed upflow velocity.",
+        "location": "Fig. 1d"
+      },
+      "timing": {
+        "value": "Dated samples spanning stages I–VI. Exact dates of unlabeled symbols need source data or digitization.",
+        "location": "Fig. 1d"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 1d"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 1d"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Dated samples spanning stages I–VI. Exact dates of unlabeled symbols need source data or digitization.",
+        "location": "Fig. 1d"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Sequential operating changes and population sampling limit attribution. Size and appearance cannot establish persistence, breakup or lineage of an individual.",
+        "location": "Fig. 1d"
+      },
+      "verification_record": "research/verification/verification-SRC-022.md"
+    },
+    {
+      "id": "OBS-370",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Dish-level material at each sampling time.",
+        "location": "Fig. 2a"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Dark discrete bodies become readily visible in the later dishes. Dish photographs have no explicit particle scale. Objects are not mapped between photographs.",
+        "location": "Fig. 2a"
+      },
+      "timing": {
+        "value": "Days 0, 62, 103, 162, 242 and 298. Fig. 1c's penultimate day is 243.",
+        "location": "Fig. 2a"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 2a"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 2a"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Days 0, 62, 103, 162, 242 and 298. Fig. 1c's penultimate day is 243.",
+        "location": "Fig. 2a"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Sequential operating changes and population sampling limit attribution. Size and appearance cannot establish persistence, breakup or lineage of an individual.",
+        "location": "Fig. 2a"
+      },
+      "verification_record": "research/verification/verification-SRC-022.md"
+    },
+    {
+      "id": "OBS-371",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Selected SEM fields, each with a 10 µm scale bar.",
+        "location": "Fig. 2b–c"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Panel b shows prominent elongated surface structures and panel c shows a different, more finely textured field. A structural comparison is descriptive. Taxon identity and which field belongs to which sample require the full caption.",
+        "location": "Fig. 2b–c"
+      },
+      "timing": {
+        "value": "Panel-specific dates and preparation assignments unavailable.",
+        "location": "Fig. 2b–c"
+      },
+      "comparator": {
+        "value": "Two selected fields. Their sample identities are unavailable.",
+        "location": "Fig. 2b–c"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 2b–c"
+      },
+      "time_series": {
+        "value": "No series with interpretable elapsed time for these panels.",
+        "location": "Fig. 2b–c"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Sequential operating changes and population sampling limit attribution. Size and appearance cannot establish persistence, breakup or lineage of an individual.",
+        "location": "Fig. 2b–c"
+      },
+      "verification_record": "research/verification/verification-SRC-022.md"
+    },
+    {
+      "id": "OBS-372",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Mixed liquor per reactor sampling day.",
+        "location": "Fig. 1a"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "MLSS and MLVSS in g/L and the MLVSS/MLSS ratio describe reactor biomass across phases. Measured values include suspended material.",
+        "location": "Fig. 1a"
+      },
+      "timing": {
+        "value": "Dated points across stages I–VI.",
+        "location": "Fig. 1a"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 1a"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 1a"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Dated points across stages I–VI.",
+        "location": "Fig. 1a"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Fig. 1a"
+      }
+    },
+    {
+      "id": "OBS-373",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Sampled biomass. PS and PN in mg/g VSS and PN/PS ratio.",
+        "location": "Fig. 3"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Polymer content and its composition vary with stage, and the highest plotted PS bars occur late. These measures give no direct test of the force holding a grain together.",
+        "location": "Fig. 3"
+      },
+      "timing": {
+        "value": "Dated samples from day 0 through day 298.",
+        "location": "Fig. 3"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 3"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 3"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Dated samples from day 0 through day 298.",
+        "location": "Fig. 3"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Fig. 3"
+      }
+    },
+    {
+      "id": "OBS-374",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "PS and PN per gram of VSS in the ion-addition test.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "NaCl conditions 0, 2, 5, 7 and 10 g/L, and none, calcium chloride, magnesium chloride or both divalent salts. The highest plotted PS in the NaCl series is at 5 g/L and the combined divalent condition has the highest PN of that comparison.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "timing": {
+        "value": "Collection and assay times unavailable.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "comparator": {
+        "value": "Ion-addition groups against zero NaCl or no added divalent salts.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "time_series": {
+        "value": "No series with interpretable elapsed time for these panels.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Supplementary Fig. S2a–b"
+      }
+    },
+    {
+      "id": "OBS-375",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Biomass yield by condition, g VSS/g COD.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Yield markers on the right axes compare the same salt conditions. The combined divalent treatment has the highest plotted yield in panel b. No yield measurement is linked to an individual granule.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "timing": {
+        "value": "Collection and assay times unavailable.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "comparator": {
+        "value": "Ion-addition groups against zero NaCl or no added divalent salts.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "time_series": {
+        "value": "No series with interpretable elapsed time for these panels.",
+        "location": "Supplementary Fig. S2a–b"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Supplementary Fig. S2a–b"
+      }
+    },
+    {
+      "id": "OBS-376",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Stage-level genus abundance profiles (%) and PCoA point per stage.",
+        "location": "Fig. 4 and supplementary Fig. S5"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Rhodobacter and Psychrobacter are prominent in stages V–VI. Supplementary ordination separates V and VI from earlier stages on coordinate 1. Sampling and sequencing do not establish which granule harbored a taxon.",
+        "location": "Fig. 4 and supplementary Fig. S5"
+      },
+      "timing": {
+        "value": "Stages I–VI. Within-stage collection dates unavailable.",
+        "location": "Fig. 4 and supplementary Fig. S5"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 4 and supplementary Fig. S5"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 4 and supplementary Fig. S5"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Stages I–VI. Within-stage collection dates unavailable.",
+        "location": "Fig. 4 and supplementary Fig. S5"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Fig. 4 and supplementary Fig. S5"
+      }
+    },
+    {
+      "id": "OBS-377",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Influent/effluent COD in mg/L and COD removal (%).",
+        "location": "Fig. 5a"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "COD removal varies through the reactor run. The abstract reports 84.41% and 0.75 kg COD/m³/d under the cited optimized conditions.",
+        "location": "Fig. 5a"
+      },
+      "timing": {
+        "value": "Dated points across six operating phases.",
+        "location": "Fig. 5a"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 5a"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 5a"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Dated points across six operating phases.",
+        "location": "Fig. 5a"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Fig. 5a"
+      }
+    },
+    {
+      "id": "OBS-378",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Biomass-normalized pigment measures, mg/g VSS.",
+        "location": "Fig. 5b"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Stacked carotenoid and Bacteriphyll (label as printed) bars vary across stages. Pigment content is a concentration, with no direct per-body photosynthetic rate.",
+        "location": "Fig. 5b"
+      },
+      "timing": {
+        "value": "Dated samples from day 0 through day 298.",
+        "location": "Fig. 5b"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 5b"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 5b"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Dated samples from day 0 through day 298.",
+        "location": "Fig. 5b"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Fig. 5b"
+      }
+    },
+    {
+      "id": "OBS-379",
+      "study": "STU-061",
+      "publication": "SRC-022",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Anoxygenic phototrophic granular biomass in a mixed purple phototrophic bacterial culture.",
+        "location": "Fig. 2a and supplementary Fig. S1"
+      },
+      "unit": {
+        "value": "Protein in mg/g VSS, plotted on the right axis.",
+        "location": "Fig. 5b"
+      },
+      "parent_tracking": {
+        "value": "The run can be followed across dates. No individual body is indexed between samples.",
+        "location": "Fig. 2a"
+      },
+      "breakup": {
+        "value": "Not reported as an observed separation in the accessible material.",
+        "location": "Figs. 1b–c and 2a"
+      },
+      "fragment_identity": {
+        "value": "No parent-to-fragment map reported.",
+        "location": "Fig. 2a"
+      },
+      "function": {
+        "value": "Protein concentration varies across the operating stages. Sample correspondence to photographed granules and independent replication are unresolved.",
+        "location": "Fig. 5b"
+      },
+      "timing": {
+        "value": "Dated samples from day 0 through day 298.",
+        "location": "Fig. 5b"
+      },
+      "comparator": {
+        "value": "Within-run samples or stages. No independently replicated matched-parent treatment shown.",
+        "location": "Fig. 5b"
+      },
+      "data": {
+        "value": "The publisher supplies figure images and an illustrated DOCX. Plotted numerical series can be digitized approximately where axes and timings are resolved. No raw particle records, numerical export, sample manifest, repository accession or data-reuse licence was established from the inspected evidence.",
+        "location": "Fig. 5b"
+      },
+      "time_series": {
+        "value": "Population or reactor series only. Dated samples from day 0 through day 298.",
+        "location": "Fig. 5b"
+      },
+      "within_parent": {
+        "value": "No mapped retained and rearranged portions of one parent.",
+        "location": "Figs. 1 and 2"
+      },
+      "interpretation_limit": {
+        "value": "Bulk material or reactor chemistry. Does not report recovery of a granule or directly demonstrate adhesion.",
+        "location": "Fig. 5b"
+      }
+    }
+  ]
+}

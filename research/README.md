@@ -9,7 +9,7 @@
 | [SRC-005](SRC-005.md) | Size-fraction structure and oxygen estimates; version-qualified verification |
 | [SRC-006](SRC-006.md) | Aerobic-seed conversion, granule morphology, size and settling |
 | [SRC-007](SRC-007.md) | Verified supplemental morphology and settling observations |
-| [SRC-008](SRC-008.md) | Cryoconite extraction withheld pending original figure/supplement inspection |
+| [SRC-008](SRC-008.md) | Cryoconite microscopy, redox profiles and size-fraction observations in the recovered article and supplement |
 | [SRC-009](SRC-009.md) | Isotope incorporation in collected colonies |
 | [SRC-010](SRC-010.md) | Treatment effects on suspension transmittance in Table 1 |
 | [SRC-011](SRC-011.md) | Oxygen profiles in granular samples from reactors |
@@ -21,10 +21,10 @@
 | [SRC-017](SRC-017.md) | Microscopy of Chlorella-containing granules |
 | [SRC-018](SRC-018.md) | Granule size and morphology across nitrogen sources |
 | [SRC-019](SRC-019.md) | Granule shape and size across stirring conditions |
-| [SRC-020](SRC-020.md) | Diurnal organic matter processing by microalgal–bacterial granules. Extraction pending |
-| [SRC-021](SRC-021.md) | Extracellular polymers of algal–bacterial granules under salinity stress. Extraction pending |
-| [SRC-022](SRC-022.md) | Granule formation in mixed purple phototrophic bacteria. Extraction pending |
-| [SRC-023](SRC-023.md) | Microbial community composition and treatment performance in algal–bacterial granules. Extraction pending |
+| [SRC-020](SRC-020.md) | Diurnal organic matter processing by microalgal–bacterial granules |
+| [SRC-021](SRC-021.md) | Extracellular polymers of algal–bacterial granules under salinity stress |
+| [SRC-022](SRC-022.md) | Granule formation in mixed purple phototrophic bacteria |
+| [SRC-023](SRC-023.md) | Microbial community composition and treatment performance in algal–bacterial granules |
 | [CLM-001](CLM-001.md) | Verdicts on shape, function and fragment recovery |
 | [Q-001](Q-001.md) | Missing parent–fragment comparison |
 | [DEC-001](DEC-001.md) | Pairing unit and recovery scoring |

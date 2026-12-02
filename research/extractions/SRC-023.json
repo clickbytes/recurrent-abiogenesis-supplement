@@ -1,0 +1,327 @@
+{
+  "publications": [
+    {
+      "id": "SRC-023",
+      "candidate": "CAN-104",
+      "status": "approved",
+      "citation": "Liu et al. (2025), *An artificial intelligence modeling framework based on microbial community structure prediction enhances the pollutant removal efficiency of the algae-bacteria granular sludge system*. Journal of Environmental Management 392, 126648.",
+      "canonical_url": "https://doi.org/10.1016/j.jenvman.2025.126648",
+      "related_publications": [],
+      "pmid": "40716373",
+      "language": "English",
+      "peer_review": "peer-reviewed journal article",
+      "version": "Journal version of record and publisher supplementary PDF. Related submitted version SSRN 5233411.",
+      "first_public_publication_date_located": "2025-04-28 (SSRN posting)",
+      "extractor": "coordinator",
+      "s1": [
+        "Start. Previously cultivated granular sludge from the authors’ group seeded the reactors (Text S1, p. 2). The starting stock's links to earlier publications remain unresolved.",
+        "Formation. Granules were already present at inoculation. The first month of monitored operation captures size changes at the reactor level (Table S9).",
+        "Cohesion. Mean or representative granule size and a bulk settling index are tabulated. An independent cohesion challenge or mechanical strength measurement was not identified (Tables S1 and S9). The definition of size does not specify the summary statistic.",
+        "Persistence. Table S9 follows the numbered reactors on days 1, 11 and 31. Individual particles lack identifiers.",
+        "Breakup. No documented parent-to-fragment sequence or scheduled fragmentation comparison was identified in the inspected supplement.",
+        "Function and recovery. Each reactor has cycle-level removal measurements. Neither those endpoints nor predictions compare retained and rearranged fragments of one measured parent (Tables S1 and S9)."
+      ],
+      "access": "Publisher supplementary PDF, with numerical Table S9. The submitted version was identified by metadata.",
+      "data_reuse": "Numerical operating records appear in the supplement. No redistribution of the table or independent particle data is included.",
+      "verification": {
+        "reviewer": "reviewer B",
+        "date": "2026-12-02",
+        "record": "research/verification/verification-SRC-023.md",
+        "evidence_locations": [
+          "Tables S1 and S9, Texts S1–S3, Figs. 1–2 and SSRN posting."
+        ]
+      }
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-062",
+      "publications": [
+        "SRC-023"
+      ],
+      "title": "Nine-reactor granular sludge operating series",
+      "system": "Previously cultivated algal–bacterial granular sludge in nine photo-sequencing batch reactors.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "Repeated reactor observations over the first month. A relationship to the authors’ earlier stock and trial data remains unresolved. Predictive training and test samples do not increase the number of reactors."
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-381",
+      "publication": "SRC-023",
+      "study": "STU-062",
+      "stage": "v0.3",
+      "status": "approved",
+      "system": {
+        "value": "Previously cultivated algal–bacterial granular sludge in nine photo-sequencing batch reactors.",
+        "location": "Text S1"
+      },
+      "unit": {
+        "value": "Reactor and sampling day. The table identifies nine reactors and three sampling days each. Independent biological replicate counts within a reactor are unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "parent_tracking": {
+        "value": "Reactor identity retained across samples. Individual body identity was unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "breakup": {
+        "value": "No controlled fragmentation event identified.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "fragment_identity": {
+        "value": "Unresolved. No fragments were assigned to identified parents.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "function": {
+        "value": "Granule size in µm. For reactor 1 the reported sizes at days 1, 11 and 31 are 381.20, 451.12 and 475.00 µm. Particle count and choice of summary statistic are unspecified.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "timing": {
+        "value": "First month, days 1, 11 and 31.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "comparator": {
+        "value": "Earlier and later samples from each numbered reactor. Operating conditions vary across reactors.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "data": {
+        "value": "Published numerical reactor by day table. Original particle measurements and individual identifiers unresolved.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "time_series": {
+        "value": "Three reactor observations with known day labels. No parent-level trajectory.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "within_parent": {
+        "value": "No paired retained versus reorganised fragments.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "interpretation_limit": {
+        "value": "Describes population-level size.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "verification_record": "research/verification/verification-SRC-023.md"
+    },
+    {
+      "id": "OBS-382",
+      "publication": "SRC-023",
+      "study": "STU-062",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Previously cultivated algal–bacterial granular sludge in nine photo-sequencing batch reactors.",
+        "location": "Text S1"
+      },
+      "unit": {
+        "value": "Reactor and sampling day. The table identifies nine reactors and three sampling days each. Independent biological replicate counts within a reactor are unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "parent_tracking": {
+        "value": "Reactor identity retained across samples. Individual body identity was unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "breakup": {
+        "value": "No controlled fragmentation event identified.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "fragment_identity": {
+        "value": "Unresolved. No fragments were assigned to identified parents.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "function": {
+        "value": "Table S1 defines SVI30 (mL/g) for sludge in the reactors and MLSS (g/L) for feed water. Table S9 lists both by reactor and day. The sampled compartments differ in the authors’ definitions.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "timing": {
+        "value": "First month, days 1, 11 and 31.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "comparator": {
+        "value": "Earlier and later samples from each numbered reactor. Operating conditions vary across reactors.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "data": {
+        "value": "Published numerical reactor by day table. Original particle measurements and individual identifiers unresolved.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "time_series": {
+        "value": "Three reactor observations with known day labels. No parent-level trajectory.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "within_parent": {
+        "value": "No paired retained versus reorganised fragments.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "interpretation_limit": {
+        "value": "Bulk reactor context. These data cannot establish individual-granule performance or functional recovery.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      }
+    },
+    {
+      "id": "OBS-383",
+      "publication": "SRC-023",
+      "study": "STU-062",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Previously cultivated algal–bacterial granular sludge in nine photo-sequencing batch reactors.",
+        "location": "Text S1"
+      },
+      "unit": {
+        "value": "Reactor and sampling day. The table identifies nine reactors and three sampling days each. Independent biological replicate counts within a reactor are unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "parent_tracking": {
+        "value": "Reactor identity retained across samples. Individual body identity was unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "breakup": {
+        "value": "No controlled fragmentation event identified.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "fragment_identity": {
+        "value": "Unresolved. No fragments were assigned to identified parents.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "function": {
+        "value": "Chlorophyll a and b are sludge pigment measurements. Table S1 defines Ya and Yb separately although their printed units both refer to chlorophyll b.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "timing": {
+        "value": "First month, days 1, 11 and 31.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "comparator": {
+        "value": "Earlier and later samples from each numbered reactor. Operating conditions vary across reactors.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "data": {
+        "value": "Published numerical reactor by day table. Original particle measurements and individual identifiers unresolved.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "time_series": {
+        "value": "Three reactor observations with known day labels. No parent-level trajectory.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "within_parent": {
+        "value": "No paired retained versus reorganised fragments.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "interpretation_limit": {
+        "value": "Bulk reactor context. These data cannot establish individual-granule performance or functional recovery.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      }
+    },
+    {
+      "id": "OBS-384",
+      "publication": "SRC-023",
+      "study": "STU-062",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Previously cultivated algal–bacterial granular sludge in nine photo-sequencing batch reactors.",
+        "location": "Text S1"
+      },
+      "unit": {
+        "value": "Reactor and sampling day. The table identifies nine reactors and three sampling days each. Independent biological replicate counts within a reactor are unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "parent_tracking": {
+        "value": "Reactor identity retained across samples. Individual body identity was unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "breakup": {
+        "value": "No controlled fragmentation event identified.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "fragment_identity": {
+        "value": "Unresolved. No fragments were assigned to identified parents.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "function": {
+        "value": "Sequence-derived community indicators include richness, proportions and dominant taxa. Their sampling unit is sludge from a reactor (Text S3).",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "timing": {
+        "value": "First month, days 1, 11 and 31.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "comparator": {
+        "value": "Earlier and later samples from each numbered reactor. Operating conditions vary across reactors.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "data": {
+        "value": "Published numerical reactor by day table. Original particle measurements and individual identifiers unresolved.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "time_series": {
+        "value": "Three reactor observations with known day labels. No parent-level trajectory.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "within_parent": {
+        "value": "No paired retained versus reorganised fragments.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "interpretation_limit": {
+        "value": "Bulk reactor context. These data cannot establish individual-granule performance or functional recovery.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      }
+    },
+    {
+      "id": "OBS-385",
+      "publication": "SRC-023",
+      "study": "STU-062",
+      "stage": "v0.3",
+      "status": "contextual",
+      "system": {
+        "value": "Previously cultivated algal–bacterial granular sludge in nine photo-sequencing batch reactors.",
+        "location": "Text S1"
+      },
+      "unit": {
+        "value": "Reactor and sampling day. The table identifies nine reactors and three sampling days each. Independent biological replicate counts within a reactor are unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "parent_tracking": {
+        "value": "Reactor identity retained across samples. Individual body identity was unavailable.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "breakup": {
+        "value": "No controlled fragmentation event identified.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "fragment_identity": {
+        "value": "Unresolved. No fragments were assigned to identified parents.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "function": {
+        "value": "COD, total nitrogen and total phosphorus removal are expressed as percentages for a reactor cycle. These operating observations can be compared within a reactor over time. Model forecasts are separate.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "timing": {
+        "value": "First month, days 1, 11 and 31.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "comparator": {
+        "value": "Earlier and later samples from each numbered reactor. Operating conditions vary across reactors.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "data": {
+        "value": "Published numerical reactor by day table. Original particle measurements and individual identifiers unresolved.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "time_series": {
+        "value": "Three reactor observations with known day labels. No parent-level trajectory.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "within_parent": {
+        "value": "No paired retained versus reorganised fragments.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      },
+      "interpretation_limit": {
+        "value": "Bulk reactor context. These data cannot establish individual-granule performance or functional recovery.",
+        "location": "Supplementary Table S9, pp. 29–30, with variable definitions in Table S1, p. 21"
+      }
+    }
+  ]
+}

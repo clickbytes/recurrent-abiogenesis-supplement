@@ -1,0 +1,27 @@
+# SRC-021 · Independent verification of granular sludge under salinity stress
+
+Reviewer A, 2026-12-02. I opened the journal figure images, the two original supplementary images and the native tables. I saved my panel-level assessment before opening reviewer C's card and extraction. One publication and one staged experiment are supported. The same candidate is indexed as CAN-101 and CAN-1713. [Publication](https://doi.org/10.1016/j.biortech.2025.132754) · [Supplement](https://ars.els-cdn.com/content/image/1-s2.0-S0960852425007205-mmc1.docx)
+
+| Series | Decision | Independent check |
+| --- | --- | --- |
+| OBS-353 | approved | Fig. 1c reports five size bins and a marker for mean diameter. The >850 µm fraction is labelled 26%, 16%, 11% and 8% at 0%, 1%, 3% and 5% salinity. Mean particle size decreases across the four samples. The changing population has no specimen identities. |
+| OBS-354 | approved | Fig. 5a compares a sample-level mechanical-strength percentage. At each salinity control exceeds −LB-EPS, which exceeds −TB-EPS. Forces or break points for individual particles cannot be recovered. |
+| OBS-355 | approved | Fig. 5c shows the same ordering for flocculation capacity (%). The unit is a tested sludge suspension. Neither a dated split nor reassembly of a particular granule is shown. |
+| OBS-356 | contextual | Fig. 1a plots MLSS (g/L) and SVI₃₀ (mL/g) across four stages over roughly 30 days. Late SVI rises. The plotted baseline is compatible with the card's rounded scale. The exact baseline values and their ± terms attributed to main Results were unavailable for independent text-level confirmation. |
+| OBS-357 | contextual | Fig. 1b provides settling rate in m/h for four salinities. The central value is highest at 3% and lower at 5%. The graphic gives no particle-to-test mapping or independent-reactor count. |
+| OBS-358 | contextual | Fig. 1d reports bulk zeta potential in mV. Fig. 5b shows more negative values after tightly bound EPS removal than in control at each salinity. Independence of the control series across these figures is unresolved. |
+| OBS-359 | contextual | Fig. 5d plots relative hydrophobicity (%) in control and extracted samples. Tightly bound EPS removal has the lowest point estimate at each salinity. The measure alone does not quantify a bond strength. |
+| OBS-360 | contextual | Fig. 1e shows pigment content in mg/g MLSS. A separate chlorophyll a/b ratio on the right axis declines across salinities. These are biomass measures. |
+| OBS-361 | contextual | Fig. 1f and supplementary Fig. S2e–h plot storage and loss moduli in kPa under an imposed sweep. The printed horizontal label gives shear stress in percent. Preserve that dimensional ambiguity and distinguish this test coordinate from elapsed reactor time. |
+| OBS-362 | contextual | Fig. 2a–b gives PS and PN in mg/g MLSS and PN/PS on a second axis. The graphic itself does not identify which panel represents each polymer fraction. A verified full caption would settle panel assignment. |
+| OBS-363 | contextual | Fig. 3a–f identifies separate LB-EPS and TB-EPS spectra and correlation maps. Colour scales differ. The measurements characterize isolated chemistry. |
+| OBS-364 | contextual | Fig. 4a–h gives fitted spectra. Native Table S2 lists secondary fractions and hydrogen-bond percentages. The reported α-helix/(β-sheet + random coil) ratio at 1% salinity is 0.40 for LB-EPS and 0.62 for TB-EPS. |
+| OBS-365 | contextual | Supplementary Fig. S1a–h plots excitation–emission profiles. Panels o and p give relative spectral component contributions (%) of the two isolated fractions. |
+| OBS-366 | contextual | Supplementary Fig. S1i–n measures sensor frequency and dissipation shifts for isolated fractions. The authors report a TB-EPS frequency shift of approximately −10 to −45 Hz between 0% and 1%. Panel l shows a time-dependent response and partial rebound. Those two values are an abstract-level comparison and should not be assigned to a precise time without raw data. |
+| OBS-367 | contextual | Supplementary Fig. S2a–d gives calculated interaction energy versus separation. Fig. 6 illustrates the proposed mechanism. Neither supplies a measured fragment trajectory. |
+
+Three direct rows are approved for population size or bulk mechanical and flocculation assays. The other twelve rows provide context. The accepted interpretation of OBS-354 and OBS-355 applies to material grouped by treatment. A within-parent comparison requires a tracked parent, time of separation, identifiable fragments and an appropriate matched treatment. The figures supply none of these. Table S1 describes the synthetic influent. [Fig. 1](https://ars.els-cdn.com/content/image/1-s2.0-S0960852425007205-gr1.jpg) · [Fig. 5](https://ars.els-cdn.com/content/image/1-s2.0-S0960852425007205-gr5.jpg)
+
+The publisher denied access to the full article PDF (HTTP 403). Exact sampling dates by salinity, error-bar definitions, independent replication, extraction-to-assay sample links and raw instrument files remain unresolved. The original supplement and the version-of-record figures support the decisions above. The journal abstract was also available through Europe PMC. Preprint figures were outside this verification and stock equivalence with SRC-023 remains unresolved. [Journal abstract](https://europepmc.org/article/MED/40456330) · [Extraction](../extractions/SRC-021.json)
+
+Signed by independent reviewer A.
