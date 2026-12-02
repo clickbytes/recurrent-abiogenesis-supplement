@@ -61,6 +61,11 @@
       "reuse": "Factual discovery/audit metadata only; no abstracts, full texts, figures or experimental datasets bundled. Provider and cited publication rights remain with their respective owners; no additional third-party licence is asserted."
     },
     {
+      "path": "data/search/v0.3/citation-batch005/seed-citation-candidates.jsonl",
+      "provenance": "Database-derived identifiers, bibliographic metadata, query definitions and retrieval audit counts. Provider, query and retrieval provenance are retained in the file and linked protocol/search records.",
+      "reuse": "Factual discovery/audit metadata only; no abstracts, full texts, figures or experimental datasets bundled. Provider and cited publication rights remain with their respective owners; no additional third-party licence is asserted."
+    },
+    {
       "path": "data/search/v0.3/manifest.json",
       "provenance": "Database-derived identifiers, bibliographic metadata, query definitions and retrieval audit counts. Provider, query and retrieval provenance are retained in the file and linked protocol/search records.",
       "reuse": "Factual discovery/audit metadata only; no abstracts, full texts, figures or experimental datasets bundled. Provider and cited publication rights remain with their respective owners; no additional third-party licence is asserted."
@@ -172,6 +177,11 @@
     },
     {
       "path": "research/citation-traversal-batch-004.md",
+      "provenance": "Repository-authored source or review synthesis; research records cite primary evidence and preserve database discovery provenance.",
+      "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
+    },
+    {
+      "path": "research/citation-traversal-batch-005.md",
       "provenance": "Repository-authored source or review synthesis; research records cite primary evidence and preserve database discovery provenance.",
       "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
     },
@@ -826,6 +836,11 @@
       "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
     },
     {
+      "path": "research/screening/TA-027-adjudication.md",
+      "provenance": "Repository-authored source or review synthesis; research records cite primary evidence and preserve database discovery provenance.",
+      "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
+    },
+    {
       "path": "research/screening/TA-027-B.md",
       "provenance": "Repository-authored source or review synthesis; research records cite primary evidence and preserve database discovery provenance.",
       "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
@@ -836,12 +851,42 @@
       "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
     },
     {
+      "path": "research/screening/TA-028-adjudication.md",
+      "provenance": "Repository-authored source or review synthesis; research records cite primary evidence and preserve database discovery provenance.",
+      "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
+    },
+    {
       "path": "research/screening/TA-028-B.md",
       "provenance": "Repository-authored source or review synthesis; research records cite primary evidence and preserve database discovery provenance.",
       "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
     },
     {
+      "path": "research/screening/TA-029-A.md",
+      "provenance": "Repository-authored source or review synthesis; research records cite primary evidence and preserve database discovery provenance.",
+      "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
+    },
+    {
+      "path": "research/screening/TA-029-adjudication.md",
+      "provenance": "Repository-authored source or review synthesis; research records cite primary evidence and preserve database discovery provenance.",
+      "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
+    },
+    {
       "path": "research/screening/TA-029-B.md",
+      "provenance": "Repository-authored source or review synthesis; research records cite primary evidence and preserve database discovery provenance.",
+      "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
+    },
+    {
+      "path": "research/screening/TA-030-A.md",
+      "provenance": "Repository-authored source or review synthesis; research records cite primary evidence and preserve database discovery provenance.",
+      "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
+    },
+    {
+      "path": "research/screening/TA-030-adjudication.md",
+      "provenance": "Repository-authored source or review synthesis; research records cite primary evidence and preserve database discovery provenance.",
+      "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
+    },
+    {
+      "path": "research/screening/TA-030-B.md",
       "provenance": "Repository-authored source or review synthesis; research records cite primary evidence and preserve database discovery provenance.",
       "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
     },
@@ -992,6 +1037,11 @@
     },
     {
       "path": "research/verification/verification-SRC-007.md",
+      "provenance": "Repository-authored source or review synthesis; research records cite primary evidence and preserve database discovery provenance.",
+      "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
+    },
+    {
+      "path": "research/verification/verification-SRC-008.md",
       "provenance": "Repository-authored source or review synthesis; research records cite primary evidence and preserve database discovery provenance.",
       "reuse": "Included in this repository publication. No additional third-party rights are granted; consult the repository owner for reuse terms."
     },
