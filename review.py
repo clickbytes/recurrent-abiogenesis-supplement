@@ -116,14 +116,20 @@ def validate(root, release=False):
         for related in record.get("related_publications", []):
             if related not in groups["publications"]:
                 raise ValueError("Unknown related publication")
-        if record["status"] not in {"pending", "approved", "awaiting_access"}:
+        if record["status"] not in {"pending", "partial", "approved", "awaiting_access"}:
             raise ValueError("Invalid publication status")
-        if record["status"] == "approved":
+        if record["status"] in {"approved", "partial"}:
             verification = record.get("verification", {})
             if not record.get("extractor") or not verification.get("reviewer") or verification["reviewer"] == record.get("extractor"):
                 raise ValueError("Source requires independent verification")
             if not verification.get("evidence_locations") or not verification.get("date"):
                 raise ValueError("Verification needs evidence locations and date")
+            if record["status"] == "partial":
+                verified = verification.get("approved_series", [])
+                approved = {r["id"] for r in data["observations"]
+                            if r["publication"] == record["id"] and r["status"] == "approved"}
+                if not approved or set(verified) != approved or not verification.get("record"):
+                    raise ValueError("Partial verification must identify exactly the approved series and report")
             if len(record.get("s1", [])) != 6 or not all(record["s1"]):
                 raise ValueError("Approved source requires all six S1 answers")
             for field in ("citation", "canonical_url", "version", "peer_review", "access", "data_reuse"):
@@ -132,6 +138,15 @@ def validate(root, release=False):
     for record in data["studies"]:
         if not record.get("publications") or any(p not in groups["publications"] for p in record["publications"]):
             raise ValueError("Study has unknown publication relationship")
+        study = record
+        visited = {study["id"]}
+        while parent := study.get("parent_study"):
+            if parent not in groups["studies"]:
+                raise ValueError(f"{study['id']} refers to unknown parent study {parent}")
+            if parent in visited:
+                raise ValueError(f"Cyclic parent study relationship for {record['id']}")
+            visited.add(parent)
+            study = groups["studies"][parent]
     context_designs = {}
     for record in data.get("context_designs", []):
         rid = record["id"]
@@ -160,7 +175,7 @@ def validate(root, release=False):
                 raise ValueError(f"{record['id']} missing {field}")
             if value["value"] not in MISSING and not value.get("location"):
                 raise ValueError(f"{record['id']} {field} lacks evidence location")
-        if record["status"] == "approved" and groups["publications"][record["publication"]]["status"] != "approved":
+        if record["status"] == "approved" and groups["publications"][record["publication"]]["status"] not in {"approved", "partial"}:
             raise ValueError("Approved evidence depends on unapproved publication")
     actual = {kind: len(data[kind]) for kind in groups}
     if data.get("counts") != actual:
@@ -214,13 +229,15 @@ def generate(root):
     root = Path(root)
     data = validate(root)
     rows = [r for r in data["observations"] if r["status"] == "approved"]
+    parents = {s["id"]: s["parent_study"] for s in data["studies"] if s.get("parent_study")}
     target = root / "data/derived"
     target.mkdir(parents=True, exist_ok=True)
     output = io.StringIO(newline="")
-    writer = csv.DictWriter(output, fieldnames=["id", "study", "publication", "stage", *FIELDS], lineterminator="\n")
+    writer = csv.DictWriter(output, fieldnames=["id", "study", "publication", "stage", *FIELDS, "parent_study"], lineterminator="\n")
     writer.writeheader()
     for record in rows:
         writer.writerow({**{k: record[k] for k in ("id", "study", "publication", "stage")},
+                         "parent_study": parents.get(record["study"], ""),
                          **{k: record[k]["value"] + (" [" + record[k]["location"] + "]" if record[k].get("location") else "") for k in FIELDS}})
     (target / "evidence.csv").write_text(output.getvalue(), encoding="utf-8", newline="\n")
     summary = {**data["counts"], "approved_publications": sum(p["status"] == "approved" for p in data["publications"]),
@@ -241,6 +258,13 @@ def generate(root):
               f"Of {summary['observations']} observation records, {len(rows)} are approved, "
               f"{summary['contextual_records']} are contextual and {summary['pending_observation_series']} await verification.",
               "", "Each row is one approved observation series.", ""]
+    nested = sorted({(r["study"], parents[r["study"]]) for r in rows if r["study"] in parents})
+    if nested:
+        tables += ["### Assays within the same study", "",
+                   "| Assay | Parent study |", "| --- | --- |"]
+        tables.extend(f"| {assay} | {parent} |" for assay, parent in nested)
+        tables += ["", "Each listed assay uses material from its parent study. "
+                   "The CSV records the link in the parent_study column.", ""]
     for title, columns in (("System and observation unit", ("system", "unit")),
                            ("Parent and breakup", ("parent_tracking", "breakup")),
                            ("Fragment identity", ("fragment_identity",)),

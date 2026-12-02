@@ -53,6 +53,23 @@ class ReviewTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "reconcile"):
             review.validate(self.root)
 
+    def test_partial_source_only_contributes_independently_verified_series(self):
+        self.observation()
+        publication = self.data["publications"][0]
+        publication.update(status="partial", extractor="B", s1=["answer"] * 6,
+                           citation="Paper", canonical_url="https://example.org/paper",
+                           version="published", peer_review="reviewed", access="partial", data_reuse="unclear",
+                           verification={"reviewer": "A", "date": "2026-12-02", "record": "report",
+                                         "evidence_locations": ["Table 1"], "approved_series": ["OBS-001"]})
+        self.data["observations"][0]["status"] = "approved"
+        self.save()
+        summary = review.generate(self.root)
+        self.assertEqual((summary["approved_publications"], summary["approved_observation_series"]), (0, 1))
+        publication["verification"]["approved_series"] = ["OBS-002"]
+        self.save()
+        with self.assertRaisesRegex(ValueError, "exactly the approved series"):
+            review.validate(self.root)
+
     def test_citation_import_reconciles_row_and_lookup(self):
         lookup = {"seed": "SRC-001", "direction": "backward", "service": "Crossref REST"}
         self.data["publication_cutoff"] = "2026-12-02"
@@ -86,6 +103,23 @@ class ReviewTests(unittest.TestCase):
         self.data["observations"][0]["breakup"] = {"value": "observed"}
         self.save()
         with self.assertRaisesRegex(ValueError, "evidence location"):
+            review.validate(self.root)
+
+    def test_nested_assay_requires_an_acyclic_parent_link(self):
+        self.observation()
+        nested = {"id": "STU-002", "publications": ["SRC-001"], "parent_study": "STU-001"}
+        self.data["studies"].append(nested)
+        self.data["counts"]["studies"] = 2
+        self.save()
+        review.validate(self.root)
+        nested["parent_study"] = "STU-003"
+        self.save()
+        with self.assertRaisesRegex(ValueError, "unknown parent study"):
+            review.validate(self.root)
+        nested["parent_study"] = "STU-001"
+        self.data["studies"][0]["parent_study"] = "STU-002"
+        self.save()
+        with self.assertRaisesRegex(ValueError, "Cyclic parent study"):
             review.validate(self.root)
 
     def test_relationship(self):

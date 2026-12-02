@@ -201,8 +201,10 @@ def candidate_identifiers(candidate):
 def citation_key(row):
     """Identify a lookup edge independently of date, enrichment and row order."""
     location = [row["source"], row["source_id"]] if row.get("source_id") else [row["local_raw"], row["entry"]]
-    return hashlib.sha256(literature.json_text(
-        [row["seed"], row["direction"], row["service"], location]).encode("utf-8")).hexdigest()
+    lookup = [row["seed"], row["direction"], row["service"], location]
+    if row.get("seed_route") or row.get("seed_doi"):
+        lookup.extend([row.get("seed_route"), row.get("seed_doi")])
+    return hashlib.sha256(literature.json_text(lookup).encode("utf-8")).hexdigest()
 
 
 def citation_identifiers(row):
@@ -498,7 +500,7 @@ def propose(base, bundles, citation_bundles=()):
         for edge, (line, row) in sorted(bundle.edges.items()):
             cid = root_to_candidate[groups.root(("citation", edge))]
             fields = ("seed", "direction", "service", "retrieved_utc", "source", "source_id",
-                      "local_raw", "entry", "title", "year", "date_state")
+                      "local_raw", "entry", "title", "year", "date_state", "seed_route", "seed_doi")
             source = {"method": "citation traversal", "edge_sha256": edge, "publication_cutoff": bundle.cutoff,
                       "identifiers": citation_identifiers(row), "input_sha256": bundle.digest,
                       "input_row": line, **{key: row[key] for key in fields if row.get(key) is not None}}

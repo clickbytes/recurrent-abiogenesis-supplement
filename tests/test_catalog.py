@@ -241,6 +241,20 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(proposed["import_log"][0]["mapped_candidate_count"], 1)
         self.assertEqual(proposed["import_log"][0]["discovery_count"], 2)
 
+    def test_alias_lookup_routes_keep_both_edges_for_one_target(self):
+        target = citation(1, source_id="22", pmid="22")
+        rows = [dict(target, seed_route=route, seed_doi=doi) for route, doi in
+                [("publisher", "10.1000/a"), ("jstor-alias", "10.1000/b")]]
+        path = self.citations("routes.jsonl", rows)
+        self.assertEqual(self.run_catalog("--citation-input", path, "--output", self.output,
+                                          "--register", self.base), 0)
+        result = catalog.load_register(self.output)
+        log, = result["citation_import_log"]
+        self.assertEqual((log["unique_edge_count"], log["mapped_candidate_count"]), (2, 1))
+        routes = [(s["seed_route"], s["seed_doi"]) for c in result["candidates"]
+                  for s in c["discovery"] if s.get("method") == "citation traversal"]
+        self.assertCountEqual(routes, [(r["seed_route"], r["seed_doi"]) for r in rows])
+
     def test_citation_only_preserves_seed_stage_assessment_and_edge_provenance(self):
         rows = [
             citation(1, source_id="22", doi="https://doi.org/10.1000/A", pmid="22",

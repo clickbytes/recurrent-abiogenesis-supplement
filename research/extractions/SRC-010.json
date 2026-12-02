@@ -1,0 +1,561 @@
+{
+  "publications": [
+    {
+      "id": "SRC-010",
+      "candidate": "CAN-051",
+      "status": "partial",
+      "related_publications": [],
+      "citation": "Koblížek, M., Komenda, J., Masojídek, J., and Pechar, L. (2000), *Cell aggregation of the cyanobacterium Synechococcus elongatus: role of the electron transport chain*. Journal of Phycology 36(4), 662–668. [DOI 10.1046/j.1529-8817.2000.99030.x](https://doi.org/10.1046/j.1529-8817.2000.99030.x)",
+      "canonical_url": "https://doi.org/10.1046/j.1529-8817.2000.99030.x",
+      "version": "Publisher version of record as paginated author-linked PDF in a searchable rendition. Native figure pixels not verified.",
+      "first_public_publication_date_located": "2000-08-26",
+      "peer_review": "peer-reviewed research article",
+      "language": "English",
+      "pmid": "29542152",
+      "access": "Access checked 2026-12-02 UTC. PubMed indexes 2000-08-26 print publication; Wiley issue August 2000, issue/VoR online 2001-12-25. Original PDF pp. 662–668, Figs. 1–7 captions and Table 1 read via first-author ResearchGate open index. Publisher PDF and direct author-PDF/figure byte requests returned 403. Screenshot response had no accessible figure pixels. No supplement was used.",
+      "data_reuse": "No native measurement files or repository accession located in inspected report. Index and captions were accessible, but no open reuse license for figures/data established. No images or series digitization redistributed.",
+      "extractor": "reviewer B",
+      "s1": [
+        "**Start.** Thermophilic *S. elongatus* var. *thermalis*, strain Kovrov 1972/1978 as named by the authors, grew as solitary cells or short pseudofilaments in continuous culture at 55 °C. Test suspensions were diluted to a nominal 50% transmittance at 730 nm. The opening Results describe multiple pipette passes to disperse cells and a five-minute dark lead-in before light exposure. Stirring prevented sedimentation in the observation cuvette (Methods pp. 662–663, Results p. 663).",
+        "**Formation.** Optical microscopy before illumination and after 30 minutes of blue light documented free cells versus rounded suspended cell clusters (Fig. 1A–B, p. 663). In white-light assays the sample-level transmittance response began within tens of seconds, with rounded clusters reported within several minutes in the microscope (Results pp. 663–664, Fig. 2). The transmittance signal does not count particles or label a particular parent.",
+        "**Cohesion.** The structures persisted long enough to be sampled in a stirred suspension. Temperature, wavelength and electron-transport-related perturbations affected the aggregate proxy (Figs. 2–6, Table 1, pp. 664–666). The study did not directly measure cohesive force, EPS composition or the physical bond between cells. Its PSI/redox/glutathione interpretation is a trigger hypothesis, not a demonstration of the material responsible for holding a cluster together.",
+        "**Persistence.** The bulk transmittance shift generally reversed on return to darkness, but reversal was incomplete after higher irradiance in the reported conditions, and was not observed following 30 °C exposure in the temperature comparison (Figs. 2, 4 and corresponding Results). This is persistence of a population-level optical signal, with no measured persistence interval for a specific cluster. The similar photochemical yield ratio in Fig. 7 is an independent endpoint comparison, not persistence through breakup.",
+        "**Breakup.** Dark return after the light treatment and a reduction of the transmittance signal under one electron-transfer treatment document population-level disassembly proxies. The authors report the latter proxy peaked at about 10 minutes and was nearly gone by 30 minutes (Figs. 2 and 5, pp. 664–665). Pre-assay pipette dispersion is not a recorded fragmentation time series. Neither dark-associated dissolution nor transient reversal provides tracked parent–fragment identities, retained function, or renewed self-assembly of identifiable fragments.",
+        "**Proposed discrimination.** Track individually imaged clusters by an optical or inert lineage label, record a structural and local-function baseline, and compare retained daughter material with randomly rearranged, biomass-matched cells from the same parent during a standardized light–dark–light or mechanical challenge. Include a mock challenge and unaggregated equal-light control, with repeated post-event structure and activity observations. This responds to the absence of identity tracking and to the demonstrated optical packaging confound (Figs. 1–2 and 7), not to a demonstrated recovery mechanism. [Q-001](Q-001.md)"
+      ],
+      "verification": {
+        "reviewer": "reviewer A",
+        "date": "2026-12-02",
+        "record": "research/verification-SRC-010.md",
+        "evidence_locations": [
+          "Table 1 and footnotes a-b, p. 665; Methods, p. 663"
+        ],
+        "approved_series": [
+          "OBS-198"
+        ]
+      }
+    }
+  ],
+  "studies": [
+    {
+      "id": "STU-039",
+      "publications": [
+        "SRC-010"
+      ],
+      "title": "Dispersed thermophilic Synechococcus through light and perturbation aggregation assays",
+      "system": "Suspended thermophilic Synechococcus elongatus var. thermalis Kovrov 1972/1978, starting from dispersed cells/short pseudofilaments in nominally 50% transmittance suspension. Stirred 1 × 1 cm cuvette, 55 °C unless stated. All aggregate-formation tests belong to one experimental programme.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "Separate treatment aliquots and microscopy snapshots from a common laboratory system. No independent parent-aggregate or source-culture count."
+    },
+    {
+      "id": "STU-040",
+      "publications": [
+        "SRC-010"
+      ],
+      "title": "Free and agarose-immobilized Synechococcus optical comparison",
+      "system": "Same strain and upstream cuvette platform as STU-039. Separate light-exposure comparison of freely rearranging cells versus cells immobilized in 1% agarose, which prevents aggregation. The immobilized comparator is not an attached microbial biofilm.",
+      "stage": "v0.3",
+      "additional_stages": [],
+      "boundary_status": "Separate experimental comparison within the same publication and strain system. OBS-200 and OBS-201 are paired readouts of Fig. 7, not independent material, and STU-040 is not an independent campaign."
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-193",
+      "study": "STU-039",
+      "publication": "SRC-010",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Suspended thermophilic Synechococcus elongatus var. thermalis Kovrov 1972/1978, starting from dispersed cells/short pseudofilaments in nominally 50% transmittance suspension. Stirred 1 × 1 cm cuvette, 55 °C unless stated. All aggregate-formation tests belong to one experimental programme.",
+        "location": "Fig. 1A–B and Results, p. 663"
+      },
+      "unit": {
+        "value": "Microscopy fields and the sampled suspension. Per-field and biological n not reported. One sampled suspension/cuvette per trace or treatment presentation. Methods state experiments were repeated three or four times overall, with no per-panel n or independent source-culture count. At 730 nm the stated instrument SD was 0.70% over six determinations, not n = 6 biological replicates.",
+        "location": "Methods, p. 663. Fig. 1A–B and Results, p. 663"
+      },
+      "parent_tracking": {
+        "value": "No labelled or spatially tracked individual aggregate parent. Starts from dispersed inoculum except where an otherwise stated comparison is used.",
+        "location": "Fig. 1A–B and Results, p. 663"
+      },
+      "breakup": {
+        "value": "No tracked fragmentation event.",
+        "location": "Fig. 1A–B and Results, p. 663"
+      },
+      "fragment_identity": {
+        "value": "Number, identity and downstream history of any fragments not reported.",
+        "location": "Fig. 1A–B and Results, p. 663"
+      },
+      "function": {
+        "value": "Direct optical microscopy contrast in the article text: free cells versus large rounded clusters after blue light. No size distribution or parent count reported.",
+        "location": "Fig. 1A–B and Results, p. 663"
+      },
+      "timing": {
+        "value": "Microscopy starting field and after 30 min blue light; Results state cluster formation within several minutes, not elapsed times for imaged individual objects.",
+        "location": "Fig. 1A–B and Results, p. 663"
+      },
+      "comparator": {
+        "value": "Free/dispersed starting field against illuminated aggregate field.",
+        "location": "Fig. 1A–B and Results, p. 663"
+      },
+      "data": {
+        "value": "First-author-linked paginated publisher text and caption/index access. Native figure pixels, numerical source arrays and reuse license unavailable or not located. Report is not a digitization.",
+        "location": "Fig. 1A–B and Results, p. 663"
+      },
+      "time_series": {
+        "value": "Two descriptive snapshots; no quantitative trajectory.",
+        "location": "Fig. 1A–B and Results, p. 663"
+      },
+      "within_parent": {
+        "value": "No matched retained versus rearranged fragment comparison from an identified parent.",
+        "location": "Fig. 1A–B and Results, p. 663"
+      },
+      "interpretation_limit": {
+        "value": "Different image fields are not identified as the same parent. Figure scale was not numerically extracted because the indexed micro-unit rendering is ambiguous.",
+        "location": "Fig. 1A–B and Results, p. 663"
+      }
+    },
+    {
+      "id": "OBS-194",
+      "study": "STU-039",
+      "publication": "SRC-010",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Suspended thermophilic Synechococcus elongatus var. thermalis Kovrov 1972/1978, starting from dispersed cells/short pseudofilaments in nominally 50% transmittance suspension. Stirred 1 × 1 cm cuvette, 55 °C unless stated. All aggregate-formation tests belong to one experimental programme.",
+        "location": "Fig. 2 and Results, p. 664; Methods, p. 663"
+      },
+      "unit": {
+        "value": "One sampled suspension/cuvette per trace or treatment presentation. Methods state experiments were repeated three or four times overall, with no per-panel n or independent source-culture count. At 730 nm the stated instrument SD was 0.70% over six determinations, not n = 6 biological replicates.",
+        "location": "Fig. 2 and Results, p. 664; Methods, p. 663"
+      },
+      "parent_tracking": {
+        "value": "No labelled or spatially tracked individual aggregate parent. Starts from dispersed inoculum except where an otherwise stated comparison is used.",
+        "location": "Fig. 2 and Results, p. 664; Methods, p. 663"
+      },
+      "breakup": {
+        "value": "On dark return proxy declined; text describes disassembly with incomplete reversal above 500 µmol photons m⁻² s⁻¹. No particle-resolved split observation.",
+        "location": "Fig. 2 and Results, p. 664; Methods, p. 663"
+      },
+      "fragment_identity": {
+        "value": "Number, identity and downstream history of any fragments not reported.",
+        "location": "Fig. 2 and Results, p. 664; Methods, p. 663"
+      },
+      "function": {
+        "value": "730 nm sample transmittance (%) as aggregation proxy. Response amplitude and rate rise with irradiance up to 1000 µmol photons m⁻² s⁻¹ in the reported prose, with no further increase in the tested range.",
+        "location": "Fig. 2 and Results, p. 664; Methods, p. 663"
+      },
+      "timing": {
+        "value": "Five-minute dark lead-in, 30 min light, then dark. Initial response within tens of seconds. Exact post-dark observation duration and instrument sampling cadence not reported in inspected caption/text.",
+        "location": "Fig. 2 and Results, p. 664; Methods, p. 663"
+      },
+      "comparator": {
+        "value": "White irradiance curves labelled in the caption 50, 200, 500 and 1000 µmol photons m⁻² s⁻¹, and each curve's prior dark baseline.",
+        "location": "Fig. 2 and Results, p. 664; Methods, p. 663"
+      },
+      "data": {
+        "value": "First-author-linked paginated publisher text and caption/index access. Native figure pixels, numerical source arrays and reuse license unavailable or not located. Report is not a digitization.",
+        "location": "Fig. 2 and Results, p. 664; Methods, p. 663"
+      },
+      "time_series": {
+        "value": "Population traces are described but inaccessible as numerical native values in this extraction. Onset and treatment windows only.",
+        "location": "Fig. 2 and Results, p. 664; Methods, p. 663"
+      },
+      "within_parent": {
+        "value": "No matched retained versus rearranged fragment comparison from an identified parent.",
+        "location": "Fig. 2 and Results, p. 664; Methods, p. 663"
+      },
+      "interpretation_limit": {
+        "value": "No calibrated conversion from optics to number, biomass or fragment size. Mixing intensity may affect aggregation.",
+        "location": "Fig. 2 and Results, p. 664; Methods, p. 663"
+      }
+    },
+    {
+      "id": "OBS-195",
+      "study": "STU-039",
+      "publication": "SRC-010",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Suspended thermophilic Synechococcus elongatus var. thermalis Kovrov 1972/1978, starting from dispersed cells/short pseudofilaments in nominally 50% transmittance suspension. Stirred 1 × 1 cm cuvette, 55 °C unless stated. All aggregate-formation tests belong to one experimental programme.",
+        "location": "Fig. 3 and Results, p. 664; Methods, p. 663"
+      },
+      "unit": {
+        "value": "One sampled suspension/cuvette per trace or treatment presentation. Methods state experiments were repeated three or four times overall, with no per-panel n or independent source-culture count. At 730 nm the stated instrument SD was 0.70% over six determinations, not n = 6 biological replicates.",
+        "location": "Fig. 3 and Results, p. 664; Methods, p. 663"
+      },
+      "parent_tracking": {
+        "value": "No labelled or spatially tracked individual aggregate parent. Starts from dispersed inoculum except where an otherwise stated comparison is used.",
+        "location": "Fig. 3 and Results, p. 664; Methods, p. 663"
+      },
+      "breakup": {
+        "value": "No independent particle breakup measured.",
+        "location": "Fig. 3 and Results, p. 664; Methods, p. 663"
+      },
+      "fragment_identity": {
+        "value": "Number, identity and downstream history of any fragments not reported.",
+        "location": "Fig. 3 and Results, p. 664; Methods, p. 663"
+      },
+      "function": {
+        "value": "730 nm transmittance (%) shifts most under blue light, moderately under white and minimally under orange. Red comparison in prose is explicitly data not shown.",
+        "location": "Fig. 3 and Results, p. 664; Methods, p. 663"
+      },
+      "timing": {
+        "value": "Five-minute dark lead-in followed by 30 min light. In-caption exposure 100 µmol photons m⁻² s⁻¹; exact sample cadence not reported.",
+        "location": "Fig. 3 and Results, p. 664; Methods, p. 663"
+      },
+      "comparator": {
+        "value": "Blue, white and orange light at equal nominal irradiance; orange light peaks at 620 nm.",
+        "location": "Fig. 3 and Results, p. 664; Methods, p. 663"
+      },
+      "data": {
+        "value": "First-author-linked paginated publisher text and caption/index access. Native figure pixels, numerical source arrays and reuse license unavailable or not located. Report is not a digitization.",
+        "location": "Fig. 3 and Results, p. 664; Methods, p. 663"
+      },
+      "time_series": {
+        "value": "Plot design identifiable, no original numeric trace available for extraction.",
+        "location": "Fig. 3 and Results, p. 664; Methods, p. 663"
+      },
+      "within_parent": {
+        "value": "No matched retained versus rearranged fragment comparison from an identified parent.",
+        "location": "Fig. 3 and Results, p. 664; Methods, p. 663"
+      },
+      "interpretation_limit": {
+        "value": "Spectral response supports dependence in this system. It does not isolate a causal adhesion structure or prove equal absorbed irradiance.",
+        "location": "Fig. 3 and Results, p. 664; Methods, p. 663"
+      }
+    },
+    {
+      "id": "OBS-196",
+      "study": "STU-039",
+      "publication": "SRC-010",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Suspended thermophilic Synechococcus elongatus var. thermalis Kovrov 1972/1978, starting from dispersed cells/short pseudofilaments in nominally 50% transmittance suspension. Stirred 1 × 1 cm cuvette, 55 °C unless stated. All aggregate-formation tests belong to one experimental programme.",
+        "location": "Fig. 4 and Results, pp. 664–665"
+      },
+      "unit": {
+        "value": "One sampled suspension/cuvette per trace or treatment presentation. Methods state experiments were repeated three or four times overall, with no per-panel n or independent source-culture count. At 730 nm the stated instrument SD was 0.70% over six determinations, not n = 6 biological replicates.",
+        "location": "Methods, p. 663. Fig. 4 and Results, pp. 664–665"
+      },
+      "parent_tracking": {
+        "value": "No labelled or spatially tracked individual aggregate parent. Starts from dispersed inoculum except where an otherwise stated comparison is used.",
+        "location": "Fig. 4 and Results, pp. 664–665"
+      },
+      "breakup": {
+        "value": "30 °C response described as not reversing after exposure to darkness, not a quantified per-parent persistence event.",
+        "location": "Fig. 4 and Results, pp. 664–665"
+      },
+      "fragment_identity": {
+        "value": "Number, identity and downstream history of any fragments not reported.",
+        "location": "Fig. 4 and Results, pp. 664–665"
+      },
+      "function": {
+        "value": "730 nm transmittance (%) response absent at 10 °C, about half the 55 °C response at 20 °C, and similar initial aggregation at 30 and 55 °C according to Results.",
+        "location": "Fig. 4 and Results, pp. 664–665"
+      },
+      "timing": {
+        "value": "Five minutes dark at assigned temperature, then 30 min white light; post-light duration and sampling cadence not reported in inspected text.",
+        "location": "Fig. 4 and Results, pp. 664–665"
+      },
+      "comparator": {
+        "value": "10, 20, 30 and 55 °C; white light set to 500 µmol photons m⁻² s⁻¹.",
+        "location": "Fig. 4 and Results, pp. 664–665"
+      },
+      "data": {
+        "value": "First-author-linked paginated publisher text and caption/index access. Native figure pixels, numerical source arrays and reuse license unavailable or not located. Report is not a digitization.",
+        "location": "Fig. 4 and Results, pp. 664–665"
+      },
+      "time_series": {
+        "value": "Population comparison and reported relative values only, no native curve arrays accessed.",
+        "location": "Fig. 4 and Results, pp. 664–665"
+      },
+      "within_parent": {
+        "value": "No matched retained versus rearranged fragment comparison from an identified parent.",
+        "location": "Fig. 4 and Results, pp. 664–665"
+      },
+      "interpretation_limit": {
+        "value": "Thermal effects on optics/physiology are not measures of mechanical strength.",
+        "location": "Fig. 4 and Results, pp. 664–665"
+      }
+    },
+    {
+      "id": "OBS-197",
+      "study": "STU-039",
+      "publication": "SRC-010",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Suspended thermophilic Synechococcus elongatus var. thermalis Kovrov 1972/1978, starting from dispersed cells/short pseudofilaments in nominally 50% transmittance suspension. Stirred 1 × 1 cm cuvette, 55 °C unless stated. All aggregate-formation tests belong to one experimental programme.",
+        "location": "Fig. 5 and Results, pp. 664–665"
+      },
+      "unit": {
+        "value": "One sampled suspension/cuvette per trace or treatment presentation. Methods state experiments were repeated three or four times overall, with no per-panel n or independent source-culture count. At 730 nm the stated instrument SD was 0.70% over six determinations, not n = 6 biological replicates.",
+        "location": "Methods, p. 663. Fig. 5 and Results, pp. 664–665"
+      },
+      "parent_tracking": {
+        "value": "No labelled or spatially tracked individual aggregate parent. Starts from dispersed inoculum except where an otherwise stated comparison is used.",
+        "location": "Fig. 5 and Results, pp. 664–665"
+      },
+      "breakup": {
+        "value": "Optical reduction during ongoing exposure is compatible with population disaggregation; no imaged split or particle lineage.",
+        "location": "Fig. 5 and Results, pp. 664–665"
+      },
+      "fragment_identity": {
+        "value": "Number, identity and downstream history of any fragments not reported.",
+        "location": "Fig. 5 and Results, pp. 664–665"
+      },
+      "function": {
+        "value": "730 nm transmittance (%) proxy. DCMU increased apparent aggregation by 25% relative to untreated cells; DBMIB prevented it. Methylviologen led to a pronounced transient shift, then near-baseline.",
+        "location": "Fig. 5 and Results, pp. 664–665"
+      },
+      "timing": {
+        "value": "Treatments in dark before the 30 min white-light assay. The reported methylviologen proxy maximum is at about 10 min and largely gone by 30 min; exact sample cadence not reported.",
+        "location": "Fig. 5 and Results, pp. 664–665"
+      },
+      "comparator": {
+        "value": "Untreated illuminated suspension versus separately treated aliquots. Captions label white light at 500 µmol photons m⁻² s⁻¹.",
+        "location": "Fig. 5 and Results, pp. 664–665"
+      },
+      "data": {
+        "value": "First-author-linked paginated publisher text and caption/index access. Native figure pixels, numerical source arrays and reuse license unavailable or not located. Report is not a digitization.",
+        "location": "Fig. 5 and Results, pp. 664–665"
+      },
+      "time_series": {
+        "value": "Narrative timing and relative changes only. Native plotted observations and unseen fluorescence control are unavailable.",
+        "location": "Fig. 5 and Results, pp. 664–665"
+      },
+      "within_parent": {
+        "value": "No matched retained versus rearranged fragment comparison from an identified parent.",
+        "location": "Fig. 5 and Results, pp. 664–665"
+      },
+      "interpretation_limit": {
+        "value": "Treatments are not specific proof of causal superoxide or of protection. The related fluorescence damage measurement is described as data not shown.",
+        "location": "Fig. 5 and Results, pp. 664–665"
+      }
+    },
+    {
+      "id": "OBS-198",
+      "study": "STU-039",
+      "publication": "SRC-010",
+      "status": "approved",
+      "stage": "v0.3",
+      "system": {
+        "value": "Suspended thermophilic Synechococcus elongatus var. thermalis Kovrov 1972/1978, starting from dispersed cells/short pseudofilaments in nominally 50% transmittance suspension. Stirred 1 × 1 cm cuvette, 55 °C unless stated. All aggregate-formation tests belong to one experimental programme.",
+        "location": "Table 1 and Results, pp. 665–666; Methods, p. 663"
+      },
+      "unit": {
+        "value": "One sampled suspension/cuvette per trace or treatment presentation. Methods state experiments were repeated three or four times overall, with no per-panel n or independent source-culture count. At 730 nm the stated instrument SD was 0.70% over six determinations, not n = 6 biological replicates.",
+        "location": "Table 1 and Results, pp. 665–666; Methods, p. 663"
+      },
+      "parent_tracking": {
+        "value": "No labelled or spatially tracked individual aggregate parent. Starts from dispersed inoculum except where an otherwise stated comparison is used.",
+        "location": "Table 1 and Results, pp. 665–666; Methods, p. 663"
+      },
+      "breakup": {
+        "value": "No traced breakup or fragment comparison.",
+        "location": "Table 1 and Results, pp. 665–666; Methods, p. 663"
+      },
+      "fragment_identity": {
+        "value": "Number, identity and downstream history of any fragments not reported.",
+        "location": "Table 1 and Results, pp. 665–666; Methods, p. 663"
+      },
+      "function": {
+        "value": "Table 1 groups treatment responses by direction relative to the untreated control. The authors report suppression under oxygen depletion, KCN and glycolaldehyde, a decrease with ascorbate, a slight increase with chloramphenicol, and small or absent effects for the remaining treatments.",
+        "location": "Table 1 and Results, pp. 665–666; Methods, p. 663"
+      },
+      "timing": {
+        "value": "The table footnote places chemical addition five minutes before illumination. The assessment time and category thresholds are unspecified.",
+        "location": "Table 1 and Results, pp. 665–666; Methods, p. 663"
+      },
+      "comparator": {
+        "value": "The authors compared each treatment with the untreated suspension.",
+        "location": "Table 1 and Results, pp. 665–666; Methods, p. 663"
+      },
+      "data": {
+        "value": "First-author-linked paginated publisher text and caption/index access. Native figure pixels, numerical source arrays and reuse license unavailable or not located. Report is not a digitization.",
+        "location": "Table 1 and Results, pp. 665–666; Methods, p. 663"
+      },
+      "time_series": {
+        "value": "One qualitative category per treatment. The table gives no numerical time course.",
+        "location": "Table 1 and Results, pp. 665–666; Methods, p. 663"
+      },
+      "within_parent": {
+        "value": "No matched retained versus rearranged fragment comparison from an identified parent.",
+        "location": "Table 1 and Results, pp. 665–666; Methods, p. 663"
+      },
+      "interpretation_limit": {
+        "value": "Directly tabulated shifts concern a bulk aggregate proxy. Null categories do not prove absence of respiratory or energetic dependence in all contexts.",
+        "location": "Table 1 and Results, pp. 665–666; Methods, p. 663"
+      },
+      "verification_record": "research/verification-SRC-010.md"
+    },
+    {
+      "id": "OBS-199",
+      "study": "STU-039",
+      "publication": "SRC-010",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Suspended thermophilic Synechococcus elongatus var. thermalis Kovrov 1972/1978, starting from dispersed cells/short pseudofilaments in nominally 50% transmittance suspension. Stirred 1 × 1 cm cuvette, 55 °C unless stated. All aggregate-formation tests belong to one experimental programme.",
+        "location": "Fig. 6 and Results, p. 666"
+      },
+      "unit": {
+        "value": "One sampled suspension/cuvette per trace or treatment presentation. Methods state experiments were repeated three or four times overall, with no per-panel n or independent source-culture count. At 730 nm the stated instrument SD was 0.70% over six determinations, not n = 6 biological replicates.",
+        "location": "Methods, p. 663. Fig. 6 and Results, p. 666"
+      },
+      "parent_tracking": {
+        "value": "No labelled or spatially tracked individual aggregate parent. Starts from dispersed inoculum except where an otherwise stated comparison is used.",
+        "location": "Fig. 6 and Results, p. 666"
+      },
+      "breakup": {
+        "value": "No tracked form change through separation.",
+        "location": "Fig. 6 and Results, p. 666"
+      },
+      "fragment_identity": {
+        "value": "Number, identity and downstream history of any fragments not reported.",
+        "location": "Fig. 6 and Results, p. 666"
+      },
+      "function": {
+        "value": "730 nm transmittance (%) response plotted at 0, 1, 5 and 10 mM GSH. Prose reports a dark response at 1 mM and the largest at 5 mM. The statement of no response above 10 mM is distinct from the 10 mM plotted label.",
+        "location": "Fig. 6 and Results, p. 666"
+      },
+      "timing": {
+        "value": "Five minutes dark at 55 °C. Addition = 0 min. Exact time-point cadence and end of follow-up not recoverable from inspected caption and narrative.",
+        "location": "Fig. 6 and Results, p. 666"
+      },
+      "comparator": {
+        "value": "Zero-GSH dark control and GSH concentrations. Prose separately reports no effect of oxidized glutathione without a displayed trace.",
+        "location": "Fig. 6 and Results, p. 666"
+      },
+      "data": {
+        "value": "First-author-linked paginated publisher text and caption/index access. Native figure pixels, numerical source arrays and reuse license unavailable or not located. Report is not a digitization.",
+        "location": "Fig. 6 and Results, p. 666"
+      },
+      "time_series": {
+        "value": "Dose and direction reported; no numerical native trajectory accessed.",
+        "location": "Fig. 6 and Results, p. 666"
+      },
+      "within_parent": {
+        "value": "No matched retained versus rearranged fragment comparison from an identified parent.",
+        "location": "Fig. 6 and Results, p. 666"
+      },
+      "interpretation_limit": {
+        "value": "Claim of morphology resembling light-induced clusters is data not shown, and does not substitute for direct imaging of these specific treatments.",
+        "location": "Fig. 6 and Results, p. 666"
+      }
+    },
+    {
+      "id": "OBS-200",
+      "study": "STU-040",
+      "publication": "SRC-010",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Same strain and upstream cuvette platform as STU-039. Separate light-exposure comparison of freely rearranging cells versus cells immobilized in 1% agarose, which prevents aggregation. The immobilized comparator is not an attached microbial biofilm.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "unit": {
+        "value": "One sampled suspension/cuvette per trace or treatment presentation. Methods state experiments were repeated three or four times overall, with no per-panel n or independent source-culture count. At 730 nm the stated instrument SD was 0.70% over six determinations, not n = 6 biological replicates.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "parent_tracking": {
+        "value": "No labelled or spatially tracked individual aggregate parent. Starts from dispersed inoculum except where an otherwise stated comparison is used.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "breakup": {
+        "value": "No breakup treatment or post-breakup function measured.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "fragment_identity": {
+        "value": "Number, identity and downstream history of any fragments not reported.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "function": {
+        "value": "The simultaneous chlorophyll signal decreases in free suspension as 730 nm transmittance changes. Both steady-state and maximum fluorescence decline. Retain the figure-caption fluorescence detection notation >700 nm separately from the Methods statement >710 nm; actual signal units/axis scaling unverified here.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "timing": {
+        "value": "Dark acclimation followed by 30 min blue light at 100 µmol photons m⁻² s⁻¹; saturation pulses every 100 s. Pulse schedule is not the transmittance sampling cadence.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "comparator": {
+        "value": "Suspension able to aggregate versus 1% agarose-immobilized cells under the same blue light and temperature (55 °C). No matched parent.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "data": {
+        "value": "First-author-linked paginated publisher text and caption/index access. Native figure pixels, numerical source arrays and reuse license unavailable or not located. Report is not a digitization.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "time_series": {
+        "value": "Simultaneous bulk profiles are published, but recorded amplitudes not extracted without readable native images/raw source.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "within_parent": {
+        "value": "No matched retained versus rearranged fragment comparison from an identified parent.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "interpretation_limit": {
+        "value": "Authors interpret lower amplitude as optical packaging/self-shading. It is not a direct change in photosynthetic flux, oxygen output or viability.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      }
+    },
+    {
+      "id": "OBS-201",
+      "study": "STU-040",
+      "publication": "SRC-010",
+      "status": "pending",
+      "stage": "v0.3",
+      "system": {
+        "value": "Same strain and upstream cuvette platform as STU-039. Separate light-exposure comparison of freely rearranging cells versus cells immobilized in 1% agarose, which prevents aggregation. The immobilized comparator is not an attached microbial biofilm.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "unit": {
+        "value": "One sampled suspension/cuvette per trace or treatment presentation. Methods state experiments were repeated three or four times overall, with no per-panel n or independent source-culture count. At 730 nm the stated instrument SD was 0.70% over six determinations, not n = 6 biological replicates.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "parent_tracking": {
+        "value": "No labelled or spatially tracked individual aggregate parent. Starts from dispersed inoculum except where an otherwise stated comparison is used.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "breakup": {
+        "value": "No breakup treatment or post-breakup function measured.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "fragment_identity": {
+        "value": "Number, identity and downstream history of any fragments not reported.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "function": {
+        "value": "Results report similar dimensionless ΔF/Fm′, approximately 0.56–0.60, in the free-to-aggregate and agarose-immobilized conditions. This is separate from amplitude.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "timing": {
+        "value": "Same exposure and 100 s saturation-pulse schedule as OBS-200. Ratio trace or exact per-time statistics not reported in inspected text.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "comparator": {
+        "value": "Identical illumination in two cell arrangements, not same-parent retained/rearranged material.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "data": {
+        "value": "First-author-linked paginated publisher text and caption/index access. Native figure pixels, numerical source arrays and reuse license unavailable or not located. Report is not a digitization.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "time_series": {
+        "value": "Reported approximate range only, not a numerical time series.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "within_parent": {
+        "value": "No matched retained versus rearranged fragment comparison from an identified parent.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      },
+      "interpretation_limit": {
+        "value": "A comparable ratio is not direct oxygenic activity, measured stress tolerance, or evidence that the same cells persist through disassembly.",
+        "location": "Fig. 7 and Results, p. 666; Methods, p. 663"
+      }
+    }
+  ]
+}
