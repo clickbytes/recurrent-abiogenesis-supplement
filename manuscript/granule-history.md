@@ -19,3 +19,5 @@ Similar recovery times across paired fragments, estimated precisely enough to ex
 ## What a late measurement can miss
 
 {{FIG-001}}
+
+**(vocabulary of likeness, 4 December 2026)** The question of what persists when a photogranule breaks is a question about heredity in a specific sense. `heredity:material-carryover` is matter passed on: fragments keep the parent's material and its activity. `heredity:site` is the place or organisation that is kept. `heredity:composition` is carry-over of what a thing is made of. A property rebuilt after its material is replaced can count as `heredity:site`, but not as `heredity:composition`. Until replacement of material is shown, recovery of shape or oxygen activity in fragments is, by default, `heredity:material-carryover`. [Vocabulary, Section 4](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md)
