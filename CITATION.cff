@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "LIFE · What persists when a photogranule breaks?"
+message: "This is an unpublished research programme that has not been peer reviewed. Cite the version you read, by tag."
+type: software
+abstract: >-
+  Edition v0.2 compiles the existing study of shape, oxygen activity and
+  fragment recovery of photogranules: the paper, its methodological
+  supplement, and the evidence catalogue that connects each observation
+  to its source figure.
+authors:
+  - name: "Paweł Potępa"
+repository-code: "https://github.com/clickbytes/recurrent-abiogenesis-supplement"
+license: CC0-1.0
+version: "0.2"
+date-released: "2026-12-02"

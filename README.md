@@ -29,3 +29,9 @@ Open `build/paper.html` offline, keeping the build tree together. The same direc
 Start each edition from integrated main on `version/vX.Y`. For a research contribution add a source card and update a claim or open question. Pushes to edition branches and pull requests build Windows and Linux previews. Download and extract the workflow artifact to inspect HTML and PDF pagination.
 
 After review, merge the edition with a merge commit and retain its branch. Tag that commit with the matching edition. The release workflow checks the tag, main ancestry and retained second parent, then builds and verifies the entire package before publishing the assets from a draft. Remote publication requires the intended origin and repository identity check.
+
+## Licence
+
+Public domain. Everything written for this project (text, data and code) is dedicated to the public domain under [CC0 1.0](LICENSE): no rights are claimed, and anyone may copy, change and use it for any purpose without asking. Third-party material keeps its own licence; it is listed in [`CREDITS.md`](CREDITS.md) and marked file by file in [`REUSE.toml`](REUSE.toml).
+
+If you think I deserve a contribution, please put my name somewhere in credits list. That should warm my heart <3
