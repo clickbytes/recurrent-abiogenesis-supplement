@@ -1,0 +1,10 @@
+version = 1
+
+# Everything written for this project is CC0 1.0 (see LICENSE).
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "NOASSERTION"
+SPDX-License-Identifier = "CC0-1.0"
+
+# No third-party material is held in this repository (see CREDITS.md).
